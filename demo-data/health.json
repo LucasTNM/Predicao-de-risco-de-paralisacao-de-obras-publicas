@@ -1,0 +1,9 @@
+{
+  "status": "ok",
+  "gpu_ativa": false,
+  "dispositivo": "CPU",
+  "motor_embedding": "TF-IDF -> Ridge 768d (Fallback CPU)",
+  "total_obras_famosas": 6,
+  "versao_resultados": "2.2_auditado_xai_completo",
+  "latencia_cache_ms": 85193.77
+}

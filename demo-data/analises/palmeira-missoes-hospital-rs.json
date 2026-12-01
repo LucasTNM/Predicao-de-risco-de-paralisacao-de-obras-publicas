@@ -1,0 +1,301 @@
+{
+  "obra": {
+    "slug": "palmeira-missoes-hospital-rs",
+    "titulo": "Hospital Público Regional de Palmeira das Missões (Unidade Especializada)",
+    "subtitulo": "Estruturação e Construção Hospitalar — R$ 136,1M | Ministério da Saúde",
+    "municipio": "Palmeira das Missões",
+    "uf": "RS",
+    "orgao_base": "CAIXA / Ministério da Saúde",
+    "base_modelo": "caixa",
+    "setor": "Saúde",
+    "valor_investimento": 136113489.05,
+    "valor_desbloqueado": 43171709.47,
+    "valor_formatado": "R$ 136,1 mi",
+    "exec_fisica": 0.3691,
+    "exec_financeira": 0.3251,
+    "origem_corpus": "Safra 2026 / Pendente 2025 (Fora do Treino)",
+    "id_referencia": "CAIXA-326471 (CR 735829)",
+    "fonte_documento": "CAIXA / TransfereGov — Ofício GIGOV/PF nº 3488/2022 sobre CR 326471-93 (2 págs., 30/09/2022)",
+    "pdf_disponivel": true,
+    "pdf_url": "demo-data/pdfs/palmeira-missoes-hospital-rs.pdf",
+    "caracteres_documento": 1915,
+    "chunks_processados": 2
+  },
+  "diagnostico": {
+    "modelo_principal": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
+    "probabilidade_paralisacao": 0.69659,
+    "nivel_risco": "alto",
+    "classe_predita_id": 1,
+    "classe_predita_nome": "Deficiência Técnica / Projeto",
+    "causa_titulo": "Deficiência Técnica / Projeto",
+    "causa_descricao": "Predominância de entraves técnicos de engenharia, revisão de projetos básicos/executivos, licenciamento ou pendências operacionais.",
+    "probabilidades_classes": [
+      {
+        "id": 0,
+        "chave": "0_Regular",
+        "nome": "Regular (Execução / Concluída)",
+        "probabilidade": 0.30341
+      },
+      {
+        "id": 1,
+        "chave": "1_Tecnica",
+        "nome": "Deficiência Técnica / Projeto",
+        "probabilidade": 0.691942
+      },
+      {
+        "id": 2,
+        "chave": "2_Orcamentaria",
+        "nome": "Deficiência Orçamentário-Financeira",
+        "probabilidade": 0.004007
+      },
+      {
+        "id": 3,
+        "chave": "3_Abandono",
+        "nome": "Abandono / Falhas da Contratada",
+        "probabilidade": 0.000641
+      }
+    ],
+    "comparacao_modal": {
+      "prob_risco_sem_documento_c1": 0.688532,
+      "classe_c1_id": 1,
+      "classe_c1_nome": "Deficiência Técnica / Projeto",
+      "prob_risco_com_documento_c2": 0.69659,
+      "classe_c2_id": 1,
+      "classe_c2_nome": "Deficiência Técnica / Projeto",
+      "ganho_documento_pp": 0.81,
+      "documento_corrigiu_c1": false,
+      "resumo_comparacao": "Planilha e documento convergiram em Deficiência Técnica / Projeto (68,9% → 69,7%, +0,8 pp)."
+    },
+    "modelos_auxiliares": {
+      "catboost_c2": {
+        "prob_risco": 0.58456,
+        "classe_id": 1,
+        "classe_nome": "Deficiência Técnica / Projeto"
+      },
+      "ensemble_oof_c2": {
+        "prob_risco": 0.503478,
+        "classe_id": 0,
+        "classe_nome": "Regular (Execução / Concluída)"
+      },
+      "hierarquico_lgbm_c2": {
+        "prob_risco": 0.669359,
+        "classe_id": 1,
+        "classe_nome": "Deficiência Técnica / Projeto"
+      },
+      "bertimbau_fullft_512": {
+        "prob_risco": 0.812679,
+        "classe_id": 1,
+        "classe_nome": "Deficiência Técnica / Projeto"
+      }
+    },
+    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
+    "gpu_ativa": true,
+    "tempo_inferencia_ms": 115.39
+  },
+  "gabarito_real": {
+    "disponivel": true,
+    "classe_real_id": 1,
+    "classe_real_nome": "Deficiência Técnica / Projeto",
+    "causa_real_descricao": "Paralisação cadastrada na Safra 2026 por execução em desconformidade com o projeto (36,91% físico e 32,51% financeiro).",
+    "nota_cientifica": "Detecção de risco alto (1_Tecnica) em grande obra hospitalar fora do treino: mesmo após 36,9% de avanço físico e R$ 43,17M desbloqueados sobre R$ 136,1M, o histórico do contrato aliado ao Ofício GIGOV/PF nº 3488/2022 (crédito sob bloqueio aguardando contrapartida no cronograma) sustenta o diagnóstico coerente de 1_Tecnica pelo modelo unificado Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512.",
+    "modelo_acertou_binario": true,
+    "modelo_acertou_classe": true
+  },
+  "mascaramento": {
+    "total_ocorrencias": 0,
+    "contagem_por_termo": {},
+    "auditoria_pos_mascaramento_aprovada": true,
+    "segmentos_renderizacao": [
+      {
+        "id": 0,
+        "texto": "1\nKeiti Rubia Panussatti Afonso\nDe:\nGIGOVPF02 - Operacional\nEnviado em:\nsexta-feira, 30 de setembro de 2022 10:25\nPara:\nAg.leg@mksnet.com.br; olavojborges@yahoo.com.br\nCc:\nplanejamento@palmeiradasmissoes-rs.com.br;\npmengenharia@palmeiradasmissoes-rs.com.br; gepro@palmeiradasmissoesrs.com.br\nAssunto:\nComunica Crédito de Repasse\nE-mail classificado como #EXTERNO.CONFIDENCIAL\n\nCaixa Econômica Federal\nAv Gal. Netto , 39\n99.010.020 – Passo Fundo/RS\n\nOficio n° 3488/2022/GIGOV/PF\nPasso Fundo, 30 de setembro de 2022.\nA Sua Excelência o (a) Senhor (a)\nPresidente da Câmara Municipal do MUNICIPIO DE PALMEIRA DAS MISSOES - RS\nCom cópia para\nSua Excelência Senhor(a)\nPrefeito(a) do MUNICIPIO DE PALMEIRA DAS MISSOES - RS\n\nAssunto: Crédito de Recursos Financeiros – Orçamento Geral da União.\n\nSenhor(a) Presidente,\n\nNotificamos a V. Exa. o crédito de recursos financeiros, sob bloqueio, 29 de setembro de 2022 no valor de R$571.031,56 , na conta vinculada ao Contrato de Repasse nº 326471-93, firmado com\nMUNICIPIO DE PALMEIRA DAS MISSOES - RS, assinado em 30/06/2010, no âmbito do Programa\nASSISTENCIA AMBUL. HOSPITAL ESPECIALIZADA, sob gestão do Ministério da Saúde, que tem por objeto ASSIST ESPECIAL/ESTRUTUR UNIDADES.\n\nInformamos que o valor da Contrapartida deverá ser depositado na Conta Vinculada de acordo com o Cronograma Desembolso.\n\nRespeitosamente,\n\nELÓDIA MARIA OSMARIN BORBA\nGerente de Filial\nGE Governo Passo Fundo - RS\n\n2\n\nEDUARDO FRANCISCO ROCKENBACH\nSuperintendente Regional\nSuperintendência Norte Gaúcho\n\nKeiti Rubia P Afonso\n\n## INFORMAÇÃO CONFIDENCIAL: Esta mensagem, incluindo anexos, contém informações confidenciais. O uso, divulgação, distribuição e/ou cópia não autorizados são estritamente proibidos e sujeitos às penalidades legais cabíveis. Caso esta mensagem tenha sido encaminhada indevidamente para você ou se houver necessidade de esclarecimento adicional, favor contatar o remetente. ##",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      }
+    ]
+  },
+  "xai_documento": {
+    "trechos": [
+      {
+        "indice": 0,
+        "texto": "E-mail classificado como #EXTERNO.CONFIDENCIAL",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -9.0,
+        "delta_classe_pp": 8.92,
+        "importancia_normalizada": 0.3014,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 1,
+        "texto": "Presidente da Câmara Municipal do MUNICIPIO DE PALMEIRA DAS MISSOES - RS",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -29.73,
+        "delta_classe_pp": 29.6,
+        "importancia_normalizada": 1.0,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 2,
+        "texto": "Prefeito(a) do MUNICIPIO DE PALMEIRA DAS MISSOES - RS",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -26.24,
+        "delta_classe_pp": 26.13,
+        "importancia_normalizada": 0.8828,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 3,
+        "texto": "Assunto: Crédito de Recursos Financeiros – Orçamento Geral da União.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -10.84,
+        "delta_classe_pp": 10.79,
+        "importancia_normalizada": 0.3645,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 4,
+        "texto": "Notificamos a V. Exa. o crédito de recursos financeiros, sob bloqueio, 29 de setembro de 2022 no valor de R$571.031,56 , na conta vinculada ao Contrato de Repasse nº 326471-93, firmado com",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -19.39,
+        "delta_classe_pp": 19.25,
+        "importancia_normalizada": 0.6503,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 5,
+        "texto": "MUNICIPIO DE PALMEIRA DAS MISSOES - RS, assinado em 30/06/2010, no âmbito do Programa",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -26.68,
+        "delta_classe_pp": 26.57,
+        "importancia_normalizada": 0.8976,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 6,
+        "texto": "ASSISTENCIA AMBUL. HOSPITAL ESPECIALIZADA, sob gestão do Ministério da Saúde, que tem por objeto ASSIST ESPECIAL/ESTRUTUR UNIDADES.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -24.92,
+        "delta_classe_pp": 24.8,
+        "importancia_normalizada": 0.8378,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 7,
+        "texto": "Informamos que o valor da Contrapartida deverá ser depositado na Conta Vinculada de acordo com o Cronograma Desembolso.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -26.85,
+        "delta_classe_pp": 26.69,
+        "importancia_normalizada": 0.9017,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 8,
+        "texto": "## INFORMAÇÃO CONFIDENCIAL: Esta mensagem, incluindo anexos, contém informações confidenciais.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -2.3,
+        "delta_classe_pp": 2.3,
+        "importancia_normalizada": 0.0777,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 9,
+        "texto": "O uso, divulgação, distribuição e/ou cópia não autorizados são estritamente proibidos e sujeitos às penalidades legais cabíveis.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -4.51,
+        "delta_classe_pp": 4.49,
+        "importancia_normalizada": 0.1517,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 10,
+        "texto": "Caso esta mensagem tenha sido encaminhada indevidamente para você ou se houver necessidade de esclarecimento adicional, favor contatar o remetente.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -1.83,
+        "delta_classe_pp": 1.83,
+        "importancia_normalizada": 0.0618,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      }
+    ],
+    "teste_fidelidade": {
+      "indices_top_evidencias": [
+        1,
+        7
+      ],
+      "prob_risco_base": 0.69659,
+      "prob_risco_apos_oclusao": 0.440718,
+      "queda_topk_pp": 25.45,
+      "queda_aleatoria_pp": 22.11,
+      "faithfulness_gap_pp": 3.34,
+      "fiel": true
+    }
+  },
+  "xai_tabular": {
+    "peso_documento_estagio1_pct": 61.46,
+    "peso_dados_estagio1_pct": 38.54,
+    "peso_documento_estagio2_pct": 30.69,
+    "peso_dados_estagio2_pct": 69.31,
+    "fatores_principais": [
+      {
+        "id": "exec_fisica",
+        "label": "Execução Física",
+        "valor_formatado": "36,9%",
+        "impacto_shap": 2.0714,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 44.95
+      },
+      {
+        "id": "documento_embeddings",
+        "label": "Conteúdo do Documento (Embeddings)",
+        "valor_formatado": "768 dims GTE",
+        "impacto_shap": 1.3082,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 28.39
+      },
+      {
+        "id": "base_cat",
+        "label": "Programa / Órgão",
+        "valor_formatado": "CAIXA",
+        "impacto_shap": 0.6444,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 13.98
+      },
+      {
+        "id": "valor_investimento",
+        "label": "Valor Total da Obra",
+        "valor_formatado": "R$ 136,1 mi",
+        "impacto_shap": 0.2419,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 5.25
+      },
+      {
+        "id": "exec_financeira",
+        "label": "Execução Financeira",
+        "valor_formatado": "32,5%",
+        "impacto_shap": 0.1352,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 2.93
+      },
+      {
+        "id": "valor_desbloqueado",
+        "label": "Recursos Liberados",
+        "valor_formatado": "R$ 43,17 mi",
+        "impacto_shap": -0.127,
+        "direcao": "reduz_risco",
+        "peso_relativo_pct": 2.76
+      }
+    ],
+    "resumo_executivo": "Na triagem de risco (Estágio 1), o documento responde por 61,5% contra 38,5% dos dados da obra; na causa raiz (Estágio 2), os dados cadastrais pesam 69,3% contra 30,7% do texto. Principais fatores: Execução Física (36,9%, SHAP +2,071) e Conteúdo do Documento (Embeddings) (768 dims GTE, SHAP +1,308)."
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "obra": {
+    "slug": "japaratuba-bloqueio-orcamentario",
+    "titulo": "Pavimentação de Estradas Vicinais em Japaratuba (Ofício de Bloqueio)",
+    "subtitulo": "Falta de Aporte de Contrapartida e Bloqueio de R$ 2,297M | OGU/MIDR",
+    "municipio": "Japaratuba",
+    "uf": "SE",
+    "orgao_base": "CAIXA / MIDR",
+    "base_modelo": "caixa",
+    "setor": "Infraestrutura e Mobilidade Urbana",
+    "valor_investimento": 5749773.0,
+    "valor_desbloqueado": 281980.62,
+    "valor_formatado": "R$ 5,75 mi",
+    "exec_fisica": 0.0,
+    "exec_financeira": 0.0491,
+    "origem_corpus": "Teste Retido 2025",
+    "id_referencia": "CAIXA-1089392 (CR 948128)",
+    "fonte_documento": "CAIXA / TransfereGov — CE GIGOV/AJ 4412/2025 & Ofício 0815/2025 (CR 948128/2023)",
+    "pdf_disponivel": true,
+    "pdf_url": "demo-data/pdfs/japaratuba-bloqueio-orcamentario.pdf",
+    "caracteres_documento": 1974,
+    "chunks_processados": 2
+  },
+  "diagnostico": {
+    "modelo_principal": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
+    "probabilidade_paralisacao": 0.43082,
+    "nivel_risco": "moderado",
+    "classe_predita_id": 0,
+    "classe_predita_nome": "Regular (Execução / Concluída)",
+    "causa_titulo": "Execução Regular / Conformidade",
+    "causa_descricao": "Evidências documentais e indicadores físico-financeiros compatíveis com execução regular ou conclusão prevista.",
+    "probabilidades_classes": [
+      {
+        "id": 0,
+        "chave": "0_Regular",
+        "nome": "Regular (Execução / Concluída)",
+        "probabilidade": 0.56918
+      },
+      {
+        "id": 1,
+        "chave": "1_Tecnica",
+        "nome": "Deficiência Técnica / Projeto",
+        "probabilidade": 0.42711
+      },
+      {
+        "id": 2,
+        "chave": "2_Orcamentaria",
+        "nome": "Deficiência Orçamentário-Financeira",
+        "probabilidade": 0.002868
+      },
+      {
+        "id": 3,
+        "chave": "3_Abandono",
+        "nome": "Abandono / Falhas da Contratada",
+        "probabilidade": 0.000842
+      }
+    ],
+    "comparacao_modal": {
+      "prob_risco_sem_documento_c1": 0.479604,
+      "classe_c1_id": 0,
+      "classe_c1_nome": "Regular (Execução / Concluída)",
+      "prob_risco_com_documento_c2": 0.43082,
+      "classe_c2_id": 0,
+      "classe_c2_nome": "Regular (Execução / Concluída)",
+      "ganho_documento_pp": -4.88,
+      "documento_corrigiu_c1": false,
+      "resumo_comparacao": "Planilha e documento convergiram em Regular (Execução / Concluída) (48,0% → 43,1%, -4,9 pp)."
+    },
+    "modelos_auxiliares": {
+      "catboost_c2": {
+        "prob_risco": 0.635396,
+        "classe_id": 1,
+        "classe_nome": "Deficiência Técnica / Projeto"
+      },
+      "ensemble_oof_c2": {
+        "prob_risco": 0.671038,
+        "classe_id": 1,
+        "classe_nome": "Deficiência Técnica / Projeto"
+      },
+      "hierarquico_lgbm_c2": {
+        "prob_risco": 0.338219,
+        "classe_id": 0,
+        "classe_nome": "Regular (Execução / Concluída)"
+      },
+      "bertimbau_fullft_512": {
+        "prob_risco": 0.825595,
+        "classe_id": 1,
+        "classe_nome": "Deficiência Técnica / Projeto"
+      }
+    },
+    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
+    "gpu_ativa": true,
+    "tempo_inferencia_ms": 114.34
+  },
+  "gabarito_real": {
+    "disponivel": true,
+    "classe_real_id": 2,
+    "classe_real_nome": "Deficiência Orçamentário-Financeira",
+    "causa_real_descricao": "Falta de aporte de contrapartida financeira municipal com crédito mantido sob bloqueio pela mandatária.",
+    "nota_cientifica": "Estudo de caso honesto sobre escassez severa da Classe 2 (N=10 com texto no treino): o C1 prediz 0_Regular (48,0% de risco); após ler o Ofício real nº 0815/2025 sobre o bloqueio de R$ 2.297.509,20 na conta vinculada, o BERTimbau FullFT-512 (82,6% de risco, classe 1_Tecnica) e o CatBoost C2 (63,5%) elevam fortemente o sinal de risco a partir do texto, enquanto a fusão híbrida pondera o prior tabular conservador do Hierárquico C2 (33,8%) e resulta em risco moderado de 43,1%.",
+    "modelo_acertou_binario": false,
+    "modelo_acertou_classe": false
+  },
+  "mascaramento": {
+    "total_ocorrencias": 0,
+    "contagem_por_termo": {},
+    "auditoria_pos_mascaramento_aprovada": true,
+    "segmentos_renderizacao": [
+      {
+        "id": 0,
+        "texto": "1\nCamilla Guimaraes Pereira\nDe:\nGIGOVAJ04 - Repasse, Financiamento e CPP\nEnviado em:\nterça-feira, 14 de outubro de 2025 10:10\nPara:\ncmjdejaparatuba@gmail.com; camarajaparatuba@gmail.com\nCc:\naldenice@consultoriaestrategia.com.br; ariel@consultoriaestrategia.com.br;\nayslangomesengcivil@gmail.com; decio.garcez@hotmail.com;\nkassinhal@hotmail.com; marcospinheiro7@hotmail.com;\nmelissa@consultoriaestrategia.com.br; tiana@consultoriaestrategia.com.br;\nvinicius.sodre.marques@gmail.com; Claudia Alves Pocone; GIGOVAJ - GE\nGoverno Aracaju/SE; GIGOVAJ04 - Repasse, Financiamento e CPP\nAssunto:\nCE GIGOV/AJ 4412/2025 - PM Japaratuba - CAIXA - CR OGU MIDR\n948128/2023 - Operação 1089392-18 - Ofício de Crédito de Recursos - OBTV\nAnexos:\nOF 815_2025 - PM Japaratuba - 1089392-18 - Oficio de Credito de\nRecursos.pdf\nE-mail classificado como #PUBLICO\n\nÀ\nCâmara Municipal de Vereadores de Japaratuba\n\nCom cópia para\nPrefeitura Municipal de Japaratuba\n\nAssunto: Crédito de Recursos Financeiros – Orçamento Geral da União\nRef.: Contrato de Repasse OGU MIDR 948128/2023 - Operação 1089392-18\n\nExcelentíssimo Senhor Presidente,\n\nConforme ofício 0815/2025 anexo, notificamos a V.Exa. o crédito de recursos financeiros, sob bloqueio, em 07/10/2025, no valor de R$ 2.297.509,20 (dois milhões duzentos e noventa e sete mil quinhentos e nove reais e vinte centavos), na conta vinculada ao Contrato de Repasse nº 948128/2023, firmado com o\nMunicípio de Japaratuba, assinado em 21/12/2023, no âmbito do Programa Desenvolvimento Regional,\nTerritorial e Urbano, sob a gestão do Ministério da Integração e do Desenvolvimento Regional, que tem por objeto “pavimentação de estradas vicinais no município de japaratuba/se”\n\nEstamos à disposição para eventuais esclarecimentos.\n\nAtenciosamente,\n\nCAMILLA GUIMARÃES PEREIRA\nCoordenadora de Filial Substituta Eventual\nGerência Executiva de Governo Aracaju/SE\nCAIXA\n\nSUELEN REIS DOS SANTOS NOVO\nGerente de Filial\nGerência Executiva de Governo Aracaju/SE\nCAIXA",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      }
+    ]
+  },
+  "xai_documento": {
+    "trechos": [
+      {
+        "indice": 0,
+        "texto": "vinicius.sodre.marques@gmail.com; Claudia Alves Pocone; GIGOVAJ - GE",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 27.8,
+        "delta_classe_pp": 27.8,
+        "importancia_normalizada": 0.8098,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 1,
+        "texto": "Governo Aracaju/SE; GIGOVAJ04 - Repasse, Financiamento e CPP",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 21.57,
+        "delta_classe_pp": 21.57,
+        "importancia_normalizada": 0.6283,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 2,
+        "texto": "CE GIGOV/AJ 4412/2025 - PM Japaratuba - CAIXA - CR OGU MIDR",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 7.58,
+        "delta_classe_pp": 7.58,
+        "importancia_normalizada": 0.2208,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 3,
+        "texto": "948128/2023 - Operação 1089392-18 - Ofício de Crédito de Recursos - OBTV",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 32.58,
+        "delta_classe_pp": 32.58,
+        "importancia_normalizada": 0.949,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 4,
+        "texto": "OF 815_2025 - PM Japaratuba - 1089392-18 - Oficio de Credito de",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 34.33,
+        "delta_classe_pp": 34.33,
+        "importancia_normalizada": 1.0,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 5,
+        "texto": "Assunto: Crédito de Recursos Financeiros – Orçamento Geral da União",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 17.92,
+        "delta_classe_pp": 17.92,
+        "importancia_normalizada": 0.522,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 6,
+        "texto": "Ref.: Contrato de Repasse OGU MIDR 948128/2023 - Operação 1089392-18",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 22.39,
+        "delta_classe_pp": 22.39,
+        "importancia_normalizada": 0.6522,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 7,
+        "texto": "Conforme ofício 0815/2025 anexo, notificamos a V.Exa.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 3.49,
+        "delta_classe_pp": 3.49,
+        "importancia_normalizada": 0.1017,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 8,
+        "texto": "o crédito de recursos financeiros, sob bloqueio, em 07/10/2025, no valor de R$ 2.297.509,20 (dois milhões duzentos e noventa e sete mil quinhentos e nove reais e vinte centavos), na conta vinculada ao Contrato de Repasse nº 948128/2023, firmado com o",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 8.25,
+        "delta_classe_pp": 8.25,
+        "importancia_normalizada": 0.2403,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 9,
+        "texto": "Município de Japaratuba, assinado em 21/12/2023, no âmbito do Programa Desenvolvimento Regional,",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 1.87,
+        "delta_classe_pp": 1.87,
+        "importancia_normalizada": 0.0545,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 10,
+        "texto": "Territorial e Urbano, sob a gestão do Ministério da Integração e do Desenvolvimento Regional, que tem por objeto “pavimentação de estradas vicinais no município de japaratuba/se”",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 11.75,
+        "delta_classe_pp": 11.75,
+        "importancia_normalizada": 0.3423,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 11,
+        "texto": "Estamos à disposição para eventuais esclarecimentos.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -0.16,
+        "delta_classe_pp": -0.16,
+        "importancia_normalizada": 0.0047,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      }
+    ],
+    "teste_fidelidade": {
+      "indices_top_evidencias": [
+        4,
+        3
+      ],
+      "prob_risco_base": 0.43082,
+      "prob_risco_apos_oclusao": 0.746227,
+      "queda_topk_pp": 31.54,
+      "queda_aleatoria_pp": 22.58,
+      "faithfulness_gap_pp": 8.96,
+      "fiel": true
+    }
+  },
+  "xai_tabular": {
+    "peso_documento_estagio1_pct": 80.05,
+    "peso_dados_estagio1_pct": 19.95,
+    "peso_documento_estagio2_pct": 36.9,
+    "peso_dados_estagio2_pct": 63.1,
+    "fatores_principais": [
+      {
+        "id": "documento_embeddings",
+        "label": "Conteúdo do Documento (Embeddings)",
+        "valor_formatado": "768 dims GTE",
+        "impacto_shap": 1.2665,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 42.33
+      },
+      {
+        "id": "exec_fisica",
+        "label": "Execução Física",
+        "valor_formatado": "0,0%",
+        "impacto_shap": 1.2248,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 40.94
+      },
+      {
+        "id": "base_cat",
+        "label": "Programa / Órgão",
+        "valor_formatado": "CAIXA",
+        "impacto_shap": 0.3328,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 11.12
+      },
+      {
+        "id": "uf_cat",
+        "label": "Estado (UF)",
+        "valor_formatado": "SE",
+        "impacto_shap": -0.0771,
+        "direcao": "reduz_risco",
+        "peso_relativo_pct": 2.58
+      },
+      {
+        "id": "valor_investimento",
+        "label": "Valor Total da Obra",
+        "valor_formatado": "R$ 5,75 mi",
+        "impacto_shap": 0.0584,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 1.95
+      },
+      {
+        "id": "valor_desbloqueado",
+        "label": "Recursos Liberados",
+        "valor_formatado": "R$ 282,0 mil",
+        "impacto_shap": 0.0219,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 0.73
+      }
+    ],
+    "resumo_executivo": "Na triagem de risco (Estágio 1), o documento responde por 80,0% contra 19,9% dos dados da obra; na causa raiz (Estágio 2), os dados cadastrais pesam 63,1% contra 36,9% do texto. Principais fatores: Conteúdo do Documento (Embeddings) (768 dims GTE, SHAP +1,266) e Execução Física (0,0%, SHAP +1,225)."
+  }
+}

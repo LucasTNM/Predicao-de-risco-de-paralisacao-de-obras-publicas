@@ -1,0 +1,441 @@
+{
+  "obra": {
+    "slug": "hospital-recanto-emas-df",
+    "titulo": "Construção do Hospital Regional do Recanto das Emas",
+    "subtitulo": "Unidade de Atenção Especializada em Saúde | Convênio SES/DF – NOVACAP",
+    "municipio": "Brasília",
+    "uf": "DF",
+    "orgao_base": "CAIXA / Ministério da Saúde (SES-DF)",
+    "base_modelo": "caixa",
+    "setor": "Saúde",
+    "valor_investimento": 185420433.31,
+    "valor_desbloqueado": 2166125.36,
+    "valor_formatado": "R$ 185,4 mi",
+    "exec_fisica": 0.0208,
+    "exec_financeira": 0.0181,
+    "origem_corpus": "Safra 2026 (presente em DEV 2025 com R$ 119,8M e sem embedding no treino)",
+    "id_referencia": "CAIXA-1036547 (CR 840756)",
+    "fonte_documento": "GDF / TransfereGov — Convênio nº 048700/2023-SES/DF x NOVACAP e Plano de Trabalho (26 págs.)",
+    "pdf_disponivel": true,
+    "pdf_url": "demo-data/pdfs/hospital-recanto-emas-df.pdf",
+    "caracteres_documento": 57119,
+    "chunks_processados": 24
+  },
+  "diagnostico": {
+    "modelo_principal": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
+    "probabilidade_paralisacao": 0.628234,
+    "nivel_risco": "alto",
+    "classe_predita_id": 1,
+    "classe_predita_nome": "Deficiência Técnica / Projeto",
+    "causa_titulo": "Deficiência Técnica / Projeto",
+    "causa_descricao": "Predominância de entraves técnicos de engenharia, revisão de projetos básicos/executivos, licenciamento ou pendências operacionais.",
+    "probabilidades_classes": [
+      {
+        "id": 0,
+        "chave": "0_Regular",
+        "nome": "Regular (Execução / Concluída)",
+        "probabilidade": 0.371766
+      },
+      {
+        "id": 1,
+        "chave": "1_Tecnica",
+        "nome": "Deficiência Técnica / Projeto",
+        "probabilidade": 0.621598
+      },
+      {
+        "id": 2,
+        "chave": "2_Orcamentaria",
+        "nome": "Deficiência Orçamentário-Financeira",
+        "probabilidade": 0.005891
+      },
+      {
+        "id": 3,
+        "chave": "3_Abandono",
+        "nome": "Abandono / Falhas da Contratada",
+        "probabilidade": 0.000745
+      }
+    ],
+    "comparacao_modal": {
+      "prob_risco_sem_documento_c1": 0.857855,
+      "classe_c1_id": 1,
+      "classe_c1_nome": "Deficiência Técnica / Projeto",
+      "prob_risco_com_documento_c2": 0.628234,
+      "classe_c2_id": 1,
+      "classe_c2_nome": "Deficiência Técnica / Projeto",
+      "ganho_documento_pp": -22.96,
+      "documento_corrigiu_c1": false,
+      "resumo_comparacao": "Planilha e documento convergiram em Deficiência Técnica / Projeto (85,8% → 62,8%, -23,0 pp)."
+    },
+    "modelos_auxiliares": {
+      "catboost_c2": {
+        "prob_risco": 0.619209,
+        "classe_id": 1,
+        "classe_nome": "Deficiência Técnica / Projeto"
+      },
+      "ensemble_oof_c2": {
+        "prob_risco": 0.607184,
+        "classe_id": 1,
+        "classe_nome": "Deficiência Técnica / Projeto"
+      },
+      "hierarquico_lgbm_c2": {
+        "prob_risco": 0.598046,
+        "classe_id": 1,
+        "classe_nome": "Deficiência Técnica / Projeto"
+      },
+      "bertimbau_fullft_512": {
+        "prob_risco": 0.756931,
+        "classe_id": 1,
+        "classe_nome": "Deficiência Técnica / Projeto"
+      }
+    },
+    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
+    "gpu_ativa": true,
+    "tempo_inferencia_ms": 554.58
+  },
+  "gabarito_real": {
+    "disponivel": true,
+    "classe_real_id": 1,
+    "classe_real_nome": "Deficiência Técnica / Projeto",
+    "causa_real_descricao": "Deficiência de projeto e entraves técnicos na elaboração de projetos básicos e contratação executiva.",
+    "nota_cientifica": "Consenso multimodal robusto com forte exercício de mascaramento anti-vazamento: o dossiê completo de 26 páginas contém múltiplas menções textuais explícitas de status/paralisação que são neutralizadas por [STATUS_OMITIDO]; mesmo sem esses rótulos explícitos, Hierárquico C2, CatBoost C2, BERTimbau FullFT-512 e o modelo principal unificado mantêm acerto unânime em 1_Tecnica.",
+    "modelo_acertou_binario": true,
+    "modelo_acertou_classe": true
+  },
+  "mascaramento": {
+    "total_ocorrencias": 6,
+    "contagem_por_termo": {
+      "cancelamento": 1,
+      "conclusao": 2,
+      "paralisacao": 1,
+      "situacao_cadastral": 2
+    },
+    "auditoria_pos_mascaramento_aprovada": true,
+    "segmentos_renderizacao": [
+      {
+        "id": 0,
+        "texto": "1/26\nGOVERNO DO DISTRITO FEDERAL\nSECRETARIA DE ESTADO DE SAÚDE DO DISTRITO FEDERAL\n\nHavendo irregularidades neste instrumento, entre em contato com a Ouvidoria de Combate à Corrupção, no telefone 0800-6449060\n\nCONVÊNIO 048700/2023-SES/DF\n\nCONVÊNIO QUE ENTRE SI CELEBRAM O DISTRITO FEDERAL, POR INTERMÉDIO\nDA SECRETARIA DE ESTADO DE SAÚDE DO DISTRITO FEDERAL E A COMPANHIA\nURBANIZADORA DA NOVA CAPITAL DO BRASIL - NOVACAP.\n\nCLÁUSULA PRIMEIRA - DAS PARTES\nO DISTRITO FEDERAL por intermédio da SECRETARIA DE ESTADO DE SAÚDE DO DISTRITO FEDERAL –SES/DF, doravante CONCEDENTE, inscrito sob o CNPJ n° 00.394.700/0001-08, com com sede no SRTVN Quadra 701 Conjunto C, S/N, 1ª e 2º andares, Ed. PO700 - Bairro Asa Norte - CEP 70723-040 - DF, representada neste ato por LUCILENE MARIA FLORÊNCIO DE QUEIROZ​, na qualidade de Secretária de Estado, da Secretaria de Estado de Saúde do Distrito\nFederal, conforme Decreto de 06 de junho de 2022, publicado na Edição nº 47-A do DODF, de 06 de junho de 2022, pg. 3, e a COMPANHIA URBANIZADORA DA\nNOVA CAPITAL DO BRASIL – NOVACAP, CNPJ nº 00.037.457/0001-70, com sede no Setor de Áreas Públicas, Lote B, doravante denominada NOVACAP, neste ato representada pelo Diretor Presidente FERNANDO RODRIGUES FERREIRA LEITE, brasileiro, casado, engenheiro eletricista, residente e domiciliado nesta capital-\nDF, e pelo Diretor Financeiro RENATO SOUSA SANTANNA, brasileiro, divorciado, técnologo em gestão financeira, residente e domiciliado nesta capital-DF, com subordinação ao disposto no art. 1º da Lei nº 5.861/1972, na Lei nº 13.303, de 30 de junho 2016, no Regulamento de Licitações e Contratos da NOVACAP, no\nDecreto nº 32.598, de 15 de dezembro de 2010, Termo de Cooperação n.º 001/2017-SES/DF (109067619 e 109069865), no art. 116 da Lei n° 8.666/93 e na\nInstrução Normativa nº 01/2005, da Corregedoria-Geral do Distrito Federal, resolvem ﬁrmar o presente Convênio, em mutua colaboração, mediante as cláusulas e condições seguintes:\n\nCLÁUSULA SEGUNDA - DO OBJETO\nEste instrumento tem por objeto a atuação em conjunto dos partícipes na elaboração de projetos e outras peças técnicas de arquitetura e engenharia, preparação de editais, realização de análises jurídicas, licitações, contratações de obras e equipamentos, além dos respectivos controles, acompanhamento, fiscalização e outras atividades inerentes, relativos à construção do Hospital Regional do Recanto das Emas.\nAs metas a serem atingidas e as atividades a serem desenvolvidas para a consecução do objeto, o Cronograma de Execução, o Cronograma de\nDesembolso e o Plano de Aplicação dos Recursos Financeiros estão estabelecidos no PLANO DE TRABALHO 4 (108931516) constante do ANEXO I, aprovado via\nTermo de Aprovação 7 (109023797) e Termo de Aprovação 11 (109024417), o qual passa a integrar este instrumento para todos os fins e efeitos jurídicos e que deverá ser alterado sempre que houver ajustes no Termo de Referência/Projeto Básico objeto deste Convênio.\n\nCLÁUSULA TERCEIRA - DAS RESPONSABILIDADES\nSão responsabilidades da SECRETARIA DE ESTADO DE SAÚDE:\nFornecer à NOVACAP todos os elementos técnicos necessários, inclusive a respeito de locais escolhidos, as especialidades médicas para o hospital, quantidade e espécies de leitos, e especialmente o Programa de Necessidades Físico-funcional do estabelecimento, definindo as características dos ambientes necessários ao desenvolvimento das atividades previstas na edificação, com descrição/definição das respectivas atividades, número de pessoas, mobiliário, equipamentos, áreas, e características de relacionamento entre os ambientes, de modo a subsidiar a elaboração do anteprojeto e projeto básico da licitação pela\nNOVACAP.\nValidar o anteprojeto de arquitetura conforme o Plano de necessidades.\nValidar como demandante o projeto básico/termo de referência de licitação elaborado pela NOVACAP.\nEscolher e garantir as cessões ou propriedade dos imóveis onde será implantado o hospital.\nTomar conhecimento dos cronogramas físico-financeiro das obras contratadas indiretamente no escopo do presente Convênio, visando realizar o respectivo planejamento financeiro dos desembolsos.\nAprovar e disponibilizar, na integralidade, os recursos orçamentários à NOVACAP para a licitação, garantindo o repasse financeiro conforme cronograma de desembolso constante no PLANO DE TRABALHO.\nProvidenciar junto à Secretaria de Estado de Planejamento, Orçamento e Administração do Distrito Federal - SEPLAD a consignação no PPA e na\nLOA das despesas provenientes deste convênio, assim como permissão para cobrir eventuais custos com obras/serviços, se porventura as urgências do\nConvênio ultrapassarem o exercício financeiro vigente.\nNomear gestor deste Convênio para promover a execução em conformidade com as Normas de Execução Orçamentária, Financeira e Contábil do\nDistrito Federal e a legislação vigente.\nAuxiliar, quando solicitado pela NOVACAP, a fiscalização do contrato fruto do presente convênio, designando proﬁssional(ais) devidamente habilitado(s) para prestar informações julgadas necessárias, respeitada a qualificação técnica do seu quadro de pessoal, conforme cronograma de execução físico-ﬁnanceiro apresentado pela NOVACAP.\nReceber e analisar a prestação de contas apresentada pela NOVACAP nos termos do cronograma de desembolso.\nAcompanhar e fiscalizar o fiel cumprimento do presente Convênio e aprovar a prestação de contas, e se for o caso, notificar a NOVACAP da necessidade de adequações e/ou correções.\nExercer a prerrogativa de conservar a autoridade normativa, controle e ﬁscalização sobre a execução, bem como de assumir ou transferir tal responsabilidade, no caso de ",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      },
+      {
+        "id": 1,
+        "texto": "[STATUS_OMITIDO]",
+        "mascarado": true,
+        "termo_original": "paralisação",
+        "categoria": "paralisacao"
+      },
+      {
+        "id": 2,
+        "texto": " ou de relevante fato superveniente, de modo a evitar a descontinuidade do serviço.\nPrestar informações e esclarecimentos, quando solicitado, aos órgãos de Controle Interno e Externo, no âmbito dos Governos do Distrito Federal.\nGarantir o livre acesso de servidores dos Órgãos de Controle Interno e Externo, a qualquer tempo e lugar, a todos os atos e fatos relacionados direta ou indiretamente com o instrumento pactuado, quando em missão de acompanhamento, avaliação e ﬁscalização.\n\n2/26\nAuxiliar a NOVACAP na coordenação junto aos órgãos de trânsito, Defesa Civil, CEB, CAESB, CBMDF, Secretarias de Estado, as interdições de vias, áreas a serem evacuadas, bem como desligamento e/ou remanejamento de redes e quaisquer outras intervenções necessárias ao desenvolvimento das obras.\nAdotar providências para os registros patrimoniais dos bens de natureza permanente adquiridos em razão da execução do presente Convênio, os quais serão de propriedade da CONCEDENTE e assumir a propriedade dos bens remanescentes na data de ",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      },
+      {
+        "id": 3,
+        "texto": "[STATUS_OMITIDO]",
+        "mascarado": true,
+        "termo_original": "conclusão",
+        "categoria": "conclusao"
+      },
+      {
+        "id": 4,
+        "texto": " ou extinção do presente Convênio.\nAssegurar a adequada manutenção e conservação das construções atinentes a este instrumento de acordo, após a entrega provisória do hospital, com as técnicas universalmente aceitas, responsabilizando-se por eventuais danos.\n\nSão responsabilidades da COMPANHIA URBANIZADORA DA NOVA CAPITAL DO BRASIL – NOVACAP:\nRequerer da SES/DF elementos técnicos suficientes, inclusive a respeito de locais, para elaborar Anteprojeto de Arquitetura e de Engenharia e\nProjeto Básico da licitação, relativo à contratação do hospital objeto deste convênio.\nCriar Unidade de Gestão de Saúde no âmbito da Companhia para realização de todas as atividades técnicas referentes à construção do hospital.\nComplementar, caso necessário, documentação técnica imprescindível à contratação.\nFornecer, direta ou indiretamente, projeto básico/termo de referência para a contratação, bem como realizar chamamento público/licitação e contratação, mediante apresentação de disponibilidade orçamentária pela SES/DF.\nPraticar todos os atos indispensáveis à execução dos serviços referentes à elaboração da documentação técnica - projetos e orçamentos, necessária à contratação de empresa para construção do Hospital do Recanto das Emas.\nIndicar como executor deste Convênio, empregado público da NOVACAP, para promover a execução em conformidade com as Normas de\nExecução Orçamentária, Financeira e Contábil do Distrito Federal e a legislação vigente.\nFornecer direta ou indiretamente plano de trabalho, cronograma de desembolso, termo de referência/projeto básico, pareceres jurídicos, editais e realizar chamamento público/licitação e contratação, utilizando os procedimentos previstos na legislação vigente, relacionados às suas atribuições definidas nesta parceria.\nAdjudicar e homologar a licitação a que se refere o presente convênio, bem como contratar a sua vencedora.\nAtestar as faturas da empresa CONTRATADA para execução do objeto contratado, a partir de relatório técnico emitido pela ﬁscalização da\nNOVACAP, que validará as medições.\nDar publicidade aos documentos de contratação para os serviços compreendidos neste Convênio, sob a responsabilidade da NOVACAP.\nFiscalizar, direta ou indiretamente, os serviços contratados pela NOVACAP relacionados a este Convênio, bem como acompanhar e aprovar as medições, para posterior análise do executor do Convênio da NOVACAP.\nDesignar, dentre o quadro técnico da NOVACAP, proﬁssional(ais) devidamente habilitado(s) para gestão do(s) contrato(s), que, cumulativamente, exercerá a função de executor do convênio pela NOVACAP.\nDesignar, dentre o quadro técnico da NOVACAP, proﬁssional(ais) devidamente habilitado(s) para acompanhar e ﬁscalizar a execução do objeto a ser contratado.\nEfetuar os pagamentos, mediante solicitação da(s) empresa(s) contratada(s) para execução de serviços contratados pela NOVACAP, conforme etapas e valores previstos no cronograma fisico-ﬁnanceiro, dentre outros que se ﬁzerem necessários à comprovação da perfeita execução dos serviços, bem como certidões negativas de regularidade com o INSS, FGTS, GDF e Fazenda Nacional.\nPermitir o acesso dos representantes da CONCEDENTE, sempre que solicitado, aos bens e locais dos serviços relacionados com este Convênio.\nFornecer informações à CONCEDENTE sempre que solicitado, acerca da execução das obras/serviços relacionados a este Convênio.\nPrestar informações e esclarecimentos técnicos, quando solicitado, aos órgãos de Controle Interno e Externo, no âmbito do Governo do Distrito\nFederal.\nFazer afixar placas de obras no local de sua execução de acordo com o modelo padrão a ser fornecido pela CONCEDENTE, o qual deve observar o item 2.1.19 deste instrumento.\nComprovar a aplicação dos recursos de serviços contratados pela NOVACAP, mediante a apresentação do Demonstrativo de Pagamentos\nEfetuados, dos Atestados de Execução e de Faturas.\nPrestar contas à CONCEDENTE, pela execução dos serviços a serem contratados pela NOVACAP, incluindo aqueles subcontratados com terceiros.\nMovimentar os recursos por meio da conta bancária específica para este convênio.\nRestituir à CONCEDENTE eventual saldo de recursos, inclusive os rendimentos decorrentes de sua aplicação ﬁnanceira, na data da ",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      },
+      {
+        "id": 5,
+        "texto": "[STATUS_OMITIDO]",
+        "mascarado": true,
+        "termo_original": "conclusão",
+        "categoria": "conclusao"
+      },
+      {
+        "id": 6,
+        "texto": " do seu objeto ou da extinção deste Convênio.\nGarantir o livre acesso de servidores dos Órgãos de Controle Interno e Externo, a qualquer tempo e lugar, a todos os atos e fatos relacionados direta ou indiretamente com o instrumento pactuado, quando em missão de acompanhamento, avaliação e ﬁscalização.\nAtuar sem remuneração dos serviços que executar diretamente, em conformidade com o Plano de Trabalho e legislação atinente à matéria.\nRecolher, à conta da CONCEDENTE, o valor correspondente a rendimentos de aplicação no mercado ﬁnanceiro, referente ao período compreendido entre a liberação do recurso e sua utilização, quando não comprovar o seu emprego na consecução do objeto do convênio, ainda que não tenha feito essa aplicação, admitidas, neste caso, justiﬁcativas.\nApresentar relatórios de execução físico-financeira e prestar contas dos recursos recebidos no prazo máximo de 60 (sessenta) dias, contados da data do término da sua vigência, observada a forma prevista na Instrução Normativa nº 01/2005 - CGDF.\nProvidenciar a aprovação dos projetos básico e executivo de arquitetura e engenharia apresentados pela empresa contratada, em conjunto com a SES/DF.\n\nSão responsabilidades em conjunto da SECRETARIA DE ESTADO DE SAÚDE e COMPANHIA URBANIZADORA DA NOVA CAPITAL DO BRASIL –\nNOVACAP:\nProvidenciar, em conjunto com a NOVACAP, a aprovação dos projetos básico e executivo de arquitetura e engenharia apresentados pela empresa contratada, observando a qualificação técnica do seu quadro de pessoal.\nAuxiliar, em conjunto com a NOVACAP, as empresas contratadas na obtenção de aprovações prévias de projetos, os quais são de sua responsabilidade, junto aos órgãos competentes, tais como IPHAN, CEB, CAESB, CBMDF, NOVACAP, AGEFIS, DIVISA/ANVISA, COMAER, IBRAM/DF, Defesa Civil,\nExército, DETRAN.\nRealizar de comum acordo com a NOVACAP os recebimentos provisório e deﬁnitivo das obras/serviços vinculados a este Convênio, contratados pela NOVACAP.\n\n3/26\nElaborar em conjunto com a NOVACAP esclarecimentos a órgãos de controle e/ou participantes do chamamento público/licitação em face da contratação.\nIncluir o nome e marca da NOVACAP e SECRETARIA DE ESTADO DE SAÚDE em todos os atos de publicidade que envolvam o hospital objeto da presente parceria.\nReceber provisória e deﬁnitivamente os serviços contratados pela NOVACAP, em conjunto com a SES/DF, de acordo com a legislação vigente.\n\nCLÁUSULA QUARTA - DO VALOR\nO valor total do Convênio é de R$ 147.638.223,91 (cento e quarenta e sete milhões e seiscentos e trinta e oito mil e duzentos e vinte e três reais e noventa e um centavos).\nO valor do Convênio poderá ser alterado por termo aditivo, mediante plano de trabalho aprovado pelo CONCEDENTE.\n\nCLÁUSULA QUINTA - DA DOTAÇÃO ORÇAMENTÁRIA\nA CONCEDENTE se obriga a informar antes da publicação do edital de cada licitação a fonte dos recursos orçamentários que serão destacados à\nCONVENENTE, incluindo o Programa de Trabalho e a natureza de despesa respectiva.\nA despesa correrá à conta da seguinte Dotação Orçamentária:\n\nI\nUnidade Orçamentária:\n23901\nII\nPlano de Trabalho:\n10302620231400009\nIII\nNatureza da Despesa:\n449051\nIV\nFonte de Recursos:\n100000000\nV\nValor Inicial:\nR$ 4.080.916,71\nVI\nNota de Empenho:\n2023NE02999\nVII\nData de Emissão:\n24/03/2023\nVIII\nModalidade do Empenho:\n3 - GLOBAL\nIX\nEvento:\n400097 - EMPENHO ESPECÍFICO DE TRANSFERÊNCIA VOLUNTÁRIA\nAs despesas a serem executadas em exercícios futuros deverão ser objeto de apostilamento, no qual serão indicadas as dotações orçamentárias e empenhos, ou notas de movimentação de crédito, para sua cobertura.\n\nCLÁUSULA SEXTA - DA VIGÊNCIA\nO presente convênio terá vigência de 35 meses contados a partir da data de sua assinatura, podendo ser prorrogado e alterado mediante aprovação prévia dos partícipes, desde que solicitado formalmente e justiﬁcado tecnicamente, com antecedência mínima de 60 (sessenta) dias do seu vencimento.\nA vigência do Convênio será prorrogada, de oficio, quando a CONCEDENTE der causa ao atraso na liberação dos recursos, limitada a prorrogação ao exato período do atraso veriﬁcado, nos termos do inciso. IV, art. 7º, da Instrução Normativa N° 01, de 22 de Dezembro de 2005.\n\nCLÁUSULA SÉTIMA - DO PRAZO DE EXECUÇÃO\nAs obras e/ou serviços relacionados a este Convênio serão executados dentro do prazo de vigência do Convênio.\nNo caso de execução indireta, o prazo terá início a partir das expedições das respectivas ordens de serviço emitidas pela NOVACAP à empresa contratada, observados os prazos previstos no cronograma físico-ﬁnanceiro.\n\nCLÁUSULA OITAVA - DAS VEDAÇÕES\nSob pena de nulidade do ato e responsabilização do agente, é vedada a inclusão, tolerância ou admissão de cláusulas ou condições que prevejam ou permitam:\nRealização de despesas a título de taxa de administração, gerência ou similar;\nPagamento, a qualquer título, a servidor ou empregado público integrante do quadro de pessoal da Administração Direta ou Indireta do Distrito\nFederal, da União, dos Estados e dos Municípios, por serviços de consultoria ou assistência técnica;\nAditamento para alterar o objeto;\nUtilização dos recursos em finalidade diversa da estabelecida no respectivo instrumento, ainda que em caráter de emergência;\nRealização de despesas em data anterior ou posterior à sua vigência;\nAtribuição de vigência ou de efeitos financeiros retroativos;\nRealização de despesas com taxas bancárias, multas, juros ou atualização monetária, inclusive, referentes a pagamentos ou recolhimentos fora dos prazos, exceto às relativas à manutenção de contas ativas;\nTransferência de recursos para clubes, associações de servidores ou quaisquer entidades congêneres, excetuadas creches e escolas quando destinados ao atendimento pré-escolar regularmente instituído; e\nRealização de despesas com publicidade, salvo as de caráter educativo, informativo ou de orientação social, das quais não constem nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.\n\n4/26\nCLÁUSULA NONA - DA RESCISÃO E DA DENÚNCIA\nObservado o disposto nos artigos 7º, X, e 34 e 35 da Instrução Normativa nº 01/2005 da Corregedoria-Geral do Distrito Federal, este Convênio poderá ser rescindido por qualquer das partes em função de inadimplemento de quaisquer das cláusulas pactuadas, e, ainda, desde que haja conveniência para a Administração Pública, poderá ser denunciada por ato unilateral de qualquer das partes, que, em qualquer caso, continuarão responsáveis pelas obrigações contraídas durante o período de vigência do ajuste e farão jus aos benefícios adquiridos nesse mesmo período.\nO prazo de antecedência mínima para a notificação da denúncia pelo partícipe denunciante é de 60 (sessenta) dias.\n\nCLÁUSULA DÉCIMA - DA FISCALIZAÇÃO E RECEBIMENTO\nAs obras e/ou serviços relacionados a este Convênio e previstos em cada Ordem de Serviço serão ﬁscalizadas e recebidas de acordo com o disposto na Lei nº 13.303/2016, no Regulamento de Licitações e Contratos, normas internas da NOVACAP sobre gestão e fiscalização contratual e IN/CGDF nº\n1/2005.\nA NOVACAP se responsabiliza apenas pela execução do objeto deste convênio, não tendo nenhuma responsabilidade quanto ao uso ou destinação do local da obra após o Termo de Recebimento Provisório.\n\nCLÁUSULA DÉCIMA PRIMEIRA - DA PUBLICAÇÃO E REGISTRO\nA eﬁcácia deste Convênio ﬁca condicionada à publicação de forma resumida, a expensas da CONCEDENTE, na Imprensa Oﬁcial, até o quinto dia útil do mês seguinte ao de sua assinatura.\n\nCLÁUSULA DÉCIMA SEGUNDA - DOS CASOS OMISSOS\nOs casos omissos no presente instrumento serão solucionados de comum acordo pelas partes deste Convênio, por meio de decisão apostilado no presente instrumento.\n\nCLÁUSULA DÉCIMA TERCEIRA - DO FORO\nFica eleito o foro de Brasília, Distrito Federal, para dirimir quaisquer dúvidas relativas ao cumprimento do presente Convênio. E, por estarem justos e acordados, ﬁrmam as partes o presente instrumento, para que produza efeitos legais.\n\nCLÁUSULA DÉCIMA QUARTA - DO CUMPRIMENTO AO DECRETO DISTRITAL Nº 34.031/2012\nHavendo irregularidades neste Convênio, entre em contato com a Ouvidoria de Combate à Corrupção, no telefone 0800.6449060.\n\nANEXO - PLANO DE TRABALHO\n\nMINUTA 02 (De acordo com ata 018 - Doc. nº 108881187)\nPLANO DE TRABALHO - Anexo I\n( ) CONTRATO( X ) CONVÊNIO( ) COOPERAÇÃO( ) ACORDO( ) N/A\n\n1. DADOS CADASTRAIS\nÓRGÃO/ENTIDADE PROPONENTE\nCNPJ\nCompanhia Urbanizadora da Nova Capital do Brasil - NOVACAP\n00.037.457/0001-70\nENDEREÇO\nSIA Setor de Áreas Públicas, Lote B\nCIDADE\nUF\nESFERA\nADMINISTRATIVA\nGuará\nDF\n70.215-000\n\nDDD\nTELEFONE\nFAX\nE-MAIL\n\n5/26\n61\n3403-2300\n\nCONTA CORRENTE\nBANCO\nAGÊNCIA\nPRAÇA DE\nPAGAMENTO\n\nFernando Rodrigues Ferreira Leite\n131.653.806-00\nNº RG/ÓRGÃO EXPEDIDOR\nCARGO\nFUNÇÃO\nMATRÍCULA\n1.142.293-SSP/MG\nDiretor Presidente\n\n0973488-0\nRenato Sousa Santanna\n611.644.701-59\nNº RG/ÓRGÃO EXPEDIDOR\nCARGO\nFUNÇÃO\nMATRÍCULA\n1.265.711 SSP/DF\nDiretor Financeiro\n\n0073737-2\nENDEREÇO RESIDENCIAL\nSIA Setor de Áreas Públicas, Lote B, Brasília/DF, de acordo com o artigo 72 da lei n. 10.406, de 10 de janeiro de 2002 (Código Civil)\n70.215-000\n\nÓRGÃO/ENTIDADE INTERVENIENTE\nCNPJ:\n\nENDEREÇO\n\nCIDADE\nUF\nESFERA ADMINISTRATIVA\n\nDDD\nTELEFONEFAX\nE-MAIL\n\nCONTA CORRENTE\nBANCO\nAGÊNCIAPRAÇA DE PAGAMENTO\n\n6/26\n\nNº RG/ÓRGÃO EXPEDIDORCARGO\nFUNÇÃO MATRÍCULA\n\nENDEREÇO RESIDENCIAL\n\nÓRGÃO/ENTIDADE CONCEDENTE\nCNPJ:\nDistrito Federal, por intermédio da Secretaria do Estado de Saúde\n37.243.908/0001-36\nENDEREÇO\nSetor de Rádio e TV Norte (SRTVN) 701, Via W5 Norte, Lote D, Edifício PO 700, 1º e 2º andar, Brasília/DF, de acordo com o artigo 72 da lei n. 10.406, de 10 de janeiro de 2002 (Código Civil)\nCIDADE\nUF\nESFERA\nADMINISTRATIVA\nBrasília\nDF\n70.719-040\nAdministração direta\nDDD\nTELEFONE\nFAX\nE-MAIL\n61\n99307-7389\n\nCONTA CORRENTE\nBANCO\nAGÊNCIA\nPRAÇA DE\nPAGAMENTO\n\nLucilene Maria Florêncio de Queiroz\n561.015.204-63\nNº RG/ÓRGÃO EXPEDIDOR\nCARGO\nFUNÇÃO\nMATRÍCULA\n2.871.945 - SSP/PE\nSecretária de Estado\n\n140975-1\nENDEREÇO RESIDENCIAL\n\n7/26\nSetor de Rádio e TV Norte (SRTVN) 701, Via W5 Norte, Lote D, Edifício PO 700, 1º e 2º andar,\nBrasília/DF, de acordo com o artigo 72 da lei n. 10.406, de 10 de janeiro de 2002 (Código Civil)\n70.297-400\n\n2. DESCRIÇÃO DO PROJETO\nTÍTULO DO PROJETO\nPERÍODO DE VIGÊNCIA\nConstrução do Hospital do Recanto das Emas da Secretaria de Estado de Saúde do Distrito\nFederal.\n35 meses\nINÍCIO\nMÊS 1\nTÉRMINO\nMÊS 35\nIDENTIFICAÇÃO DO OBJETO\nCelebração de convênio entre Secretaria de Estado de Saúde do Distrito Federal e a Novacap, com vistas à construção do\nHospital do Recanto das Emas.\nJUSTIFICATIVA DA PROPOSIÇÃO\n\nINTRODUÇÃO\n\nEm atenção ao disposto no art. 2º, da Instrução Normativa n. 01, de 22 de dezembro de 2005, da antiga Corregedoria-Geral do\nDistrito Federal, a qual disciplina a celebração, o emprego de recursos e a correspondente prestação de contas de convênios, acordos, ajustes e outros instrumentos congêneres, pelos órgãos e entidades da Administração Direta e Indireta do\nDistrito Federal tendo como objetivo a execução de programa, projeto ou atividade de interesse recíproco, apresenta-se as justificativas para a proposição de ajuste entre a Secretaria de Estado de Saúde (SES/DF) e a NOVACAP, com vistas à construção de três hospitais: Hospital do Recanto das Emas, Hospital de São Sebastião e Hospital Ortopédico do\nGuará, da Secretaria de Estado de Saúde do Distrito Federal.\n\nConforme orientação da SES-DF e acordado na 11ª reunião do GT Saúde, de 12.01.2023, deverá ser celebrado um convênio para cada hospital (Doc. nº 103656782). Dessa forma, este instrumento visa a construção do Hospital do Recanto das Emas da\nSecretaria de Estado de Saúde do Distrito Federal.\n\nDAS COMPETÊNCIAS INSTITUCIONAIS DOS PARTÍCIPES\n\nA Companhia Urbanizadora da Nova Capital do Brasil - NOVACAP, constituída na forma da Lei nº 2.874, de 19 de setembro de\n1956, é uma empresa pública, sob a forma de sociedade por ações, integrante da Administração Indireta do Distrito Federal, com personalidade jurídica, regida pela Lei nº 5.861 de 12 de dezembro de 1972, pela Lei nº 4.545 de 10 de dezembro de 1964.\nConforme art. 2º do Estatuto Social:\nArt. 2º NOVACAP tem por objeto social:\nI - o gerenciamento e a execução de obras e serviços de urbanização e construção civil de interesse do Distrito Federal, diretamente ou por contrato com entidades públicas ou privadas, bem como a prática de todos os demais atos concernentes aos seus objetivos sociais os quais poderão ser executados em qualquer parte do Território Nacional, observadas as normas de gestão orçamentária e financeira aplicáveis.\n\n8/26\nII - a fiscalização de obras públicas de infraestrutura mediante a celebração de convênios e contratos com órgãos e entidades da administração direta e indireta e com organismos internacionais para a prestação de serviços técnicos especializados;\nIII - o desenvolvimento de estudos e projetos.\n§ 1º O objeto social definido no caput compreende as atividades de elaboração, análise e aprovação de projetos de drenagem e pavimentação, bem como a execução, fiscalização e gerenciamento, direta ou indiretamente, das obras e serviços de engenharia, arquitetura, urbanização, drenagem pluvial, pavimentação, conservação de áreas verdes, paisagismo no Distrito\nFederal.\n§ 2º A consecução de seus objetivos se dará conforme demanda do Governo do Distrito Federal, de seus Órgãos, Autarquias,\nFundações e demais Empresas e Entidades que compõem a sua estrutura administrativa, mediante a correspondente destinação e disponibilização dos recursos orçamentários e financeiros necessários e suficientes para o seu atendimento.\n§ 3º No esforço dirigido ao alcance dos objetivos, os agentes de governança da NOVACAP devem zelar pela viabilidade econômico-financeira da empresa, agir para reduzir as externalidades negativas de suas operações e aumentar as positivas, considerando os diversos capitais envolvidos, sejam eles intelectuais, financeiros, manufaturados, humanos, sociais, ambientais, reputacionais e outros observáveis no curto, médio e longo prazos.\n\nA NOVACAP executa serviços de engenharia e arquitetura, mas como uma empresa pública dependente do Governo do Distrito\nFederal, não dispõe de recursos próprios para execução das obras ou serviços demandados, por esta razão, para a execução de qualquer obra ou serviço é imprescindível o encaminhamento da demanda pelo órgão responsável, estabelecendo as prioridades e disponibilizando os recursos necessários à consecução dos objetivos pretendidos.\nConsiderando que:\n\nA Companhia Imobiliária de Brasília (Terracap), criada pela Lei nº. 5.861, de 12 de dezembro de 1972, é empresa pública do\nGoverno do Distrito Federal que tem por objetivo a execução, mediante remuneração, das atividades imobiliárias de interesse do Distrito Federal, compreendendo a utilização, aquisição, administração, disposição, incorporação, oneração ou alienação de bens.\nA partir de 1997, passou a exercer a função de Agência de Desenvolvimento do Distrito Federal na operacionalização e implementação de programas e projetos de fomento e apoio ao desenvolvimento econômico e social do Distrito Federal, nos termos do Decreto nº 18.061/1997.\nA legislação em vigor não era suficiente para afirmar a Terracap como Agência de Desenvolvimento, sendo, em diversas ocasiões alvo de questionamentos por parte dos órgãos de controle. Assim, foi sancionada a Lei Distrital nº 4.586 de 13 de julho de 2011.\nA partir de então, a empresa foi autorizada de forma definitiva a atuar na função de Agência de Desenvolvimento do Distrito\nFederal, por meio da proposição, operacionalização e implementação de programas e projetos de desenvolvimento econômico e social de interesse do Distrito Federal, podendo para tanto executar as seguintes ações:\n→ Operacionalização das atividades imobiliárias, de modo a gerar recursos para o investimento em infraestrutura econômica e social, bem como assegurar a sustentabilidade de longo prazo de suas receitas;\n→ Promoção, direta ou indireta de investimentos em parcelamentos do solo, infraestrutura e edificações com vistas à implantação, no interesse do Distrito Federal, de programas e projetos de:\n- expansão urbana e habitacional;\n- desenvolvimento econômico, social, industrial e agrícola;\n- desenvolvimento do setor de serviços;\n- desenvolvimento tecnológico e de estímulo à inovação;\n- construção, manutenção e adequação física e operacional de bens imóveis destinados à prestação de serviços públicos.\n[...]\nCom essa alteração o objeto social da Terracap está plenamente compatibilizado com a nova dimensão dada ao seu negócio organizacional, deixando-a institucionalmente apta à satisfação de suas novas demandas como agência responsável pelo desenvolvimento da Capital da República1.\n\n9/26\nComo beneficiário direto da parceria de que trata o presente Plano de Trabalho está a Secretaria de Estado de Saúde, que conforme disposto no sítio eletrônico https://www.saude.df.gov.br/secretaria:\n\nA Secretaria de Saúde é o órgão do Poder Executivo do Distrito Federal (DF) responsável pela organização e elaboração de planos e políticas públicas voltados para a promoção, prevenção e assistência à saúde.\nÉ função da Secretaria de Saúde dispor de condições para a proteção e recuperação da saúde da população, reduzindo as enfermidades, controlando as doenças endêmicas e parasitárias e melhorando a vigilância à saúde, garantindo, assim, mais qualidade de vida aos moradores do Distrito Federal.\nMISSÃO\nGarantir ao cidadão acesso universal à saúde mediante atenção integral e humanizada\nVISÃO\nSer um sistema de saúde que a população conheça, preze e confie, excelência e referência na atenção integral à saúde, apresentando os melhores indicadores de saúde do país\nVALORES\nValorização do servidor, ética, compromisso, respeito e humanização\n\nConseguinte seus papéis institucionais pretende-se estabelecer a parceria em benefício da população do Distrito Federal.\n\nDAS RAZÕES QUE JUSTIFICAM A CELEBRAÇÃO DO AJUSTE E CONVERGÊNCIA DE INTERESSES DOS\nPARTÍCIPES\n\nA SES-DF encaminhou Ofício nº 6995 - SES/GAB (Doc. SEI/GDF nº 97304189), em 05 de outubro de 2022, constante no Processo SEI/GDF 00060-00470968/2022-08 que informou tratar-se de obras prioritárias do Governo, de acordo com os termos transcritos a seguir:\nCumprimentando-o cordialmente, encaminhamos os autos a vossa senhoria para informar que no âmbito do gabinete da\nSecretaria de Estado de Saúde do Distrito Federal, o servidor Vinícius Lopes de Lima, matrícula: 179.423x, assessor especial, será o representante institucional para fazer a interlocução com as áreas técnicas da Secretaria de Estado de Saúde a respeito da construção dos seguintes hospitais:\n1 ) Hospital Regional de São Sebastião;\n2) Hospital Regional do Guará;\n3) Hospital do Recanto das Emas;\nAproveitando o ensejo, informamos que os três hospitais estão dentro das obras prioritárias do Governo do Distrito Federal e nos colocamos a disposição para quaisquer esclarecimentos.\nAdicionalmente, ressaltamos que o ofício a inicial foi ",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      },
+      {
+        "id": 7,
+        "texto": "[STATUS_OMITIDO]",
+        "mascarado": true,
+        "termo_original": "cancelado",
+        "categoria": "cancelamento"
+      },
+      {
+        "id": 8,
+        "texto": " por motivo de erro na formatação, entretanto, apresenta o mesmo teor deste.\nDesde já, agradecemos a cordialidade.\n\nNa sequência, foi encaminhado Ofício Nº 7017/2022 - SES/GAB (Doc. SEI/GDF nº 97362853), de 07 de outubro de 2022, nos seguintes termos:\n\nCumprimentando-o cordialmente, versa o presente expediente sobre a construção do Hospital do Guará, Hospital do Recanto das Emas e Hospital de São Sebastião.\nConsiderando reunião ocorrida no Palácio do Buriti às 10:00 a.m do dia 07/10/2022 para tratar de questões mais específicas do assunto em tela e que contou com a participação da Secretária de Estado de Saúde do Distrito Federal, do\nSubsecretário de Infraestrutura da Saúde, representantes da NOVACAP, o Secretário de Governo e representantes do IGES-\nDF.\n\n10/26\nEncaminhamos os autos a vossa senhoria para registrar informações adicionais a respeito da construção dos três hospitais elencados à inicial e que foram debatidos no citado encontro:\n1) Hospital do Guará: Ficou acordado na reunião que será de 150 leitos e estará localizado no seguinte logradouro: SRIA II\nQE 23, Lote C - Guará II;\n2) Hospital do Recanto das Emas: Ficou acordado na reunião que será de 100 leitos e estará localizado no seguinte\nlogradouro: Quadra 104/105, setor hospitalar, lote 25;\n3) Hospital de São Sebastião: Ficou acordado na reunião que será de 100 leitos e estará localizado no seguinte logradouro:\nSetor, LTM Industrial Borá do Manso, A/E.\n\nDiante da demanda da SES-DF, a NOVACAP instituiu GRUPO DE TRABALHO, conforme Instrução 380 (Doc. nº 97670885), em conjunto com a Secretaria de Estado de Saúde do Distrito Federal, visando:\n\nA elaboração dos elementos técnicos, condução e acompanhamento processual para realização de licitação e execução da obra de 03 (três) Unidades Hospitalares, a serem implantadas, da seguinte forma:\na) Hospital Regional do Guará: 01 (uma) Unidade na Administração Regional do Guará, com 150 leitos, localizada no logradouro SRIA II QE 23, Lote C - Guará II;\nb) Hospital Regional de São Sebastião: 01 (uma) Unidade na Administração Regional de São Sebastião, com 100 leitos, localizada no logradouro Setor LTM Industrial Borá do Manso A/E; e,\nC) Hospital Regional do Recanto das Emas: 01 (uma) Unidade na Administração Regional Recanto das Emas, com 100 leitos, localizada no Setor Hospitalar, Quadra 104/105, Lote 25.\n\nConsiderando que todas as demandas encaminhadas à NOVACAP deverão ser instruídas com manifestação do órgão proprietário ou responsável pertinente a cada caso, com dados mínimos necessários a garantia da viabilidade técnica e legal do pleito, consubstanciados conforme PROCEDIMENTO 001 - FORMULÁRIO PARA FORMALIZAÇÃO DE DEMANDA:\n\nNo caso em específico, por se tratar de construção, os autos deverão ser instruídos pela Secretária de Estado de Saúde do\nDF , com a apresentação de:\n1- Localização da área ;\n2- Anuência da demanda oficial do proprietário e/ou representante legal da instituição;\n3- Fonte de Recursos Financeiros;\n4- Titularidade do lote ;\n5- Programa de Necessidades ;\n6- Planta de Urbanismo georreferenciada – GEOPORTAL/SISDUC/SEDUH ;\n7- Cópia das Especificações de Usos e Parâmetros Urbanísticos – LUOS ;\n8- Projeto de Arquitetura aprovado ;\n9- Consulta de interferências das Concessionárias de Serviços Públicos;\n10- Celebração de Convênio entre a interessada e a NOVACAP ;\n11- Levantamento Topográfico ;\n12- Sondagem ;\n13- Licença/Autorização Ambiental não é impeditiva para elaboração de projeto.\"\n\nhttps://sei.df.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=123245929&infra_sis…\n11/26\nConsiderando que, após solicitação de documentos acima relacionados por parte da NOVACAP à SES-DF (Doc. nº 98055718) e realização da primeira reunião da equipe técnica, conforme ata 001/2022 (Doc. nº 98047849), em 17.10.2022, foi elaborada nova Instrução, de número 398 (Doc. nº 98693389) alterando a coordenação geral para vinculação direta à presidência da\nNOVACAP. Adicionalmente, foi comunicada à SES-DF quanto as alterações ocorridas, conforme ofício 5333 (Doc. nº\n98717761) de 27 de outubro de 2022.\n\nNa sequência, em 04.11.2022, ocorreu a segunda reunião da equipe técnica, conforme ata 002/2022 (Doc. nº 99238419), onde foi apresentado o programa de necessidades preliminar do Hospital do Recanto das Emas, faltando, ainda, os programas de necessidades dos demais hospitais.\n\nAinda no intuito de cumprir o atendimento aos documentos necessários para início das atividades técnicas de elaboração do anteprojeto de arquitetura pela NOVACAP, a SES-DF encaminhou parte dos documentos solicitados a partir do envio do ofício\n364 (Doc. nº 99824888) e do ofício nº 7914 (Doc. nº 100048681).\n\nEm 18.11.2022, foi realizada a terceira reunião, conforme ata 003/2022 (Doc. nº 100265080) onde foi acordado pelos representantes legais da NOVACAP e da SES-DF a necessidade de celebração de convênio nos termos aqui estabelecidos.\n\nEm 25 de novembro de 2022, foi realizada reunião (ata 004/2022 - Doc. nº 100756596), onde foi acordado que as tratativas para celebração do convênio seguirão com informações preliminares quanto a recursos financeiros e orçamentários e que serão ajustadas por termos aditivos quando obtidas suas confirmações, como se segue:.\nConvênio:\nA NOVACAP informou que é possível celebrar convênio com dados preliminares de fonte de recursos e valor estimativo, informando também que, no momento em que houver mais detalhes do projeto e quando a SES-DF tiver a disponibilidade financeira e orçamentária, o convênio poderá ser ajustado/alterado a partir da celebração de termos aditivos.\nDiante do exposto, ficou acordado que a NOVACAP encaminhará processo à SES-DF no dia 29.11, terça - feira, com minuta de convênio e de plano de trabalho para avaliação da SES-DF.\nE, finalmente, diante da orientação da SES-DF e acordado na 11ª reunião do GT Saúde, de 12.01.2023, deverá ser celebrado um convênio para cada hospital (Doc. nº 103656782). Dessa forma, este instrumento visa a construção do Hospital Regional do\nRecanto das Emas da Secretaria de Estado de Saúde do Distrito Federal. .\n\nAssim sendo e diante do exposto, considerando que é especialidade da NOVACAP a realização de projetos de arquitetura e engenharia, de licitações e execução e fiscalização de obras e serviços, a Secretaria de Estado de Saúde atuará no Convênio, na qualidade de Concedente, dispondo recursos necessários à implantação do referido hospital, atendendo as necessidades da população local e as demandas do Governo do Distrito Federal.\n\nDA DESCRIÇÃO DO OBJETO A SER EXECUTADO E ANDAMENTO DOS TRABALHOS\n\nO objeto é a construção do Hospital do Recanto das Emas da Secretaria de Estado de Saúde do Distrito Federal, conforme detalhamento a seguir.\n\nO Hospital do Recanto das Emas - HRE deverá estar localizado no Setor Hospitalar, Quadra 104/105, Lote 25, no Recanto das Emas, no Distrito Federal, conforme mostrado na Figura 1 a seguir.\n\nFigura 1 - Localização do futuro Hospital do Recanto das Emas - HRE a ser localizado na Quadra 104/105, Lote 25, no\nRecanto das Emas\n\n12/26\nFonte: Google Earth (adaptado)\n\nObserva-se na planta do lote apresentada acima que já existe no endereço a CLÍNICA DA FAMÍLIA e há a previsão de construção de um CAPS, conforme processo nº 00060-00396244/2020-15. Contudo, há uma área de aproximadamente 30.000 m² disponível para construção e implantação do HRE.\n\nOutros documentos foram encaminhados pela DEA/SINFRA da SES-DF, como se segue:\n\nPlanta de Urbanismo GEOPORTAL - Recanto das Emas parte 1 (99698021)\nPlanta de Urbanismo GEOPORTAL - Recanto das Emas parte 2 (99698526)\nObs.: Informamos que essas informações estão disponíveis no GEOPORTAL, na camada \"Cadastro Territorial/Lotes\nRegistrados\".\nObs.: As Normas de Edificação, Uso e Gabarito estão disponíveis no GEOPORTAL, na camada \"Lei de Uso e Ocupação do\nSolo - LUOS/Lote LUOS\"\n\nE foram demandadas as seguintes consultas de interferência de redes:\nRede Elétrica e Iluminação Pública (NEOENERGIA) - Processo SEI 00060-00525336/2022-81\nRede de Abastecimento de Água Potável e Coleta de Esgoto Sanitário (CAESB) - Processo SEI 00060-00524895/2022-73\nDrenagem de Águas Pluviais (NOVACAP) - Processo SEI 00060-00525380/2022-91\nConforme estudo de demandas e programa de necessidades constante no processo nº 00060-00470968/2022-08, a Região\nAdministrativa Recanto das Emas (RA XV) foi criada em 28 de julho de 1993 pela Lei nº 510/93 e regulamentada pelo Decreto\n\n13/26 nº 15.046/93 para atender o programa de assentamento do Governo do Distrito Federal e erradicar, principalmente, as invasões localizadas na RA I – Brasília, completando 29 anos em 2022.\n\nO Recanto das Emas possui área de 10.261,85 hectares, e é resultado da distribuição de lotes dentro do Programa Habitacional do Governo do Distrito Federal com a desapropriação de chácaras que pertenciam à Fundação Zoobotânica, cuja previsão era de 86 mil habitantes. Contudo, a projeção estimada para 2022, segundo a CODEPLAN, aponta que a população urbana é de\n139.095 pessoas, sendo 51,8% do sexo de nascimento feminino e idade média era de 31,9 anos.\n\nPor ser uma das regiões administrativas mais carentes do Distrito Federal e contar com 84% de sua população dependente do\nSUS, é imprescindível a construção de um hospital que atenda as demandas pelos serviços de saúde, a fim de se evitar a grande necessidade de deslocamento a que essa população se submete todas as vezes que procura atendimento médico, uma vez que a UPA tem capacidade de atendimento e internação insuficientes, vez que a projeção de crescimento populacional na região do Recanto da Emas continuará ascendente e a região passará da 9ª mais populosa do Distrito Federal em 2020 para a\n6ª mais populosa já em 2025.\n\nAdicionalmente, destaca-se que a Região de Saúde Sudoeste, onde está inserida a cidade do Recanto das Emas, é composta por\n2 Hospitais Regionais, 3 Policlínicas, 32 UBS e 3 UPAS. Porém, foi informado pela SES-DF que somente de usuários do\nRecanto das Emas, foram realizados 18.410 atendimentos no HRT e HRSam e 27.659 na UPA Recanto das Emas.\n\nApós diversas reuniões realizadas na Novacap e na SES-DF, o programa de necessidades (Doc. nº 99765823) foi alterado e validado pelas áreas técnicas da SES-DF, conforme programa de necessidades, versão 3, de 21.12.2022, Doc. nº 103239702, do processo nº 00060-00470968/2022-08 (recebido pela Novacap em 29.12.2022), o que resumimos a seguir:\n\n1º Bloco de ambulatório, destinado a prestação de assistência em regime de não internação e servirá de suporte para a clínica cirúrgica visando o atendimento do paciente egresso pós cirurgia.\n2º Bloco - Unidade Funcional de Atendimento Imediato, destinado à assistência de pacientes, com ou sem risco de vida, cujos agravos à saúde necessitam de pronto atendimento.\n3º Bloco - Unidade Funcional de Internação Geral, destinado à acomodação e assistência do paciente internado por um período igual ou maior que 24 horas.\n4º Bloco - Unidade Funcional de Internação Intensiva, destinado a abrigar pacientes que requeiram assistência médica, de enfermagem, laboratorial e radiológica ininterrupta.\n\n14/26\n5º Bloco - Unidade Funcional Centro Cirúrgico, destinado ao desenvolvimento de atividades cirúrgicas, bem como à recuperação pós-anestésica e pós operatória imediata.\n6º Bloco - Unidade Funcional de Apoio Diagnóstico e Terapia, destinado à realização de análises clínicas necessárias ao diagnóstico e à orientação terapêutica de pacientes, será composta pelos laboratórios de hematologia, parasitologia, urinálise, bacteriologia ou microbiologia e bioquímica.\nDestinado à realização de análises clínicas necessárias ao diagnóstico e à orientação terapêutica de pacientes, será composta pelos laboratórios de hematologia, parasitologia, urinálise, bacteriologia ou microbiologia e bioquímica.\nRadiologia;\nTomografia;\nUltrassonografia.\nAgência transfusional.\n\n7º Bloco - Unidade e Apoio Técnico para Nutrição e Dietética, destinado a atender os pacientes de internação.\nDimensionamento para preparo de alimentos = 400 refeições por horário;\nRefeitório para 40 lugares;\nCopa central;\nLactário;\nDemais áreas de apoio.\n8º Bloco - Unidade de Apoio Técnico Farmácia Hospitalar, destinado a programar, receber, estocar, preparar, controlar e distribuir medicamentos ou afins e/ou manipular fórmulas magistrais e oficinais.\nFarmácia central;\nFarmácias satélites = 03 (Unidade de Pronto Atendimento, Unidade de Internação e Unidade de Terapia Intensiva.\n\n15/26\n9º Bloco - Unidade de Apoio Técnico Central de Material Esterilizado (CME), destinado à recepção, expurgo, limpeza, descontaminação, preparo, esterilização, guarda e distribuição dos materiais utilizados nas diversas unidades de um estabelecimento de saúde.\n\n10º Bloco - Unidade Funcional de Ensino e Pesquisa, destinado aos ambientes de apoio ao ensino a a pesquisa.\n\n02 salas de aula;\nAuditório com 50 lugares;\nBiblioteca;\nSala de vídeo conferência;\nSalas para COREME, NEPS, NUAPES, comissões, sigilo;\nDemais áreas de apoio.\n11º Bloco - Unidade Funcional de Apoio Administrativo, destinado ao desenvolvimento das atividades administrativas do estabelecimento de saúde.\n12º Bloco - Unidade Funcional de Apoio Logístico de Processamento de Roupas, composto por: Lavanderia (Processamento de Roupa), Central de Administração de Materiais e Equipamentos, área de Manutenção, área de Conforto e Higiene, Limpeza e\nZeladoria, Segurança e Vigilância e Infraestrutura Predial.\n13º Bloco - Unidade Funcional de Apoio Logístico de Administração de Materiais e Equipamentos, composto por: Central de Administração de Materiais e Equipamentos; Manutenção; Conforto e Higiene; Limpeza e Zeladoria; e Segurança e\nVigilância.\n14º Bloco - Unidade Funcional de Apoio Logístico de Infraestrutura Predial, composto por: subestação, geração de energia, equipamentos de ar condicionado, casa de bombas, reservatórios, tratamento de água, dentre outros.\n\nNa sequência, estão sendo elaborados os demais documentos técnicos para licitação, quais sejam: anteprojeto de arquitetura, memoriais descritivos de todas as disciplinas, estimativa de preços, cronograma, matriz de risco e projeto básico de licitação\n\nDOS RECURSOS PARA REALIZAÇÃO DAS METAS\n\nA NOVACAP, como uma empresa pública dependente do Governo do Distrito Federal, não dispõe de recursos próprios para execução das obras ou serviços demandados, por esta razão, para a execução de qualquer obra ou serviço é imprescindível o encaminhamento da demanda pelo órgão responsável, estabelecendo as prioridades e disponibilizando os recursos necessários à consecução dos objetivos pretendidos, ou ainda, indicando os recursos reservados para constar no orçamento da NOVACAP.\n\nAssim, ressalta-se que a licitação e contratação do objeto vinculado ao instrumento a que se refere este Plano de Trabalho somente terão prosseguimento após confirmação da disponibilidade orçamentária de responsabilidade da parte interessada na sua realização ou por disponibilidade mediante emenda parlamentar, ou então, por já constar reservado no orçamento próprio da\nNOVACAP.\n\nRessalta-se, ainda, que não haverá repasse de recursos financeiros para os serviços prestados diretamente pela NOVACAP, haja vista a dependência da NOVACAP de recursos do tesouro do DF para seu custeio e investimento.\n\nPara fins de celebração do Convênio foi elaborada inicialmente a estimativa por ordem de grandeza dos três hospitais a serem construídos, em destaque a estimativa por ordem de grandeza elaborada com as informações existentes, até o momento, conforme quadro a seguir:\n\n16/26\n\nDiante disso, o valor total estimado para o Convênio é de R$147.638.223,91 (cento e quarenta e sete milhões e seiscentos e trinta e oito mil e duzentos e vinte e três reais e noventa e um centavos), exceto valores para: Pass-Through, Ampliação de vias, Ampliação de redes externas ao lote, Central de gases medicinais, Equipamentos de diálise peritoneal, insumos para realização das atividades do hospital, Poltronas de auditório, Mobiliário administrativo a ser patrimoniado,\nEquipamentos de informática das área de trabalho e Equipamentos de cozinha (câmaras de congelamento e de resfriamento, antecâmaras e estantes para para câmaras frias, caldeirões insdustrias e balcões de distribuição), os quais serão mensurados posteriormente.\n\nOs valores correspondentes aos itens citados acima serão objeto de termos aditivos ao convênio, tendo em vista que se encontram em definição pela SES-DF e em estimativa pela NOVACAP.\n\nDO PRAZO DE VIGÊNCIA\n\nHaja vista que a NOVACAP é regida pela Lei 13.303/2016, que estabeleceu um regime próprio para realização de licitações e contratos no âmbito das estatais, que após período de 2 anos da publicação passou a vigorar, obrigatoriamente, em todas as estatais brasileiras a partir de junho de 2018, contando ainda com o Regulamento de Licitações e Contratos da NOVACAP, que, em seu art. 264, prevê recebimentos provisórios e definitivos, este no prazo de até 90 dias, dessa feita, considera-se prazo de 4 meses (120 dias) para as devidas instruções processuais de encerramento contratual, e sujeita a variação em razão de demandas da Comissão de Recebimento de Obras e Serviços da NOVACAP.\n\nEm relação à execução das metas, especialmente no que tange aos procedimentos licitatórios, os prazos são estimados, haja vista situações imprevisíveis e de difícil mensuração, tais como, demandas judiciais, ações de órgãos de controle, recursos e impugnações em geral.\n\nO Cronograma de execução levou em conta a estimativa por ordem de grandeza apresentada em 4 - DOS RECURSOS PARA\nREALIZAÇÃO DAS METAS , que considera os seguintes prazos:\n\n17/26\nPortanto, demonstrado inicialmente o interesse do Distrito Federal, por intermédio da Secretaria de Estado de Saúde na formalização do Convênio, em face da necessidade de realização de licitação para execução da obra, essa última sujeita a fatores independentes da vontade das partes, tais como demandas judiciais, de controle externo e das próprias licitantes, da disponibilização orçamentária e financeira, os quais são de difícil mensuração, propõe-se o prazo de vigência do presente ajuste de 35 (TRINTA e CINCO) meses.\n\nCONSIDERAÇÕES FINAIS\nO presente Plano de Trabalho visa fomentar a celebração de Convênio entre a NOVACAP (Convenente) e a Secretaria de\nEstado de Saúde (Interveniente), com o objetivo de construção do Hospital do Recanto das Emas da SES-DF.\n\nPortanto, o instrumento escolhido pelas partes, celebração de Convênio, faz convergir esforços da Administração direta e indireta para viabilizar a implantação desse importante equipamento público para melhoria da qualidade de vida da população do DF.\n\nHá de se destacar, por fim, que, após a entrega provisória das obras, a contratada fará a desmobilização do canteiro, e, portanto, o proprietário (SES/DF) deverá assumir a posse do bem, haja vista que o prazo que decorrerá até a emissão do\nTermo de Recebimento Definitivo destina-se à observação final quanto a eventuais vícios e/ou imperfeições durante a utilização do objeto contratado para seu aceite permanente.\n\n18/26\nDiante de tal fato, de comum acordo, a SES/DF participará dos procedimentos relativos ao recebimento provisório do objeto em conjunto com a NOVACAP, e, observado o atendimento aos termos do Edital e do Contrato, emitirão o Termo de Recebimento Provisório e, transcorrido o período de observação previsto no Certame, o Termo de Recebimento\nDefinitivo.\n\nNOTA: Esclarece-se que o cronograma foi formatado para impressão ou gerar arquivo \".pdf\" em formato paisagem.\n\nReferências Bibliográficas:\n1. DISTRITO FEDERAL. Terracap. Quem Somos. Disponível em https://www.terracap.df.gov.br/index.php/conheca-a-\nterracap, acesso em 14 Mai 2021.\n2. DISTRITO FEDERAL. Agência Brasília. Artigo: Criação da RA Arniqueira é aprovada no Conplan nesta quinta (8).\nDisponível em https://www.agenciabrasilia.df.gov.br/2019/08/08/criacao-da-ra-de-arniqueira-e-aprovada-no-conplan-nestaquinta-8/, acesso em 14 Mai 2021.\n3. SINDUSCON-PR. Sindicato da Indústria da Construção Civil. Economia - índices. Disponível\nem: https://sindusconpr.com.br/incc-di-fgv-310-p, acesso em 26 Ago 2022.\n\nOBJETIVO\nConstrução de três hospitais: Hospital do Recanto das Emas, Hospital de São Sebastião e Hospital Clínico Ortopédico do Guará, da Secretaria de Estado de Saúde do Distrito Federal.\nMETAS\nM.1 Elaboração do estudo de demanda, programa de necessidades e listagem de equipamentos pela SES-DF\nM.1.1 Construção do Hospital do Recanto das Emas;\n\nM.2 Elaboração de documentos técnicos para licitação de obras/serviços: anteprojeto de arquitetura, memoriais descritivos, estimativa de preços, cronograma, matriz de risco e projeto básico de licitação pela NOVACAP\nM.2.1 Construção do Hospital do Recanto das Emas;\n\nM.3 Aprovação do projeto básico de licitação pela SES-DF e NOVACAP, definição de recursos financeiros pela SES-DF, preparação de editais, análise jurídica pela NOVACAP\nM.3.1 Construção do Hospital do Recanto das Emas;\n\nM.4 Realização de licitações, publicação dos documentos das licitação(ões), homologação de licitação(ões), adjudicação do objeto e contratação da vencedora do certame pela NOVACAP\nM.4.1 Construção do Hospital do Recanto das Emas;\n\nM.5 Elaboração dos projetos, emissão de licenças, execução indireta de obras/serviços e comissionamentos decorrentes do ajuste pela CONTRATADA\n\n19/26\nM.5.1 Construção do Hospital do Recanto das Emas. Desembolso de acordo com o cronograma físico financeiro de execução do objeto;\n\nM.6 Aquisição de equipamentos decorrentes do ajuste (valores serão informados a posterior) pela CONTRATADA\nM.6.1 Construção do Hospital do Recanto das Emas. Desembolso de acordo com o cronograma físico financeiro de execução do objeto;\n\nM.7 Execução de controle, acompanhamento, fiscalização, preparação de medições, atesto de faturas, emissão de atestados de execução, pagamentos, bem como aplicação, no caso de descumprimento contratual, das sanções administrativas legais à empresa contratada da obra/serviços inerentes ao ajuste pela NOVACAP\nM.7.1 Construção do Hospital do Recanto das Emas;\n\nM.8 Recebimentos provisório e definitivo do(s) contrato(s) pela SES-DF e NOVACAP\nM.8.1 Construção do Hospital do Recanto das Emas;\n\nM.9 Entrega de projetos as built e manual(is) de uso, manutenção e operação da(s) obra(s) decorrente(s) do ajuste pela\nCONTRATADA\nM.9.1 Construção do Hospital do Recanto das Emas. Desembolso de acordo com o cronograma físico financeiro de execução do objeto.\n\n3. CRONOGRAMA DE EXECUÇÃO\n\n20/26\n\n4. CRONOGRAMA DE DESEMBOLSO\n\n21/26\n\n22/26\n\n5. PLANO DE APLICAÇÃO\n\n23/26\n\n6. DECLARAÇÃO\nNa qualidade de representante legal do Convenente, declaramos, para fins de prova junto ao Distrito Federal, por intermédio da\nSecretaria de Estado de Saúde, para os efeitos e sob as penas da Lei, que inexiste qualquer débito em mora ou ",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      },
+      {
+        "id": 9,
+        "texto": "[STATUS_OMITIDO]",
+        "mascarado": true,
+        "termo_original": "situação",
+        "categoria": "situacao_cadastral"
+      },
+      {
+        "id": 10,
+        "texto": " de inadimplência com o Tesouro do Distrito Federal ou qualquer órgão ou entidade da administração pública do Distrito Federal, que impeça a transferência de recursos oriundos de dotações consignadas nos orçamentos do Distrito Federal, na forma deste Plano de\nTrabalho.\nPede Deferimento,\n\nFernando Rodrigues Ferreira Leite\nCoordenador Geral - Diretor Presidente\n(PRES/NOVACAP)\n\nRENATO SOUSA SANTANNA\n\n24/26\nDiretor Financeiro\n\n7. APROVAÇÃO PELA CONCEDENTE\nAPROVADO\nNa qualidade de representante legal do Concedente, para os efeitos e sob as penas da Lei, APROVO este Plano de Trabalho, por estar de acordo com os termos nele contidos.\n\nLucilene Maria Florêncio de Queiroz\nSecretária de Estado de Saúde *\nSES/DF\n\n8. APROVAÇÃO PELO INTERVENIENTE\nAPROVADO\nNa qualidade de representante legal do Interveniente, para os efeitos e sob as penas da Lei, APROVO este Plano de Trabalho, por estar de acordo com os termos nele apresentados.\n\n(*) Nos termos do Diário Oficial do Distrito Federal - Edição Extra n. 47-A, de 06 de junho de 2022, página 3.\n\nAPROVADO\nNa qualidade de representante legal do Concedente, para os efeitos e sob as penas da Lei, APROVO este Plano de Trabalho, por estar de acordo com os termos nele contidos.\n\n25/26\n\nLucilene Maria Florêncio de Queiroz\nSecretária de Estado de Saúde *\nSES/DF\n\n9. RELAÇÃO DOS DOCUMENTOS APRESENTADOS PELO PROPONENTE\nPara fins de comprovação da regularidade jurídica, fiscal e qualificação técnica e econômico-financeira da NOVACAP para atendimento aos arts. 27 a 33 da Lei 8.666/1993 e art. 3º da Instrução Normativa nº 01/2005-CGDF, constam os seguintes documentos no Processo n.00112-00027726/2022-73:\n\n(1) Para comprovação da Habilitação Jurídica da NOVACAP:\nEstatuto Social (Doc. SEI/GDF n. 100768017)\nRegimento Interno (Doc. SEI/GDF n. 100768018)\nLei 5.861/1972 (Doc. SEI/GDF n. 100768019)\nTermo de Compromisso e Posse do Diretor Presidente (Doc. SEI/GDF n. 100768020);\n\n(2) Para comprovação da Qualificação Técnica da NOVACAP:\nRegistro no CREA/DF (Doc. SEI/GDF n. 100768021)\n\n(3) Para comprovação da Qualificação Econômico-Financeira da NOVACAP\nBalanço Patrimonial 2021 (Doc. SEI/GDF n. 100768023, p. 18-19)\nDemonstrativos Contábeis 2021 (Doc. SEI/GDF n. 100768023, p. 19 a 22)\nNota Explicativa Contábil 2021 (Doc. SEI/GDF n. 100768029, p. 22-41)\nRelatório Anual 2020 (Doc. SEI/GDF n. 100768031, p. 1-18)\nCertidão Negativa de Distribuição (Ações de falências e recuperações judiciais - 1ª e 2ª instâncias (Doc. SEI/GDF nº 103077584)\n\n(4) Para comprovação da Regularidade fiscal e trabalhista da NOVACAP\nComprovante de Inscrição e ",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      },
+      {
+        "id": 11,
+        "texto": "[STATUS_OMITIDO]",
+        "mascarado": true,
+        "termo_original": "Situação Cadastral",
+        "categoria": "situacao_cadastral"
+      },
+      {
+        "id": 12,
+        "texto": " (CNPJ) (Doc. SEI/GDF n. 100768034)\nCertidão Negativa de Débitos Relativos aos Tributos Federais e à Dívida Ativa da União (Doc. SEI/GDF nº 103075907)\nCertidão Negativa da Fazenda do Distrito Federal (Doc. SEI/GDF nº 103075774)\nCertificado de Regularidade do FGTS - CRF (Doc. SEI/GDF nº 103076969)\nCertidão Negativa de Débitos Trabalhistas - CNDT (Doc. SEI/GDF nº 103076969)\n\nNota: Os documentos atualizados estão disponibilizados no processo nº 00112-00027726/2022-73.\n\n26/26\n\nDocumento assinado eletronicamente por LUCILENE MARIA FLORENCIO DE QUEIROZ -\nMatr.0140975-1, Secretário(a) de Estado de Saúde do Distrito Federal, em 03/04/2023, às\n18:29, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário\nOficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.\nDocumento assinado eletronicamente por RENATO SOUSA SANTANNA - Matr.0073737-2,\nDiretor(a) Financeiro(a), em 04/04/2023, às 12:28, conforme art. 6º do Decreto n° 36.756, de\n16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.\nDocumento assinado eletronicamente por FERNANDO RODRIGUES FERREIRA LEITE -\nMatr.0973488-0, Diretor(a) Presidente da Companhia Urbanizadora da Nova Capital do Brasil, em 04/04/2023, às 15:55, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.\nA autenticidade do documento pode ser conferida no site:\nhttp://sei.df.gov.br/sei/controlador_externo.php?\nacao=documento_conferir&id_orgao_acesso_externo=0 verificador= 109741082 código CRC= 198BD024.\n\"Brasília - Patrimônio Cultural da Humanidade\"\nSRTVN Quadra 701 Lote D, 1º e 2º andares, Ed. PO700 - Bairro Asa Norte - CEP 70719-040 - DF\n\n00112-00001255/2023-54\nDoc. SEI/GDF 109741082",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      }
+    ]
+  },
+  "xai_documento": {
+    "trechos": [
+      {
+        "indice": 0,
+        "texto": "SECRETARIA DE ESTADO DE SAÚDE DO DISTRITO FEDERAL",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -13.55,
+        "delta_classe_pp": 13.4,
+        "importancia_normalizada": 0.7571,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 1,
+        "texto": "Este instrumento tem por objeto a atuação em conjunto dos partícipes na elaboração de projetos e outras peças técnicas de arquitetura e engenharia, preparação de editais, realização de análises jurídicas, licitações, contratações de obras e equipamentos, além dos respectivos controles,",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 3.14,
+        "delta_classe_pp": -3.18,
+        "importancia_normalizada": 0.1797,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 2,
+        "texto": "Tomar conhecimento dos cronogramas físico-financeiro das obras contratadas indiretamente no escopo do presente Convênio, visando realizar o respectivo planejamento financeiro dos desembolsos.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -1.85,
+        "delta_classe_pp": 1.78,
+        "importancia_normalizada": 0.1006,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 3,
+        "texto": "Exercer a prerrogativa de conservar a autoridade normativa, controle e ﬁscalização sobre a execução, bem como de assumir ou transferir tal responsabilidade, no caso de [STATUS_OMITIDO] ou de relevante fato superveniente, de modo a evitar a descontinuidade do serviço.",
+        "mascarado_por_vazamento": true,
+        "delta_risco_pp": -5.2,
+        "delta_classe_pp": 5.12,
+        "importancia_normalizada": 0.2893,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": [
+          {
+            "termo_original": "paralisação",
+            "categoria": "paralisacao"
+          }
+        ]
+      },
+      {
+        "indice": 4,
+        "texto": "Adotar providências para os registros patrimoniais dos bens de natureza permanente adquiridos em razão da execução do presente Convênio, os quais serão de propriedade da CONCEDENTE e assumir a propriedade dos bens remanescentes na data de [STATUS_OMITIDO] ou extinção do presente Convênio.",
+        "mascarado_por_vazamento": true,
+        "delta_risco_pp": -6.73,
+        "delta_classe_pp": 6.55,
+        "importancia_normalizada": 0.3701,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": [
+          {
+            "termo_original": "conclusão",
+            "categoria": "conclusao"
+          }
+        ]
+      },
+      {
+        "indice": 5,
+        "texto": "Praticar todos os atos indispensáveis à execução dos serviços referentes à elaboração da documentação técnica - projetos e orçamentos, necessária à contratação de empresa para construção do Hospital do Recanto das Emas.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -0.68,
+        "delta_classe_pp": 0.62,
+        "importancia_normalizada": 0.035,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 6,
+        "texto": "Fornecer direta ou indiretamente plano de trabalho, cronograma de desembolso, termo de referência/projeto básico, pareceres jurídicos, editais e realizar chamamento público/licitação e contratação, utilizando os procedimentos previstos na legislação vigente, relacionados às suas",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -3.43,
+        "delta_classe_pp": 3.34,
+        "importancia_normalizada": 0.1887,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 7,
+        "texto": "Dar publicidade aos documentos de contratação para os serviços compreendidos neste Convênio, sob a responsabilidade da NOVACAP.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -10.5,
+        "delta_classe_pp": 10.36,
+        "importancia_normalizada": 0.5853,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 8,
+        "texto": "Elaborar em conjunto com a NOVACAP esclarecimentos a órgãos de controle e/ou participantes do chamamento público/licitação em face da contratação.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 8.48,
+        "delta_classe_pp": -8.4,
+        "importancia_normalizada": 0.4746,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 9,
+        "texto": "No caso de execução indireta, o prazo terá início a partir das expedições das respectivas ordens de serviço emitidas pela NOVACAP à empresa contratada, observados os prazos previstos no cronograma físico-ﬁnanceiro.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 3.11,
+        "delta_classe_pp": -3.08,
+        "importancia_normalizada": 0.174,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 10,
+        "texto": "Observado o disposto nos artigos 7º, X, e 34 e 35 da Instrução Normativa nº 01/2005 da Corregedoria-Geral do Distrito Federal, este Convênio poderá ser rescindido por qualquer das partes em função de inadimplemento de quaisquer das cláusulas pactuadas, e, ainda, desde que haja",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -17.88,
+        "delta_classe_pp": 17.7,
+        "importancia_normalizada": 1.0,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 11,
+        "texto": "Distrito Federal tendo como objetivo a execução de programa, projeto ou atividade de interesse recíproco, apresenta-se as justificativas para a proposição de ajuste entre a Secretaria de Estado de Saúde (SES/DF) e a NOVACAP, com vistas à construção de três hospitais: Hospital do Recanto",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -14.24,
+        "delta_classe_pp": 14.12,
+        "importancia_normalizada": 0.7977,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 12,
+        "texto": "§ 1º O objeto social definido no caput compreende as atividades de elaboração, análise e aprovação de projetos de drenagem e pavimentação, bem como a execução, fiscalização e gerenciamento, direta ou indiretamente, das obras e serviços de engenharia, arquitetura, urbanização, drenagem",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 2.94,
+        "delta_classe_pp": -2.91,
+        "importancia_normalizada": 0.1644,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 13,
+        "texto": "A partir de então, a empresa foi autorizada de forma definitiva a atuar na função de Agência de Desenvolvimento do Distrito",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -4.83,
+        "delta_classe_pp": 4.79,
+        "importancia_normalizada": 0.2706,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 14,
+        "texto": "Considerando reunião ocorrida no Palácio do Buriti às 10:00 a.m do dia 07/10/2022 para tratar de questões mais específicas do assunto em tela e que contou com a participação da Secretária de Estado de Saúde do Distrito Federal, do",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.0,
+        "delta_classe_pp": -0.0,
+        "importancia_normalizada": 0.0,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      }
+    ],
+    "teste_fidelidade": {
+      "indices_top_evidencias": [
+        10,
+        11,
+        0
+      ],
+      "prob_risco_base": 0.628234,
+      "prob_risco_apos_oclusao": 0.489819,
+      "queda_topk_pp": 13.69,
+      "queda_aleatoria_pp": -2.01,
+      "faithfulness_gap_pp": 15.7,
+      "fiel": true
+    }
+  },
+  "xai_tabular": {
+    "peso_documento_estagio1_pct": 65.6,
+    "peso_dados_estagio1_pct": 34.4,
+    "peso_documento_estagio2_pct": 34.65,
+    "peso_dados_estagio2_pct": 65.35,
+    "fatores_principais": [
+      {
+        "id": "exec_fisica",
+        "label": "Execução Física",
+        "valor_formatado": "2,1%",
+        "impacto_shap": 2.0202,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 51.63
+      },
+      {
+        "id": "documento_embeddings",
+        "label": "Conteúdo do Documento (Embeddings)",
+        "valor_formatado": "768 dims GTE",
+        "impacto_shap": 1.126,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 28.78
+      },
+      {
+        "id": "base_cat",
+        "label": "Programa / Órgão",
+        "valor_formatado": "CAIXA",
+        "impacto_shap": 0.481,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 12.29
+      },
+      {
+        "id": "exec_financeira",
+        "label": "Execução Financeira",
+        "valor_formatado": "1,8%",
+        "impacto_shap": 0.1321,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 3.38
+      },
+      {
+        "id": "valor_investimento",
+        "label": "Valor Total da Obra",
+        "valor_formatado": "R$ 185,4 mi",
+        "impacto_shap": 0.0861,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 2.2
+      },
+      {
+        "id": "valor_desbloqueado",
+        "label": "Recursos Liberados",
+        "valor_formatado": "R$ 2,17 mi",
+        "impacto_shap": 0.0537,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 1.37
+      }
+    ],
+    "resumo_executivo": "Na triagem de risco (Estágio 1), o documento responde por 65,6% contra 34,4% dos dados da obra; na causa raiz (Estágio 2), os dados cadastrais pesam 65,3% contra 34,6% do texto. Principais fatores: Execução Física (2,1%, SHAP +2,020) e Conteúdo do Documento (Embeddings) (768 dims GTE, SHAP +1,126)."
+  }
+}

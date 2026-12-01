@@ -1,0 +1,363 @@
+{
+  "obra": {
+    "slug": "chapadinha-escola-fnde-abandono",
+    "titulo": "Escola de 6 Salas com Quadra Coberta Padrão FNDE — Bairro Areal",
+    "subtitulo": "Termo de Rescisão Unilateral por Abandono da Obra | Chapadinha",
+    "municipio": "Chapadinha",
+    "uf": "MA",
+    "orgao_base": "SIMEC / FNDE",
+    "base_modelo": "simec",
+    "setor": "Educação Básica",
+    "valor_investimento": 2066546.85,
+    "valor_desbloqueado": 618736.78,
+    "valor_formatado": "R$ 2,07 mi",
+    "exec_fisica": 0.34,
+    "exec_financeira": 0.3,
+    "origem_corpus": "Safra 2026 (Fora do Treino)",
+    "id_referencia": "SIMEC-1108370 (Termo 202103789)",
+    "fonte_documento": "Diário Oficial do Município de Chapadinha/MA (Vol. V, nº 3686/2025, 09/10/2025 — Rescisão Contrato 019/2022)",
+    "pdf_disponivel": true,
+    "pdf_url": "demo-data/pdfs/chapadinha-escola-fnde-abandono.pdf",
+    "caracteres_documento": 10253,
+    "chunks_processados": 10
+  },
+  "diagnostico": {
+    "modelo_principal": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
+    "probabilidade_paralisacao": 0.705556,
+    "nivel_risco": "alto",
+    "classe_predita_id": 3,
+    "classe_predita_nome": "Abandono / Falhas da Contratada",
+    "causa_titulo": "Abandono / Falhas da Contratada",
+    "causa_descricao": "Indícios de descumprimento contratual grave, desmobilização de canteiro ou rescisão por abandono da empresa contratada.",
+    "probabilidades_classes": [
+      {
+        "id": 0,
+        "chave": "0_Regular",
+        "nome": "Regular (Execução / Concluída)",
+        "probabilidade": 0.294444
+      },
+      {
+        "id": 1,
+        "chave": "1_Tecnica",
+        "nome": "Deficiência Técnica / Projeto",
+        "probabilidade": 0.035868
+      },
+      {
+        "id": 2,
+        "chave": "2_Orcamentaria",
+        "nome": "Deficiência Orçamentário-Financeira",
+        "probabilidade": 0.123332
+      },
+      {
+        "id": 3,
+        "chave": "3_Abandono",
+        "nome": "Abandono / Falhas da Contratada",
+        "probabilidade": 0.546356
+      }
+    ],
+    "comparacao_modal": {
+      "prob_risco_sem_documento_c1": 0.529291,
+      "classe_c1_id": 0,
+      "classe_c1_nome": "Regular (Execução / Concluída)",
+      "prob_risco_com_documento_c2": 0.705556,
+      "classe_c2_id": 3,
+      "classe_c2_nome": "Abandono / Falhas da Contratada",
+      "ganho_documento_pp": 17.63,
+      "documento_corrigiu_c1": true,
+      "resumo_comparacao": "Sem documento (C1) indicou Regular (Execução / Concluída) (52,9% de risco); após leitura documental (C2), reclassificou para Abandono / Falhas da Contratada (70,6% de risco, +17,6 pp)."
+    },
+    "modelos_auxiliares": {
+      "catboost_c2": {
+        "prob_risco": 0.445054,
+        "classe_id": 0,
+        "classe_nome": "Regular (Execução / Concluída)"
+      },
+      "ensemble_oof_c2": {
+        "prob_risco": 0.433428,
+        "classe_id": 0,
+        "classe_nome": "Regular (Execução / Concluída)"
+      },
+      "hierarquico_lgbm_c2": {
+        "prob_risco": 0.66257,
+        "classe_id": 3,
+        "classe_nome": "Abandono / Falhas da Contratada"
+      },
+      "bertimbau_fullft_512": {
+        "prob_risco": 0.888811,
+        "classe_id": 3,
+        "classe_nome": "Abandono / Falhas da Contratada"
+      }
+    },
+    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
+    "gpu_ativa": true,
+    "tempo_inferencia_ms": 225.33
+  },
+  "gabarito_real": {
+    "disponivel": true,
+    "classe_real_id": 3,
+    "classe_real_nome": "Abandono / Falhas da Contratada",
+    "causa_real_descricao": "Abandono da obra pela empresa contratada, formalizado via Termo de Rescisão Unilateral do Contrato nº 019/2022 em Diário Oficial.",
+    "nota_cientifica": "Detecção de abandono em obra real da Safra 2026 fora do treino: o modelo tabular C1 (sem texto) falha prevendo 0_Regular (52,9% de risco); ao analisar o Diário Oficial de Chapadinha-MA com o Termo de Rescisão Unilateral por abandono, o Hierárquico C2 (66,3%) e sobretudo o BERTimbau FullFT-512 (88,9%) convergem na classe 3_Abandono, levando o modelo unificado Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512 a acertar 3_Abandono com 70,6% de risco total e corrigir o erro tabular do C1.",
+    "modelo_acertou_binario": true,
+    "modelo_acertou_classe": true
+  },
+  "mascaramento": {
+    "total_ocorrencias": 1,
+    "contagem_por_termo": {
+      "situacao_cadastral": 1
+    },
+    "auditoria_pos_mascaramento_aprovada": true,
+    "segmentos_renderizacao": [
+      {
+        "id": 0,
+        "texto": "SUMÁRIO\nVOL. V – N° 3686/2025\nISSN – XXX-XXX\nQUINTA – 09 DE OUTUBRO DE 2025\nAVISO DE PRORROGAÇÃO CONCORRÊNCIA Nº 029/2025 ................................................................................................................................................................... 2\nTERMO DE RESCISÃO UNILATERAL AO CONTRATO Nº 019/2022 ...................................................................................................................................................... 2\nEXTRATO DE CONTRATO ADMINISTRATIVO Nº 236/2025 .................................................................................................................................................................... 3\nEXTRATO DE CONTRATO ADMINISTRATIVO Nº 237/2025 .................................................................................................................................................................... 3\nEXTRATO DE CONTRATO ADMINISTRATIVO Nº 244/2025 .................................................................................................................................................................... 3\nPERIODICIDADE\n\nTodas as edições são geradas diariamente, com exceção aos sábados, domingos e feriados.\n\nACERVO\n\nTodas as edições do Diário Oficial encontram-se disponíveis na forma eletrônica no link https://chapadinha.ma.gov.br/transparencia/diario-oficial, podendo ser consultadas e baixadas de forma gratuita por qualquer interessado, independente de cadastro prévio.\n1/5\n\nAVISO DE PRORROGAÇÃO CONCORRÊNCIA Nº 029/2025\n\nAVISO DE PRORROGAÇÃO\nCONCORRÊNCIA Nº 029/2025\nConcorrência nº 029/2025. Processo Administrativo nº 4500/2025. Objeto: Contratação de empresa especializada para serviços de pavimentação asfáltica de vias urbanas no município de Chapadinha/MA (convênio nº 971919/2024). Abertura: 16/10/2025, às 08h00min. Endereço Eletrônico:\nwww.portaldecompraspublicas.com.br. Base Legal: Termos da Lei nº 14.133/2021. Informações e Consultas: Setor de Licitações da Prefeitura\nMunicipal de Chapadinha, localizado na Av. Presidente Vargas, nº 310, Centro – Chapadinha–MA – CEP: 65.500-000. E-mail:\ncplchapadinha2021@gmail.com.\nSites:\nhttp://transparencia.chapadinha.ma.gov.br/transparencia/licitacoes/processos;\nhttps://app.tcema.tc.br/sinccontrata/mural/procedimento\nChapadinha/MA, 09 de Outubro de 2025.\nLuciano de Souza Gomes\nAgente de Contratação\nIdentificador: 2325-f17869f0f413cce1a91a69d797305945285c5b72\nTERMO DE RESCISÃO UNILATERAL AO CONTRATO Nº 019/2022\n\nTERMO DE RESCISÃO UNILATERAL AO CONTRATO Nº 019/2022\n\nTERMO DE RESCISÃO UNILATERAL AO CONTRATO Nº 019/2022 QUE ENTRE SI CELEBRAM A SECRETARIA MUNICIPAL DE EDUCAÇÃO E\nA EMPRESA M. R. L. CONSTRUÇÕES EIRELI-ME, PROCESSO ADM. Nº 0101.0718.2021, TOMADA DE PREÇO Nº 030/2022.\nCONTRATANTE: SECRETARIA MUNICIPAL DE EDUCAÇÃO, através do FUNDO MUNICIPAL DE EDUCAÇÃO DE CHAPADINHA, CNPJ Nº\n30.887.156/0001-05, sediada na Avenida Vitorino Freire n° 1045 - Terras Dura, Chapadinha – MA, representada neste ato pela Sra. Nara da Silva\nMacedo, CPF. Nº 921.668.903-00 brasileira, casada, Secretária Municipal de Educação, residente nesta cidade.\n\nCONTRATADA: M. R. L. CONSTRUÇÕES EIRELI-ME, com sede Rua Nove, nº 31 - CEP: 65.071-110, Vinhais/ São Luis-MA, inscrita no CNPJ/MF sob o nº 14.805.874/0001-20, representada neste ato pelo seu representante legal, o Sr. Marcio Roberto Mendes Almeida, brasileiro, casado, empresário, residente na cidade de São Luis/MA.\n\nResolve celebrar o presente TERMO DE RESCISÃO UNILATERAL, segundo as cláusulas e condições seguintes:\nCLÁUSULA PRIMEIRA\nA contratante resolve, em conformidade com o artigo 78, inciso I, da Lei 8.666/93, RESCINDIR o Contrato nº 019/2022, referente ao Processo Nº\n0101.0718.2021, cujo objeto é a construção de escola de 6 salas, com quadra poliesportiva coberta, padrão FNDE, no município de\nChapadinha/MA.\n\nPARÁGRAFO PRIMEIRO – DA FORMA DA RESCISÃO: a rescisão é UNILATERAL, nos termos da Cláusula décima segunda, item 12.1.2 do instrumento contratual, com fundamento artigo 79 inciso I e artigo 78 incisos I, II, VII e VIII da Lei nº 8.666/93, satisfeita ainda a condição exigida pelo\nInciso II do Artigo 79 da mesma Lei.\nPARÁGRAFO SEGUNDO – DAS GARANTIAS DO CONTRADITÓRIO E DA AMPLA DEFESA: Em obediência ao Parágrafo Único, do Artigo 78, da\nLei nº 8.666/93, a rescisão está plenamente motivada e observa as garantias fundamentais do contraditório e da ampla defesa. Do presente ato é cabível e recurso administrativo previsto no artigo 109, Inciso I, alínea “e”, da Lei nº 8.666/93.\n\nCLÁUSULA SEGUNDA – DA JUSTIFICATIVA\nA presente rescisão se dá em razão do abandono da obra pela contratada, caracterizando descumprimento das obrigações assumidas no instrumento contratual, nos termos do artigo 78, incisos I e VIII, da Lei nº 8.666/93. Tal ",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      },
+      {
+        "id": 1,
+        "texto": "[STATUS_OMITIDO]",
+        "mascarado": true,
+        "termo_original": "situação",
+        "categoria": "situacao_cadastral"
+      },
+      {
+        "id": 2,
+        "texto": " inviabilizou a continuidade da execução do objeto – construção de escola de 6 salas, com quadra poliesportiva coberta, padrão FNDE – no município de Chapadinha/MA, restando configurada a necessidade de rescisão unilateral pela Administração.\n2/5\n\nCLÁUSULA TERCEIRA\nA presente rescisão é motivada pela grande dificuldade mercadológica para manter a prestação do serviço dos serviços contratados, principalmente em razão do momento de crescentes aumentos nos custos de matéria prima que compõem o objeto.\n\nCLÁUSULA QUARTA\nA presente rescisão não gerará qualquer ônus para nenhuma das partes. No entanto, não impede a aplicação de quaisquer penalidades, bem como a apuração administrativa ou judicial de responsabilidade civil e administrativa.\nCLÁUSULA QUINTA\nÉ competente o Foro da Comarca de Chapadinha, para dirimir quaisquer questões referentes a este Termo de Rescisão Contratual.\n\nE, por se acharem justas e acordadas, firmam as partes, perante as testemunhas abaixo, o presente Termo, em 03 (três) vias de igual teor e forma, que terá sua eficácia condicionada a sua publicação no Diário Oficial do município, para que produza os efeitos legais.\nChapadinha(MA), 08 de Setembro de 2025.\nNara da Silva Macedo\nSecretária Municipal de Educação\nIdentificador: 2325-532b99f8d916a0d5fd671a897e4448bb8a0b9860\nEXTRATO DE CONTRATO ADMINISTRATIVO Nº 236/2025\n\nEXTRATO DE CONTRATO ADMINISTRATIVO Nº 236/2025\nProcesso Administrativo nº 3777/2025\nContratante: Município de Chapadinha/MA, por meio da Secretaria\nMunicipal de Meio Ambiente. Contratada: Contemar Ambiental\nComércio de Containers Ltda – CNPJ nº 03.770.521/0001-16. Objeto:\nFornecimento de contentores para acondicionamento e coleta de resíduos sólidos urbanos. Valor Global: R$ 67.900,00 (sessenta e sete mil e novecentos reais). Vigência: Até 24/09/2026. Dotação\nOrçamentária: 02.16.00 – Secretaria Municipal de Meio Ambiente –\n04.122.0002.1040.0000 – Aquisição de Equipamentos e Material\nPermanente; 02.16.01 – Fundo Municipal de Meio Ambiente (FMMA) –\n18.122.0028.2145.0000\nManutenção e\nFuncionamento do\nFMMA; Natureza da Despesa: 44.90.52.00 – Equipamentos e Materiais\nPermanentes. Fundamento Legal: Lei nº 14.133/2021. Chapadinha(MA),\n24 de Setembro de 2025. Eduardo Balluz Neto/Secretário Municipal de\nMeio Ambiente.\nIdentificador: 2325-cc6c10f70ac1d1fdf9fd797af4ee1e11bd5e2a8e\nEXTRATO DE CONTRATO ADMINISTRATIVO Nº 237/2025\n\nEXTRATO DE CONTRATO ADMINISTRATIVO Nº 237/2025\nProcesso Administrativo nº 3777/2025\nContratante: Município de Chapadinha/MA, por meio da Secretaria\nMunicipal de Educação – Fundo Municipal de Educação. Contratada:\nContemar Ambiental Comércio de Containers Ltda – CNPJ nº\n03.770.521/0001-16.\nObjeto: Fornecimento de contentores para acondicionamento destinados à Secretaria Municipal de Educação. Valor Global: R$ 165.000,00.\nVigência: Até 24/09/2026. Dotação Orçamentária: 02.12.00 – Secretaria\nMunicipal de Educação – 12.122.0002.2034.0000 – Manutenção e\nFuncionamento da Secretaria de Educação; 02.12.00 – Secretaria\nMunicipal de Educação – 12.361.0013.2113.0000 – Manutenção do\nSalário\nEducação\nQSE;\n02.12.04\nFundo\nMunicipal\nDesenvolvimento da Educação Básica – 12.361.0016.2046.0000 –\nManutenção e Encargos – Ensino Fundamental 30%; 02.12.04 – Fundo\nMunicipal\nDesenvolvimento da\nEducação\nBásica\n12.365.0015.2050.0000 – Manutenção e Encargos – Ensino Infantil\n30%; Natureza da Despesa: 44.90.52.00 – Equipamentos e Materiais\nPermanentes. Fundamento Legal: Lei nº 14.133/2021. Chapadinha(MA),\n24 de Setembro de 2025. Nara da Silva Macedo/Secretária Municipal de\nEducação.\nIdentificador: 2325-7c1672b98295ea19d203e2c527625da2d0eacb92\nEXTRATO DE CONTRATO ADMINISTRATIVO Nº 244/2025\n\nEXTRATO DE CONTRATO ADMINISTRATIVO Nº 244/2025\nProcesso Administrativo nº 4332/2024\nContratante: Município de Chapadinha/MA, por meio da Secretaria\nMunicipal de Saúde. Contratada: R7 Distribuidora de Medicamentos\nLtda\nCNPJ nº\n37.995.908/0001-92.\nObjeto:\nAquisição medicamentos, materiais, insumos e equipamentos de interesse da\nSecretaria Municipal de Saúde. Valor Global: R$ 4.860,00 (quatro mil, oitocentos e sessenta reais). Vigência: Até 01/10/2026. Dotação\nOrçamentária: 02.14.01 – Secretaria Municipal de Saúde e Saneamento\n10.122.0010.2056.0000\nManutenção da\nSecretaria\nSaúde; 02.14.02 – Fundo Municipal de Saúde – 10.122.0010.2065.0000\n3/5\n\n– Manutenção da Rede Municipal de Saúde; 02.14.02 – Fundo Municipal de Saúde – 10.301.0010.2155.0000 – Manutenção e Funcionamento da\nAtenção Primária; 02.14.02 – Fundo Municipal de Saúde –\n10.302.0010.2156.0000 – Manutenção e Funcionamento da Atenção\nEspecializada;\n02.14.02\nFundo\nMunicipal\nSaúde\n10.303.0010.2157.0000 – Manutenção e Funcionamento da Assistência\nFarmacêutica; Natureza da Despesa: 3.3.90.30.00 – Material de\nConsumo; Fundamento Legal: Lei nº 14.133/2021. Chapadinha(MA), 01 de Outubro de 2025. Alex Monteiro Castelo Branco/Secretário Municipal de Saúde.\nIdentificador: 2325-b6f7d93e90cc4089f096ab69b729b17451560571\n4/5\n\nMARIA DULCILENE PONTES CORDEIRO\nPrefeita Municipal\n\nLEVI PONTES DE AGUIAR\nVice-Prefeito Municipal\n\nPREFEITURA MUNICIPAL DE CHAPADINHA - MA\n\nAV. PRESIDENTE VARGAS, 310 \\ CENTRO \\ CHAPADINHA - MA \\ CEP:\n65500000\n\nChapadinha - MA\nContato:\nCN=MUNICIPIO DE CHAPADINHA:06117709000158, OU=presencial,\nOU=RFB e-CNPJ A1, OU=Secretaria da Receita Federal do Brasil - RFB,\nOU=34173682000318, L=CHAPADINHA, ST=MA, O=ICP-Brasil, C=BR assinado em: 2025-10-10 00:10:04\nPowered by TCPDF (www.tcpdf.org)\n5/5",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      }
+    ]
+  },
+  "xai_documento": {
+    "trechos": [
+      {
+        "indice": 0,
+        "texto": "Todas as edições são geradas diariamente, com exceção aos sábados, domingos e feriados.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 4.36,
+        "delta_classe_pp": -2.61,
+        "importancia_normalizada": 0.3844,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 1,
+        "texto": "TERMO DE RESCISÃO UNILATERAL AO CONTRATO Nº 019/2022",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.87,
+        "delta_classe_pp": -0.81,
+        "importancia_normalizada": 0.1193,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 2,
+        "texto": "TERMO DE RESCISÃO UNILATERAL AO CONTRATO Nº 019/2022 QUE ENTRE SI CELEBRAM A SECRETARIA MUNICIPAL DE EDUCAÇÃO E",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 3.69,
+        "delta_classe_pp": -5.58,
+        "importancia_normalizada": 0.8218,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 3,
+        "texto": "CONTRATANTE: SECRETARIA MUNICIPAL DE EDUCAÇÃO, através do FUNDO MUNICIPAL DE EDUCAÇÃO DE CHAPADINHA, CNPJ Nº",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -1.21,
+        "delta_classe_pp": -1.6,
+        "importancia_normalizada": 0.2356,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 4,
+        "texto": "Resolve celebrar o presente TERMO DE RESCISÃO UNILATERAL, segundo as cláusulas e condições seguintes:",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 4.82,
+        "delta_classe_pp": -2.47,
+        "importancia_normalizada": 0.3638,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 5,
+        "texto": "PARÁGRAFO PRIMEIRO – DA FORMA DA RESCISÃO: a rescisão é UNILATERAL, nos termos da Cláusula décima segunda, item 12.1.2 do instrumento contratual, com fundamento artigo 79 inciso I e artigo 78 incisos I, II, VII e VIII da Lei nº 8.666/93, satisfeita ainda a condição exigida pelo",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 5.07,
+        "delta_classe_pp": -6.79,
+        "importancia_normalizada": 1.0,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 6,
+        "texto": "PARÁGRAFO SEGUNDO – DAS GARANTIAS DO CONTRADITÓRIO E DA AMPLA DEFESA: Em obediência ao Parágrafo Único, do Artigo 78, da",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 5.09,
+        "delta_classe_pp": -4.07,
+        "importancia_normalizada": 0.5994,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 7,
+        "texto": "A presente rescisão se dá em razão do abandono da obra pela contratada, caracterizando descumprimento das obrigações assumidas no instrumento contratual, nos termos do artigo 78, incisos I e VIII, da Lei nº 8.666/93.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 5.41,
+        "delta_classe_pp": -2.89,
+        "importancia_normalizada": 0.4256,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 8,
+        "texto": "Tal [STATUS_OMITIDO] inviabilizou a continuidade da execução do objeto – construção de escola de 6 salas, com quadra poliesportiva coberta, padrão FNDE – no município de Chapadinha/MA, restando configurada a necessidade de rescisão unilateral pela Administração.",
+        "mascarado_por_vazamento": true,
+        "delta_risco_pp": 0.19,
+        "delta_classe_pp": -1.02,
+        "importancia_normalizada": 0.1502,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": [
+          {
+            "termo_original": "situação",
+            "categoria": "situacao_cadastral"
+          }
+        ]
+      },
+      {
+        "indice": 9,
+        "texto": "É competente o Foro da Comarca de Chapadinha, para dirimir quaisquer questões referentes a este Termo de Rescisão Contratual.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 5.04,
+        "delta_classe_pp": -4.31,
+        "importancia_normalizada": 0.6348,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 10,
+        "texto": "Comércio de Containers Ltda – CNPJ nº 03.770.521/0001-16. Objeto:",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 2.36,
+        "delta_classe_pp": -1.03,
+        "importancia_normalizada": 0.1517,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 11,
+        "texto": "24 de Setembro de 2025. Eduardo Balluz Neto/Secretário Municipal de",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 6.89,
+        "delta_classe_pp": -5.28,
+        "importancia_normalizada": 0.7776,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 12,
+        "texto": "Funcionamento da Secretaria de Educação; 02.12.00 – Secretaria",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 4.64,
+        "delta_classe_pp": -3.55,
+        "importancia_normalizada": 0.5228,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 13,
+        "texto": "EXTRATO DE CONTRATO ADMINISTRATIVO Nº 244/2025",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 2.61,
+        "delta_classe_pp": -2.01,
+        "importancia_normalizada": 0.296,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 14,
+        "texto": "10.302.0010.2156.0000 – Manutenção e Funcionamento da Atenção",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -0.92,
+        "delta_classe_pp": 0.71,
+        "importancia_normalizada": 0.1046,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      }
+    ],
+    "teste_fidelidade": {
+      "indices_top_evidencias": [
+        14,
+        1,
+        8
+      ],
+      "prob_risco_base": 0.705556,
+      "prob_risco_apos_oclusao": 0.848527,
+      "queda_topk_pp": -15.61,
+      "queda_aleatoria_pp": -4.53,
+      "faithfulness_gap_pp": -11.08,
+      "fiel": false
+    }
+  },
+  "xai_tabular": {
+    "peso_documento_estagio1_pct": 63.83,
+    "peso_dados_estagio1_pct": 36.17,
+    "peso_documento_estagio2_pct": 34.7,
+    "peso_dados_estagio2_pct": 65.3,
+    "fatores_principais": [
+      {
+        "id": "exec_fisica",
+        "label": "Execução Física",
+        "valor_formatado": "34,0%",
+        "impacto_shap": 2.0698,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 45.69
+      },
+      {
+        "id": "documento_embeddings",
+        "label": "Conteúdo do Documento (Embeddings)",
+        "valor_formatado": "768 dims GTE",
+        "impacto_shap": 1.0896,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 24.05
+      },
+      {
+        "id": "base_cat",
+        "label": "Programa / Órgão",
+        "valor_formatado": "SIMEC",
+        "impacto_shap": 0.9113,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 20.12
+      },
+      {
+        "id": "valor_investimento",
+        "label": "Valor Total da Obra",
+        "valor_formatado": "R$ 2,07 mi",
+        "impacto_shap": -0.1835,
+        "direcao": "reduz_risco",
+        "peso_relativo_pct": 4.05
+      },
+      {
+        "id": "valor_desbloqueado",
+        "label": "Recursos Liberados",
+        "valor_formatado": "R$ 618,7 mil",
+        "impacto_shap": 0.1224,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 2.7
+      },
+      {
+        "id": "exec_financeira",
+        "label": "Execução Financeira",
+        "valor_formatado": "30,0%",
+        "impacto_shap": 0.1207,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 2.66
+      }
+    ],
+    "resumo_executivo": "Na triagem de risco (Estágio 1), o documento responde por 63,8% contra 36,2% dos dados da obra; na causa raiz (Estágio 2), os dados cadastrais pesam 65,3% contra 34,7% do texto. Principais fatores: Execução Física (34,0%, SHAP +2,070) e Conteúdo do Documento (Embeddings) (768 dims GTE, SHAP +1,090)."
+  }
+}

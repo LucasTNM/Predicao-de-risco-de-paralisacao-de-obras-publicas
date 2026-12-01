@@ -1,0 +1,342 @@
+{
+  "obra": {
+    "slug": "avenida-brasil-rio-rj",
+    "titulo": "Recapeamento e Melhorias Físico-Operacionais na Avenida Brasil",
+    "subtitulo": "Trecho Deodoro–Santa Cruz (100,5M repasse federal) | Rio de Janeiro",
+    "municipio": "Rio de Janeiro",
+    "uf": "RJ",
+    "orgao_base": "CAIXA / Ministério do Desenvolvimento Regional (MDR)",
+    "base_modelo": "caixa",
+    "setor": "Mobilidade Urbana e Infraestrutura Viária",
+    "valor_investimento": 121546279.76,
+    "valor_desbloqueado": 45338555.54,
+    "valor_formatado": "R$ 121,5 mi",
+    "exec_fisica": 1.0,
+    "exec_financeira": 0.4508,
+    "origem_corpus": "Safra 2026 (Fora do Treino)",
+    "id_referencia": "CAIXA-1072029 (CR 903089)",
+    "fonte_documento": "CAIXA / MDR — Despacho GIGOVRJ / SIARG 177455 sobre Fresagem na Av. Brasil (3 págs., 29/09/2021)",
+    "pdf_disponivel": true,
+    "pdf_url": "demo-data/pdfs/avenida-brasil-rio-rj.pdf",
+    "caracteres_documento": 5093,
+    "chunks_processados": 4
+  },
+  "diagnostico": {
+    "modelo_principal": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
+    "probabilidade_paralisacao": 0.006893,
+    "nivel_risco": "baixo",
+    "classe_predita_id": 0,
+    "classe_predita_nome": "Regular (Execução / Concluída)",
+    "causa_titulo": "Execução Regular / Conformidade",
+    "causa_descricao": "Evidências documentais e indicadores físico-financeiros compatíveis com execução regular ou conclusão prevista.",
+    "probabilidades_classes": [
+      {
+        "id": 0,
+        "chave": "0_Regular",
+        "nome": "Regular (Execução / Concluída)",
+        "probabilidade": 0.993107
+      },
+      {
+        "id": 1,
+        "chave": "1_Tecnica",
+        "nome": "Deficiência Técnica / Projeto",
+        "probabilidade": 0.006173
+      },
+      {
+        "id": 2,
+        "chave": "2_Orcamentaria",
+        "nome": "Deficiência Orçamentário-Financeira",
+        "probabilidade": 0.00054
+      },
+      {
+        "id": 3,
+        "chave": "3_Abandono",
+        "nome": "Abandono / Falhas da Contratada",
+        "probabilidade": 0.00018
+      }
+    ],
+    "comparacao_modal": {
+      "prob_risco_sem_documento_c1": 0.001249,
+      "classe_c1_id": 0,
+      "classe_c1_nome": "Regular (Execução / Concluída)",
+      "prob_risco_com_documento_c2": 0.006893,
+      "classe_c2_id": 0,
+      "classe_c2_nome": "Regular (Execução / Concluída)",
+      "ganho_documento_pp": 0.56,
+      "documento_corrigiu_c1": false,
+      "resumo_comparacao": "Planilha e documento convergiram em Regular (Execução / Concluída) (0,1% → 0,7%, +0,6 pp)."
+    },
+    "modelos_auxiliares": {
+      "catboost_c2": {
+        "prob_risco": 0.061156,
+        "classe_id": 0,
+        "classe_nome": "Regular (Execução / Concluída)"
+      },
+      "ensemble_oof_c2": {
+        "prob_risco": 0.039798,
+        "classe_id": 0,
+        "classe_nome": "Regular (Execução / Concluída)"
+      },
+      "hierarquico_lgbm_c2": {
+        "prob_risco": 0.001098,
+        "classe_id": 0,
+        "classe_nome": "Regular (Execução / Concluída)"
+      },
+      "bertimbau_fullft_512": {
+        "prob_risco": 0.031594,
+        "classe_id": 0,
+        "classe_nome": "Regular (Execução / Concluída)"
+      }
+    },
+    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
+    "gpu_ativa": true,
+    "tempo_inferencia_ms": 1387.89
+  },
+  "gabarito_real": {
+    "disponivel": true,
+    "classe_real_id": 0,
+    "classe_real_nome": "Regular (Execução / Concluída)",
+    "causa_real_descricao": "Execução integral concluída (100% físico) em corredor viário estratégico após análise técnica favorável do pedido de fresagem.",
+    "nota_cientifica": "Referência limpa de obra regular (risco < 1%) na Safra 2026: com 100% de execução física sobre R$ 121,5M e parecer técnico da GIGOVRJ considerando o pleito de fresagem coerente e justificado para a qualidade da via, tanto o modelo tabular C1 (0,1%) quanto o modelo unificado Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512 convergem para 0_Regular com risco mínimo.",
+    "modelo_acertou_binario": true,
+    "modelo_acertou_classe": true
+  },
+  "mascaramento": {
+    "total_ocorrencias": 0,
+    "contagem_por_termo": {},
+    "auditoria_pos_mascaramento_aprovada": true,
+    "segmentos_renderizacao": [
+      {
+        "id": 0,
+        "texto": "De: CGME SEMOB <cgme.semob@mdr.gov.br>\nEnviada em: quarta-feira, 29 de setembro de 2021 12:39\nPara: GEOTR01 - Gestão Seleção até AIO e RAP <geotr01@caixa.gov.br>; Saulo Nunes\nGuimaraes <saulo.n.guimaraes@caixa.gov.br>\nCc: Amanda Ivens Mina Arruda de Carvalho <amanda.carvalho@mdr.gov.br>; Marcos Daniel\nSouza Santos <marcos.daniel@mdr.gov.br>; Assessoria Institucional\n<assessoriainstitucional@mdr.gov.br>\nAssunto: RES: SIARG 177455 - SOLICITA MANIFESTAÇÃO DO GESTOR - CR 903089\n\nÀ GEOTR01\n\nPrezados\n\n1. Trata-se do atendimento ao SIARG 177455, que nos encaminha para análise e\nmanifestação, o pedido da Prefeitura Municipal do Rio de Janeiro/RJ, com relação ao CR\n903089, sobre a possibilidade de utilização de recursos da União para fresagem.\n2. O contrato de repasse 1072029-47 foi assinado em 14/08/2020, com o valor de\nrepasse de R$ 100.571.360,00 e tem como objeto “Fresagem, recapeamento asfáltico e melhorias físico operacionais na Av. brasil, trecho Deodoro/Santa Cruz, na cidade do Rio de Janeiro/RJ”.\n3. Pelo parecer da GIGOVRJ, tal pleito não seria passível de atendimento devido à\nexpressa vedação do Manual do Programa 2054, Ação 1D73, em seu item 11.3.3. Ainda no referido parecer, a GIGOVRJ considerou que, do ponto de vista técnico de engenharia, o pleito é coerente e importante para a execução, com qualidade do objeto da intervenção, estando devidamente justificado.\n4. Diante o exposto, vislumbramos a possibilidade de aplicação do novo manual do\nPROGRAMA – 2217, DESENVOLVIMENTO REGIONAL, TERRITORIAL E URBANO, Ação\n1D73 - Apoio à Política Nacional de Desenvolvimento Urbano Voltado à Implantação e\nQualificação Viária, aprovada pela Portaria nº 148/2021, publicado no DOU de\n28/01/2021, para este caso. No manual supracitado, o serviço de fresagem, apesar de não explicitamente, está contemplado no rol de intervenções do Item Apoiável\nPAVIMENTAÇÃO.\n5. Este manual também prevê sua aplicação em contratos firmados anteriormente\nà sua publicação, conforme item abaixo:\n\n9.2 Os regramentos deste manual podem ser aplicados aos instrumentos pactuais assinados anteriormente à data de sua publicação, desde que beneficiem a consecução de seus objetos, conforme a legislação de regência, e sejam autorizados pela secretaria finalística.\n6. Assim sendo, considerando a Justificativa Técnica apresentada pelo município e\na manifestação favorável da CAIXA, a previsão normativa para aplicação do novo Manual do Programa 2217, assim como a não alteração do objeto contratado, deliberamos a favor do pleito Prefeitura Municipal do Rio de Janeiro/RJ de utilização de recursos da\nUnião para serviços de fresagem.\nAtenciosamente,\n\nDe: GEOTR01 - Gestão Seleção até AIO e RAP <geotr01@caixa.gov.br>\nEnviada em: terça-feira, 28 de setembro de 2021 16:26\nPara: CGME SEMOB <cgme.semob@mdr.gov.br>\nCc: GEOTR01 - Gestão Seleção até AIO e RAP <geotr01@caixa.gov.br>; Saulo Nunes Guimaraes\n<saulo.n.guimaraes@caixa.gov.br>; Amanda Ivens Mina Arruda de Carvalho\n<amanda.carvalho@mdr.gov.br>; Marcos Daniel Souza Santos <marcos.daniel@mdr.gov.br>;\nAssessoria Institucional <assessoriainstitucional@mdr.gov.br>\nAssunto: SIARG 177455 - SOLICITA MANIFESTAÇÃO DO GESTOR - CR 903089\n\nE-mail classificado como #PUBLICO\n\nAo\nMinistério do Desenvolvimento Regional\n\nPrezados,\n\n1\nSolicitamos análise e manifestação desse Gestor quanto ao pleito proposto pelo\nPrefeitura do Rio de Janeiro/RJ, com relação ao CR 903089, sobre a possibilidade de utilização de recursos da União para fresagem, conforme esclarece a mensagem abaixo e a documentação em anexo.\n\n2\nAgradecemos a costumeira parceria e permanecemos à disposição para eventuais esclarecimentos.\n\nAtenciosamente,\n\nSaulo Nunes Guimarães\n\nAssistente Executivo Sênior\nGN Operações Transferência de Recursos Públicos\n\nRomina Beatriz Silva Moura\nGerente Executiva\nGN Operações Transferência de Recursos Públicos\n\nDe: GIGOVRJ - Para: GEOTR01\nC055507 - RODRIGO UCHOA BATISTA\nCom envio de email\nAnexo\nPrezados,\n\n1. O Programa 2054 e Ação 1D73, em seu item 11.3.3, não permite o uso de recursos\nda União para Fresagem.\n1.1. A Prefeitura argumenta que, para a intervenção do contrato 1072029-47, é necessária a fresagem tendo em vista os argumentos apresentados no Ofício\nAnexo.\n2. Consideramos que, do ponto de vista técnico de engenharia, o pleito é coerente e\nimportante para a execução com qualidade do objeto da intervenção, estando devidamente justificado.\n3. Destacamos que a Avenida Brasil, é a principal via de acesso à Cidade do RJ,\nimportante para o transporte de cargas e passageiros municipal e intermunicipal. Tem interseções com a Ponte Rio-Niterói, Linhas Vermelha e Amarela, Rod. Washington\nLuís, Via Dutra, Antiga Est. Rio-São Paulo e a Rod. Rio-Santos, faz ligação direta com a Baixada Fluminense, e as Zonas Norte, Sul, Oeste e o Centro da cidade.\n4. Mediante ao exposto, submetemos o pleito da Prefeitura para manifestação e\naprovação, se for o caso.\nAtenciosamente,\n\nCristiane Costa\nAssistente\n\nBruno Lourenco Ribeiro Novaes Mendonca\nEngenheiro\n\nRodrigo Uchoa Batista\nCoordenador de Filial\nGerência Executiva de Governo Rio de Janeiro/RJ",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      }
+    ]
+  },
+  "xai_documento": {
+    "trechos": [
+      {
+        "indice": 0,
+        "texto": "Enviada em: quarta-feira, 29 de setembro de 2021 12:39",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.06,
+        "delta_classe_pp": 0.06,
+        "importancia_normalizada": 0.2857,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 1,
+        "texto": "Assunto: RES: SIARG 177455 - SOLICITA MANIFESTAÇÃO DO GESTOR - CR 903089",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.21,
+        "delta_classe_pp": 0.21,
+        "importancia_normalizada": 1.0,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 2,
+        "texto": "903089, sobre a possibilidade de utilização de recursos da União para fresagem.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.1,
+        "delta_classe_pp": 0.1,
+        "importancia_normalizada": 0.4762,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 3,
+        "texto": "repasse de R$ 100.571.360,00 e tem como objeto “Fresagem, recapeamento asfáltico e melhorias físico operacionais na Av. brasil, trecho Deodoro/Santa Cruz, na cidade do Rio de Janeiro/RJ”.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.1,
+        "delta_classe_pp": 0.1,
+        "importancia_normalizada": 0.4762,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 4,
+        "texto": "3. Pelo parecer da GIGOVRJ, tal pleito não seria passível de atendimento devido à",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.09,
+        "delta_classe_pp": 0.09,
+        "importancia_normalizada": 0.4286,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 5,
+        "texto": "Ainda no referido parecer, a GIGOVRJ considerou que, do ponto de vista técnico de engenharia, o pleito é coerente e importante para a execução, com qualidade do objeto da intervenção, estando devidamente justificado.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.11,
+        "delta_classe_pp": 0.11,
+        "importancia_normalizada": 0.5238,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 6,
+        "texto": "1D73 - Apoio à Política Nacional de Desenvolvimento Urbano Voltado à Implantação e",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.13,
+        "delta_classe_pp": 0.13,
+        "importancia_normalizada": 0.619,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 7,
+        "texto": "9.2 Os regramentos deste manual podem ser aplicados aos instrumentos pactuais assinados anteriormente à data de sua publicação, desde que beneficiem a consecução de seus objetos, conforme a legislação de regência, e sejam autorizados pela secretaria finalística.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.07,
+        "delta_classe_pp": 0.07,
+        "importancia_normalizada": 0.3333,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 8,
+        "texto": "Enviada em: terça-feira, 28 de setembro de 2021 16:26",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.06,
+        "delta_classe_pp": 0.06,
+        "importancia_normalizada": 0.2857,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 9,
+        "texto": "Assunto: SIARG 177455 - SOLICITA MANIFESTAÇÃO DO GESTOR - CR 903089",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.06,
+        "delta_classe_pp": 0.06,
+        "importancia_normalizada": 0.2857,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 10,
+        "texto": "Prefeitura do Rio de Janeiro/RJ, com relação ao CR 903089, sobre a possibilidade de utilização de recursos da União para fresagem, conforme esclarece a mensagem abaixo e a documentação em anexo.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.04,
+        "delta_classe_pp": 0.04,
+        "importancia_normalizada": 0.1905,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 11,
+        "texto": "1. O Programa 2054 e Ação 1D73, em seu item 11.3.3, não permite o uso de recursos",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.04,
+        "delta_classe_pp": 0.04,
+        "importancia_normalizada": 0.1905,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 12,
+        "texto": "1.1. A Prefeitura argumenta que, para a intervenção do contrato 1072029-47, é necessária a fresagem tendo em vista os argumentos apresentados no Ofício",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.02,
+        "delta_classe_pp": 0.02,
+        "importancia_normalizada": 0.0952,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 13,
+        "texto": "2. Consideramos que, do ponto de vista técnico de engenharia, o pleito é coerente e",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.0,
+        "delta_classe_pp": 0.0,
+        "importancia_normalizada": 0.0,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 14,
+        "texto": "3. Destacamos que a Avenida Brasil, é a principal via de acesso à Cidade do RJ,",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.01,
+        "delta_classe_pp": 0.01,
+        "importancia_normalizada": 0.0476,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      }
+    ],
+    "teste_fidelidade": {
+      "indices_top_evidencias": [
+        1,
+        6,
+        5
+      ],
+      "prob_risco_base": 0.006893,
+      "prob_risco_apos_oclusao": 0.009176,
+      "queda_topk_pp": 0.23,
+      "queda_aleatoria_pp": 0.2,
+      "faithfulness_gap_pp": 0.03,
+      "fiel": true
+    }
+  },
+  "xai_tabular": {
+    "peso_documento_estagio1_pct": 47.11,
+    "peso_dados_estagio1_pct": 52.89,
+    "peso_documento_estagio2_pct": 33.23,
+    "peso_dados_estagio2_pct": 66.77,
+    "fatores_principais": [
+      {
+        "id": "exec_fisica",
+        "label": "Execução Física",
+        "valor_formatado": "100,0%",
+        "impacto_shap": -3.2688,
+        "direcao": "reduz_risco",
+        "peso_relativo_pct": 78.1
+      },
+      {
+        "id": "base_cat",
+        "label": "Programa / Órgão",
+        "valor_formatado": "CAIXA",
+        "impacto_shap": 0.3203,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 7.65
+      },
+      {
+        "id": "valor_desbloqueado",
+        "label": "Recursos Liberados",
+        "valor_formatado": "R$ 45,34 mi",
+        "impacto_shap": -0.285,
+        "direcao": "reduz_risco",
+        "peso_relativo_pct": 6.81
+      },
+      {
+        "id": "documento_embeddings",
+        "label": "Conteúdo do Documento (Embeddings)",
+        "valor_formatado": "768 dims GTE",
+        "impacto_shap": -0.1726,
+        "direcao": "reduz_risco",
+        "peso_relativo_pct": 4.12
+      },
+      {
+        "id": "exec_financeira",
+        "label": "Execução Financeira",
+        "valor_formatado": "45,1%",
+        "impacto_shap": 0.0712,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 1.7
+      },
+      {
+        "id": "uf_cat",
+        "label": "Estado (UF)",
+        "valor_formatado": "RJ",
+        "impacto_shap": 0.0389,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 0.93
+      }
+    ],
+    "resumo_executivo": "Na triagem de risco (Estágio 1), o documento responde por 47,1% contra 52,9% dos dados da obra; na causa raiz (Estágio 2), os dados cadastrais pesam 66,8% contra 33,2% do texto. Principais fatores: Execução Física (100,0%, SHAP -3,269) e Programa / Órgão (CAIXA, SHAP +0,320)."
+  }
+}

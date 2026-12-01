@@ -1,0 +1,398 @@
+{
+  "obra": {
+    "slug": "hospital-cancer-aracaju-se",
+    "titulo": "Construção do Hospital do Câncer de Aracaju",
+    "subtitulo": "Alta Complexidade Oncológica — Contrato de Repasse MS / SES-SE",
+    "municipio": "Aracaju",
+    "uf": "SE",
+    "orgao_base": "CAIXA / Ministério da Saúde (SES-SE)",
+    "base_modelo": "caixa",
+    "setor": "Saúde",
+    "valor_investimento": 107060701.69,
+    "valor_desbloqueado": 61186583.56,
+    "valor_formatado": "R$ 107,1 mi",
+    "exec_fisica": 0.9859,
+    "exec_financeira": 0.9759,
+    "origem_corpus": "Safra 2026 (Fora do Treino)",
+    "id_referencia": "CAIXA-374150 (CR 766229)",
+    "fonte_documento": "CAIXA / TransfereGov — Termo de Apostilamento ao CR 766229/2011 (PC nº 33/2023, 4 págs., 17/10/2024)",
+    "pdf_disponivel": true,
+    "pdf_url": "demo-data/pdfs/hospital-cancer-aracaju-se.pdf",
+    "caracteres_documento": 12296,
+    "chunks_processados": 8
+  },
+  "diagnostico": {
+    "modelo_principal": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
+    "probabilidade_paralisacao": 0.180754,
+    "nivel_risco": "baixo",
+    "classe_predita_id": 0,
+    "classe_predita_nome": "Regular (Execução / Concluída)",
+    "causa_titulo": "Execução Regular / Conformidade",
+    "causa_descricao": "Evidências documentais e indicadores físico-financeiros compatíveis com execução regular ou conclusão prevista.",
+    "probabilidades_classes": [
+      {
+        "id": 0,
+        "chave": "0_Regular",
+        "nome": "Regular (Execução / Concluída)",
+        "probabilidade": 0.819246
+      },
+      {
+        "id": 1,
+        "chave": "1_Tecnica",
+        "nome": "Deficiência Técnica / Projeto",
+        "probabilidade": 0.178448
+      },
+      {
+        "id": 2,
+        "chave": "2_Orcamentaria",
+        "nome": "Deficiência Orçamentário-Financeira",
+        "probabilidade": 0.00207
+      },
+      {
+        "id": 3,
+        "chave": "3_Abandono",
+        "nome": "Abandono / Falhas da Contratada",
+        "probabilidade": 0.000236
+      }
+    ],
+    "comparacao_modal": {
+      "prob_risco_sem_documento_c1": 0.677608,
+      "classe_c1_id": 1,
+      "classe_c1_nome": "Deficiência Técnica / Projeto",
+      "prob_risco_com_documento_c2": 0.180754,
+      "classe_c2_id": 0,
+      "classe_c2_nome": "Regular (Execução / Concluída)",
+      "ganho_documento_pp": -49.69,
+      "documento_corrigiu_c1": true,
+      "resumo_comparacao": "Sem documento (C1) indicou Deficiência Técnica / Projeto (67,8% de risco); após leitura documental (C2), reclassificou para Regular (Execução / Concluída) (18,1% de risco, -49,7 pp)."
+    },
+    "modelos_auxiliares": {
+      "catboost_c2": {
+        "prob_risco": 0.218389,
+        "classe_id": 0,
+        "classe_nome": "Regular (Execução / Concluída)"
+      },
+      "ensemble_oof_c2": {
+        "prob_risco": 0.198327,
+        "classe_id": 0,
+        "classe_nome": "Regular (Execução / Concluída)"
+      },
+      "hierarquico_lgbm_c2": {
+        "prob_risco": 0.055641,
+        "classe_id": 0,
+        "classe_nome": "Regular (Execução / Concluída)"
+      },
+      "bertimbau_fullft_512": {
+        "prob_risco": 0.714132,
+        "classe_id": 1,
+        "classe_nome": "Deficiência Técnica / Projeto"
+      }
+    },
+    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
+    "gpu_ativa": true,
+    "tempo_inferencia_ms": 237.82
+  },
+  "gabarito_real": {
+    "disponivel": true,
+    "classe_real_id": 0,
+    "classe_real_nome": "Regular (Execução / Concluída)",
+    "causa_real_descricao": "Empreendimento regular em execução avançada (98,59% físico e 97,59% financeiro) com enquadramento administrativo pela Portaria Conjunta nº 33/2023.",
+    "nota_cientifica": "Falso alarme tabular revertido em obra inédita da Safra 2026: mesmo com 98,59% físico e 97,59% financeiro executados sobre R$ 107,1M, o modelo tabular C1 sinaliza falso alarme de 1_Tecnica (67,8% de risco); ao incorporar os embeddings GTE do Termo de Apostilamento (funcionalidade ao público e regras da PC 33/2023), o Hierárquico C2 reduz o risco para 5,6% e o modelo principal unificado reverte o falso alarme em 49,7 pp, fechando em 18,1% (0_Regular).",
+    "modelo_acertou_binario": true,
+    "modelo_acertou_classe": true
+  },
+  "mascaramento": {
+    "total_ocorrencias": 3,
+    "contagem_por_termo": {
+      "conclusao": 1,
+      "em_execucao": 1,
+      "paralisacao": 1
+    },
+    "auditoria_pos_mascaramento_aprovada": true,
+    "segmentos_renderizacao": [
+      {
+        "id": 0,
+        "texto": "1/4\n\nA UNIÃO FEDERAL, por intermédio do MINISTÉRIO DA SAÚDE, representada pela CAIXA ECONÔMICA FEDERAL, instituição sob a forma de Empresa Pública, dotada de personalidade jurídica de direito privado, criada pelo Decreto-Lei nº 759, de 12 de agosto de 1969, e constituída pelo Decreto nº 66.303, de 06 de março de 1970, regendo-se pelo\nEstatuto Social aprovado na Assembleia Geral de 19 de janeiro de 2018, em conformidade com o Decreto nº\n8.945, de 27 de dezembro de 2016, com sede no Setor Bancário Sul, Quadra 04, Lote 3/4, Brasília-DF, inscrita no\nCNPJ/MF sob o nº 00.360.305/0001-04, neste ato representada por TIAGO FERREIRA GONÇALVES, matrícula funcional nº C089325, por meio deste Termo de Apostilamento ao Contrato de Repasse nº 766229/2011, firmado com o FUNDO\nESTADUAL DE SAUDE, vem incorporar os regramentos trazidos pela Portaria Conjunta MGI/MF/CGU nº 33, de\n30/08/2023, alterada pela Portaria Conjunta MGI/MF/CGU nº 29, de 22/05/2024, aos contratos de repasse celebrados sob a égide da Portaria Conjunta MGI/MF/CGU nº 33 original (versão publicada em 30/08/2023), bem como aos instrumentos celebrados pelas legislações vigentes antes da publicação da referida portaria, considerando os benefícios para a execução do objeto e para a análise da sua prestação e contas, listados abaixo, trazidos com a publicação da referida portaria e suas atualizações, a saber:\n\n1 – Comprovação da titularidade dominial do imóvel:\n\n“Art. 26. A comprovação do exercício pleno dos poderes inerentes à propriedade do imóvel dar-se-á mediante a apresentação de certidão emitida pelo cartório de registro de imóveis competente.\n\n§ 9º Em hipóteses diversas das previstas neste artigo, a comprovação da dominialidade do imóvel poderá ser realizada por meio de outros documentos, desde que haja manifestação favorável em parecer jurídico emitido pela mandatária ou pelo concedente. (incluído pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)”\n\n2 – Reformulação:\n\n“Art. 44. O instrumento deverá ser executado em estrita observância às cláusulas avençadas e às normas pertinentes, inclusive esta Portaria Conjunta, sendo vedado:\n\nV - reformular os projetos básicos das obras e serviços de engenharia, exceto para:\n\na) ampliação do objeto pactuado, redução ou exclusão de metas ou etapas, desde que não cause prejuízo da fruição ou funcionalidade do objeto e que não desconfigure a natureza do objeto; e (incluído pela Portaria Conjunta\nMGI/MF/CGU Nº 29, de 22 de maio de 2024)\n\nb) alteração do local de intervenção aprovada pelo concedente ou mandatária, desde que seja previamente ao início da execução física da obra; (incluído pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)”\n\n3 – Licitação Pretérita:\n\n“Art. 54. Em casos devidamente justificados pelo convenente e aceitos pelo concedente ou mandatária, poderão ser aceitos: (Redação dada pela Portaria Conjunta MGI/MF/CGU nº 29, de 22 de maio de 2024)\n\nI - adesão à ata de registro de preços, mesmo que tenha sido homologada em data anterior ao início da vigência do instrumento, desde que:\na) a ata esteja vigente;\nb) fique demonstrado que a adesão é mais vantajosa para o convenente, se comparada com a realização de uma nova licitação;\nc) a especificação dos itens a serem adquiridos esteja de acordo com o plano de trabalho aprovado; e d) seja comprovada a compatibilidade dos preços registrados com os valores praticados no mercado;\n\nII - licitação realizada antes da assinatura do instrumento, desde que o convenente:\na) demonstre, mediante declaração, que a contratação é economicamente mais vantajosa, se comparada com a realização de uma nova licitação; (Redação dada pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de\n2024)\n\nIII - contrato celebrado em data anterior ao início da vigência do instrumento, desde que:\na) a licitação tenha seguido as regras estabelecidas na legislação específica, conforme declaração do convenente; (Redação dada pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)\n\n2/4 c) fique demonstrado, mediante declaração do convenente, que o aproveitamento do contrato é economicamente mais vantajoso se comparado com a realização de uma nova licitação; e (Redação dada pela Portaria Conjunta\nMGI/MF/CGU Nº 29, de 22 de maio de 2024)”\n\n4 – Liquidação de empenho:\n\n“Art. 67. A liquidação dos empenhos referentes aos instrumentos deverá ser realizada após o cumprimento de todas as exigências para a liberação dos recursos, observando-se o seguinte:\n\nI - para os empenhos referentes à primeira parcela ou parcela única, a liquidação deverá ocorrer após o atendimento das seguintes condições:\n\nb) ",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      },
+      {
+        "id": 1,
+        "texto": "[STATUS_OMITIDO]",
+        "mascarado": true,
+        "termo_original": "conclusão",
+        "categoria": "conclusao"
+      },
+      {
+        "id": 2,
+        "texto": " da verificação técnica; (Redação dada pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de\n2024)\n\n§ 1º Excepcionalmente, desde que o objeto esteja ",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      },
+      {
+        "id": 3,
+        "texto": "[STATUS_OMITIDO]",
+        "mascarado": true,
+        "termo_original": "em execução",
+        "categoria": "em_execucao"
+      },
+      {
+        "id": 4,
+        "texto": ", o concedente ou a mandatária poderá liquidar o empenho da segunda parcela ou posteriores, mesmo que a execução financeira das parcelas liberadas anteriormente não tenha atingido o percentual disposto na alínea \"b\" do inciso II. (Redação dada pela Portaria\nConjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)\n\n§ 2º Os recursos para pagamento das despesas de que trata o art. 25 poderão ser liquidados e liberados após a celebração e publicação do instrumento no Diário Oficial da União, de acordo com o cronograma de desembolso.”\n\n5 – Inexecução Financeira:\n\n“Art. 68. A liberação de recursos dependerá da disponibilidade financeira do concedente e obedecerá a previsão estabelecida no cronograma de desembolso.\n\n§ 7º Na hipótese de inexecução ou ",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      },
+      {
+        "id": 5,
+        "texto": "[STATUS_OMITIDO]",
+        "mascarado": true,
+        "termo_original": "paralisação",
+        "categoria": "paralisacao"
+      },
+      {
+        "id": 6,
+        "texto": " da execução financeira por 365 (trezentos e sessenta e cinco) dias, contados da liberação da parcela pelo concedente ou do último pagamento realizado pelo convenente, o concedente deverá:\n\nII - suspender a liberação de recursos para novos instrumentos do convenente no âmbito do mesmo órgão ou entidade concedente. (Redação dada pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)”\n\n6 – Liberação de Recursos:\n\n“Art. 68. A liberação de recursos dependerá da disponibilidade financeira do concedente e obedecerá a previsão estabelecida no cronograma de desembolso.\n\n§ 6º Nos instrumentos enquadrados nos Níveis I a IV, a liberação dos recursos deverá ocorrer em no mínimo três parcelas, sendo que a primeira não poderá exceder a 40% (quarenta por cento) do valor global do instrumento, devendo ser considerado o cronograma de execução física da obra. (Redação dada pela Portaria Conjunta\nMGI/MF/CGU Nº 29, de 22 de maio de 2024)”\n\n7 – Comunicação ao Legislativo:\n\n“Art. 70. A notificação da liberação de recursos à Assembleia Legislativa ou à Câmara Legislativa ou à Câmara\nMunicipal do convenente, conforme o caso, será realizada de forma automática por meio do sistema\nTransferegov.br. (Redação dada pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)”\n\n8 – Utilização de rendimentos de aplicação financeira:\n\n“Art. 75. Os recursos dos instrumentos serão depositados, geridos e mantidos em conta bancária específica do instrumento, aberta em instituição financeira oficial, e somente poderão ser utilizados para pagamento de despesas constantes do plano de trabalho ou para aplicação financeira.\n\n§ 4º É permitida a utilização dos rendimentos de aplicação financeira para:\n\nIII - reconstrução de obras, relacionadas ao objeto pactuado, danificadas em decorrência de calamidade pública reconhecida pelo Congresso Nacional, no caso da União, ou pelas Assembleias Legislativas, Câmara Legislativa\n\n3/4 ou Câmaras Municipais, na hipótese dos estados, Distrito Federal e municípios, respectivamente; (Redação dada pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)\n\nIV - atualização de preços decorrentes de atualização de data-base, de reajustamento de preços conforme índice previsto no CTEF ou de termo aditivo para o restabelecimento do equilíbrio econômico-financeiro do CTEF; e\n(Redação dada pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)\n\nV - os casos em que houver atraso na liberação das parcelas pelo concedente ou pela mandatária. (incluído pela\nPortaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)”\n\n9 – Autorização excepcional para pagamento sem vistoria in loco:\n\n“Art. 78. Os pagamentos realizados pelo convenente ou unidade executora, relativos às despesas de obras executadas com recursos dos instrumentos estão condicionados a:\n\nI - inserção do boletim de medição, no Transferegov.br, pela empresa contratada pelo convenente para execução do objeto; (Redação dada pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)\n\nII - ateste do boletim de medição, no Transferegov.br, pelo fiscal do convenente ou unidade executora; e (Redação dada pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)\n\nIII - vistorias in loco, realizadas pelo concedente ou mandatária, exclusivamente para os pagamentos correspondentes aos percentuais de execução verificados nas vistorias intermediárias e final in loco, observados os marcos de que trata o art. 86. (incluído pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)\n\nParágrafo único. Excepcionalmente, nos casos de impossibilidade de realização de vistoria intermediária in loco, o concedente ou a mandatária poderá autorizar a continuidade da execução das obras e serviços de engenharia baseada nos documentos de que tratam os incisos I e II do caput. (Redação dada pela Portaria Conjunta\nMGI/MF/CGU Nº 29, de 22 de maio de 2024)”\n\n10 – Vistorias remotas e por amostragem:\n\n“Art. 86. Adicionalmente às verificações de que trata o art. 85, o concedente ou a mandatária deverá programar vistorias ou visitas in loco ou remotas, quando couber, observando os seguintes parâmetros:\n\n§ 1º Nos instrumentos do Nível I, a visita de campo preliminar poderá ser substituída por imagens de satélite, fotos georreferenciadas obtidas pelos aplicativos, mapas, aerolevantamentos com drones ou outros meios tecnológicos disponíveis. (Redação dada pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)\n\n§ 8º Para os instrumentos que contemplem intervenções dispersas em várias localidades, a visita de campo preliminar e as vistorias intermediárias podem ser realizadas por amostragem, conforme critérios estabelecidos pelo concedente, e complementadas pela disponibilização de fotos georreferenciadas em aplicativos e vistorias remotas.(incluído pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)”\n\n11 – Aprovação de prestação de contas com ressalva (comprovação da titularidade dominial do imóvel):\n\n“Art. 103. A análise convencional da prestação de contas final pelo concedente ou mandatária poderá resultar em:\nI - aprovação;\nII - aprovação com ressalvas, quando evidenciada impropriedade ou outra falta de natureza formal da qual não resulte dano ao erário; ou\nIII - rejeição.\n\n§ 1º A decisão sobre a aprovação, aprovação com ressalvas ou rejeição da prestação de contas final compete:\nI - ao concedente ou à mandatária; e\nII - à autoridade competente para assinatura do instrumento, permitida delegação nos termos do § 2º do art. 38.\n\n§ 2º Nos casos de extinção do órgão ou entidade concedente, o órgão ou entidade sucessor será o responsável pela decisão sobre a regularidade da aplicação dos recursos transferidos.\n\n§ 2º-A. A ausência de comprovação da titularidade dominial do imóvel ensejará a aprovação com ressalvas da prestação de contas final, e não implicará em devolução de recursos, desde que se observem todas as condições a seguir: (incluído pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)\nI - as obras e serviços de engenharia apresentem funcionalidade ou fruição e estejam sendo utilizados pelo público beneficiário;\nII - o convenente ou o beneficiário esteja na posse do imóvel;\nIII - esteja em curso ação judicial ou administrativa nos órgãos competentes para regularização da dominialidade;\n\n4/4\nIV - seja lavrado termo de responsabilidade assinado pela autoridade máxima do convenente de que eventuais custas adicionais com a desapropriação, a transferência ou a regularização da dominialidade serão de responsabilidade exclusiva do convenente.”\n\nAracaju/SE, 17 de outubro de 2024\n\nTIAGO FERREIRA GONÇALVES\nGERENTE DE FILIAL – S. E.\nMatrícula C089325\n\nTIAGO FERREIRA\nGONCALVES:02155355\n530\nAssinado de forma digital por TIAGO FERREIRA\nGONCALVES:02155355530",
+        "mascarado": false,
+        "termo_original": null,
+        "categoria": null
+      }
+    ]
+  },
+  "xai_documento": {
+    "trechos": [
+      {
+        "indice": 0,
+        "texto": "A UNIÃO FEDERAL, por intermédio do MINISTÉRIO DA SAÚDE, representada pela CAIXA ECONÔMICA FEDERAL, instituição sob a forma de Empresa Pública, dotada de personalidade jurídica de direito privado, criada pelo Decreto-Lei nº 759, de 12 de agosto de 1969, e constituída pelo Decreto nº",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 6.21,
+        "delta_classe_pp": 6.21,
+        "importancia_normalizada": 1.0,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 1,
+        "texto": "da referida portaria, considerando os benefícios para a execução do objeto e para a análise da sua prestação e contas, listados abaixo, trazidos com a publicação da referida portaria e suas atualizações, a saber:",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 1.11,
+        "delta_classe_pp": 1.11,
+        "importancia_normalizada": 0.1787,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 2,
+        "texto": "a) ampliação do objeto pactuado, redução ou exclusão de metas ou etapas, desde que não cause prejuízo da fruição ou funcionalidade do objeto e que não desconfigure a natureza do objeto; e (incluído pela Portaria Conjunta",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.82,
+        "delta_classe_pp": 0.82,
+        "importancia_normalizada": 0.132,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 3,
+        "texto": "b) alteração do local de intervenção aprovada pelo concedente ou mandatária, desde que seja previamente ao início da execução física da obra; (incluído pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)”",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.85,
+        "delta_classe_pp": 0.85,
+        "importancia_normalizada": 0.1369,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 4,
+        "texto": "III - contrato celebrado em data anterior ao início da vigência do instrumento, desde que:",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -1.24,
+        "delta_classe_pp": -1.24,
+        "importancia_normalizada": 0.1997,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 5,
+        "texto": "§ 1º Excepcionalmente, desde que o objeto esteja [STATUS_OMITIDO], o concedente ou a mandatária poderá liquidar o empenho da segunda parcela ou posteriores, mesmo que a execução financeira das parcelas liberadas anteriormente não tenha atingido o percentual disposto na alínea \"b\" do",
+        "mascarado_por_vazamento": true,
+        "delta_risco_pp": 3.44,
+        "delta_classe_pp": 3.44,
+        "importancia_normalizada": 0.5539,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": [
+          {
+            "termo_original": "em execução",
+            "categoria": "em_execucao"
+          }
+        ]
+      },
+      {
+        "indice": 6,
+        "texto": "§ 2º Os recursos para pagamento das despesas de que trata o art. 25 poderão ser liquidados e liberados após a celebração e publicação do instrumento no Diário Oficial da União, de acordo com o cronograma de desembolso.”",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 3.64,
+        "delta_classe_pp": 3.64,
+        "importancia_normalizada": 0.5862,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 7,
+        "texto": "§ 7º Na hipótese de inexecução ou [STATUS_OMITIDO] da execução financeira por 365 (trezentos e sessenta e cinco) dias, contados da liberação da parcela pelo concedente ou do último pagamento realizado pelo convenente, o concedente deverá:",
+        "mascarado_por_vazamento": true,
+        "delta_risco_pp": 2.17,
+        "delta_classe_pp": 2.17,
+        "importancia_normalizada": 0.3494,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": [
+          {
+            "termo_original": "paralisação",
+            "categoria": "paralisacao"
+          }
+        ]
+      },
+      {
+        "indice": 8,
+        "texto": "§ 6º Nos instrumentos enquadrados nos Níveis I a IV, a liberação dos recursos deverá ocorrer em no mínimo três parcelas, sendo que a primeira não poderá exceder a 40% (quarenta por cento) do valor global do instrumento, devendo ser considerado o cronograma de execução física da obra.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 5.17,
+        "delta_classe_pp": 5.17,
+        "importancia_normalizada": 0.8325,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 9,
+        "texto": "“Art. 75. Os recursos dos instrumentos serão depositados, geridos e mantidos em conta bancária específica do instrumento, aberta em instituição financeira oficial, e somente poderão ser utilizados para pagamento de despesas constantes do plano de trabalho ou para aplicação financeira.",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 1.22,
+        "delta_classe_pp": 1.22,
+        "importancia_normalizada": 0.1965,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 10,
+        "texto": "Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de 2024)”",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 3.51,
+        "delta_classe_pp": 3.51,
+        "importancia_normalizada": 0.5652,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 11,
+        "texto": "“Art. 86. Adicionalmente às verificações de que trata o art. 85, o concedente ou a mandatária deverá programar vistorias ou visitas in loco ou remotas, quando couber, observando os seguintes parâmetros:",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 4.02,
+        "delta_classe_pp": 4.02,
+        "importancia_normalizada": 0.6473,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 12,
+        "texto": "A ausência de comprovação da titularidade dominial do imóvel ensejará a aprovação com ressalvas da prestação de contas final, e não implicará em devolução de recursos, desde que se observem todas as condições a seguir: (incluído pela Portaria Conjunta MGI/MF/CGU Nº 29, de 22 de maio de",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 2.25,
+        "delta_classe_pp": 2.25,
+        "importancia_normalizada": 0.3623,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 13,
+        "texto": "I - as obras e serviços de engenharia apresentem funcionalidade ou fruição e estejam sendo utilizados pelo público beneficiário;",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": -0.81,
+        "delta_classe_pp": -0.81,
+        "importancia_normalizada": 0.1304,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 14,
+        "texto": "IV - seja lavrado termo de responsabilidade assinado pela autoridade máxima do convenente de que eventuais custas adicionais com a desapropriação, a transferência ou a regularização da dominialidade serão de responsabilidade exclusiva do convenente.”",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 4.53,
+        "delta_classe_pp": 4.53,
+        "importancia_normalizada": 0.7295,
+        "direcao": "sustenta_decisao",
+        "termos_ocultados": []
+      }
+    ],
+    "teste_fidelidade": {
+      "indices_top_evidencias": [
+        0,
+        8,
+        14
+      ],
+      "prob_risco_base": 0.180754,
+      "prob_risco_apos_oclusao": 0.268159,
+      "queda_topk_pp": 8.74,
+      "queda_aleatoria_pp": 2.64,
+      "faithfulness_gap_pp": 6.1,
+      "fiel": true
+    }
+  },
+  "xai_tabular": {
+    "peso_documento_estagio1_pct": 67.75,
+    "peso_dados_estagio1_pct": 32.25,
+    "peso_documento_estagio2_pct": 37.69,
+    "peso_dados_estagio2_pct": 62.31,
+    "fatores_principais": [
+      {
+        "id": "exec_fisica",
+        "label": "Execução Física",
+        "valor_formatado": "98,6%",
+        "impacto_shap": 1.1799,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 42.28
+      },
+      {
+        "id": "valor_desbloqueado",
+        "label": "Recursos Liberados",
+        "valor_formatado": "R$ 61,19 mi",
+        "impacto_shap": -0.7334,
+        "direcao": "reduz_risco",
+        "peso_relativo_pct": 26.28
+      },
+      {
+        "id": "base_cat",
+        "label": "Programa / Órgão",
+        "valor_formatado": "CAIXA",
+        "impacto_shap": 0.3579,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 12.83
+      },
+      {
+        "id": "documento_embeddings",
+        "label": "Conteúdo do Documento (Embeddings)",
+        "valor_formatado": "768 dims GTE",
+        "impacto_shap": -0.2564,
+        "direcao": "reduz_risco",
+        "peso_relativo_pct": 9.19
+      },
+      {
+        "id": "exec_financeira",
+        "label": "Execução Financeira",
+        "valor_formatado": "97,6%",
+        "impacto_shap": 0.1296,
+        "direcao": "aumenta_risco",
+        "peso_relativo_pct": 4.64
+      },
+      {
+        "id": "uf_cat",
+        "label": "Estado (UF)",
+        "valor_formatado": "SE",
+        "impacto_shap": -0.077,
+        "direcao": "reduz_risco",
+        "peso_relativo_pct": 2.76
+      }
+    ],
+    "resumo_executivo": "Na triagem de risco (Estágio 1), o documento responde por 67,8% contra 32,2% dos dados da obra; na causa raiz (Estágio 2), os dados cadastrais pesam 62,3% contra 37,7% do texto. Principais fatores: Execução Física (98,6%, SHAP +1,180) e Recursos Liberados (R$ 61,19 mi, SHAP -0,733)."
+  }
+}

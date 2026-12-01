@@ -1,0 +1,88 @@
+{
+  "obras": [
+    {
+      "slug": "avenida-brasil-rio-rj",
+      "titulo": "Recapeamento e Melhorias Físico-Operacionais na Avenida Brasil",
+      "subtitulo": "Trecho Deodoro–Santa Cruz (100,5M repasse federal) | Rio de Janeiro",
+      "municipio": "Rio de Janeiro",
+      "uf": "RJ",
+      "orgao_base": "CAIXA / Ministério do Desenvolvimento Regional (MDR)",
+      "setor": "Mobilidade Urbana e Infraestrutura Viária",
+      "valor_investimento": 121546279.76,
+      "valor_formatado": "R$ 121,5 mi",
+      "fonte_documento": "CAIXA / MDR — Despacho GIGOVRJ / SIARG 177455 sobre Fresagem na Av. Brasil (3 págs., 29/09/2021)",
+      "origem_corpus": "Safra 2026 (Fora do Treino)",
+      "tem_pdf_oficial": true
+    },
+    {
+      "slug": "hospital-cancer-aracaju-se",
+      "titulo": "Construção do Hospital do Câncer de Aracaju",
+      "subtitulo": "Alta Complexidade Oncológica — Contrato de Repasse MS / SES-SE",
+      "municipio": "Aracaju",
+      "uf": "SE",
+      "orgao_base": "CAIXA / Ministério da Saúde (SES-SE)",
+      "setor": "Saúde",
+      "valor_investimento": 107060701.69,
+      "valor_formatado": "R$ 107,1 mi",
+      "fonte_documento": "CAIXA / TransfereGov — Termo de Apostilamento ao CR 766229/2011 (PC nº 33/2023, 4 págs., 17/10/2024)",
+      "origem_corpus": "Safra 2026 (Fora do Treino)",
+      "tem_pdf_oficial": true
+    },
+    {
+      "slug": "hospital-recanto-emas-df",
+      "titulo": "Construção do Hospital Regional do Recanto das Emas",
+      "subtitulo": "Unidade de Atenção Especializada em Saúde | Convênio SES/DF – NOVACAP",
+      "municipio": "Brasília",
+      "uf": "DF",
+      "orgao_base": "CAIXA / Ministério da Saúde (SES-DF)",
+      "setor": "Saúde",
+      "valor_investimento": 185420433.31,
+      "valor_formatado": "R$ 185,4 mi",
+      "fonte_documento": "GDF / TransfereGov — Convênio nº 048700/2023-SES/DF x NOVACAP e Plano de Trabalho (26 págs.)",
+      "origem_corpus": "Safra 2026 (presente em DEV 2025 com R$ 119,8M e sem embedding no treino)",
+      "tem_pdf_oficial": true
+    },
+    {
+      "slug": "palmeira-missoes-hospital-rs",
+      "titulo": "Hospital Público Regional de Palmeira das Missões (Unidade Especializada)",
+      "subtitulo": "Estruturação e Construção Hospitalar — R$ 136,1M | Ministério da Saúde",
+      "municipio": "Palmeira das Missões",
+      "uf": "RS",
+      "orgao_base": "CAIXA / Ministério da Saúde",
+      "setor": "Saúde",
+      "valor_investimento": 136113489.05,
+      "valor_formatado": "R$ 136,1 mi",
+      "fonte_documento": "CAIXA / TransfereGov — Ofício GIGOV/PF nº 3488/2022 sobre CR 326471-93 (2 págs., 30/09/2022)",
+      "origem_corpus": "Safra 2026 / Pendente 2025 (Fora do Treino)",
+      "tem_pdf_oficial": true
+    },
+    {
+      "slug": "japaratuba-bloqueio-orcamentario",
+      "titulo": "Pavimentação de Estradas Vicinais em Japaratuba (Ofício de Bloqueio)",
+      "subtitulo": "Falta de Aporte de Contrapartida e Bloqueio de R$ 2,297M | OGU/MIDR",
+      "municipio": "Japaratuba",
+      "uf": "SE",
+      "orgao_base": "CAIXA / MIDR",
+      "setor": "Infraestrutura e Mobilidade Urbana",
+      "valor_investimento": 5749773.0,
+      "valor_formatado": "R$ 5,75 mi",
+      "fonte_documento": "CAIXA / TransfereGov — CE GIGOV/AJ 4412/2025 & Ofício 0815/2025 (CR 948128/2023)",
+      "origem_corpus": "Teste Retido 2025",
+      "tem_pdf_oficial": true
+    },
+    {
+      "slug": "chapadinha-escola-fnde-abandono",
+      "titulo": "Escola de 6 Salas com Quadra Coberta Padrão FNDE — Bairro Areal",
+      "subtitulo": "Termo de Rescisão Unilateral por Abandono da Obra | Chapadinha",
+      "municipio": "Chapadinha",
+      "uf": "MA",
+      "orgao_base": "SIMEC / FNDE",
+      "setor": "Educação Básica",
+      "valor_investimento": 2066546.85,
+      "valor_formatado": "R$ 2,07 mi",
+      "fonte_documento": "Diário Oficial do Município de Chapadinha/MA (Vol. V, nº 3686/2025, 09/10/2025 — Rescisão Contrato 019/2022)",
+      "origem_corpus": "Safra 2026 (Fora do Treino)",
+      "tem_pdf_oficial": true
+    }
+  ]
+}

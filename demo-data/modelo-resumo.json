@@ -1,0 +1,111 @@
+{
+  "versao_pipeline": "2.2_auditado_xai_completo",
+  "total_modelos_kaggle": 38,
+  "total_linear_probes": 3,
+  "campeao_nome": "CatBoost_C2_Multimodal",
+  "campeao_macro_f1_global": 0.5556,
+  "campeao_macro_f1_texto": 0.6133,
+  "campeao_sens_risco_texto_pct": 95.48,
+  "campeao_recall_abandono_texto_pct": 100.0,
+  "melhor_encoder_nome": "BERTimbau_FullFT_512",
+  "melhor_encoder_macro_f1_global": 0.5406,
+  "melhor_xai_encoder_nome": "moBERTo_ModernBERT_PT_LoRA_1024",
+  "melhor_xai_fidelidade_pct": 96.88,
+  "melhor_xai_gap": 0.096,
+  "treeshap_estagio1_rag_pct": 67.06,
+  "treeshap_estagio1_tab_pct": 32.94,
+  "treeshap_estagio2_rag_pct": 34.7,
+  "treeshap_estagio2_tab_pct": 65.3,
+  "modelos_destaque": [
+    {
+      "modelo": "CatBoost_C2_Multimodal",
+      "familia_legivel": "Árvore Multimodal (C2)",
+      "macro_f1_global": 0.5556,
+      "macro_f1_texto": 0.6133,
+      "sensibilidade_risco_pct": 95.48,
+      "mcc_global": 0.5769,
+      "destaque": "Campeão Global (Macro-F1 Global e Texto)"
+    },
+    {
+      "modelo": "Ensemble_C2_CatBoost_Mais_Hier_OOF",
+      "familia_legivel": "Ensemble Multimodal OOF (C2)",
+      "macro_f1_global": 0.5443,
+      "macro_f1_texto": 0.6106,
+      "sensibilidade_risco_pct": 92.66,
+      "mcc_global": 0.5773,
+      "destaque": "2º Lugar Global e Maior OOF Macro-F1 (0,5715)"
+    },
+    {
+      "modelo": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
+      "familia_legivel": "Híbrido C2 LightGBM + BERTimbau FullFT (α=0,19)",
+      "macro_f1_global": 0.5393,
+      "macro_f1_texto": 0.592,
+      "sensibilidade_risco_pct": 92.66,
+      "mcc_global": 0.5547,
+      "destaque": "Modelo Unificado da Demo (63,4% OOF Texto · Separação Limpa)"
+    },
+    {
+      "modelo": "BERTimbau_FullFT_512",
+      "familia_legivel": "Encoder PT-BR Full Fine-Tuning",
+      "macro_f1_global": 0.5406,
+      "macro_f1_texto": 0.6016,
+      "sensibilidade_risco_pct": 94.92,
+      "mcc_global": 0.5602,
+      "destaque": "Melhor Encoder Neural (0,5406 Global)"
+    },
+    {
+      "modelo": "Hierarquico_C2_LightGBM",
+      "familia_legivel": "Árvore Hierárquica 2 Estágios (C2)",
+      "macro_f1_global": 0.5377,
+      "macro_f1_texto": 0.581,
+      "sensibilidade_risco_pct": 90.96,
+      "mcc_global": 0.5508,
+      "destaque": "Base TreeSHAP (+9,15 pp sobre C1 tabular)"
+    },
+    {
+      "modelo": "moBERTo_ModernBERT_PT_2048",
+      "familia_legivel": "ModernBERT PT-BR (2048 tokens)",
+      "macro_f1_global": 0.5362,
+      "macro_f1_texto": 0.5902,
+      "sensibilidade_risco_pct": 90.4,
+      "mcc_global": 0.5433,
+      "destaque": "Maior Gap XAI (0,2215) sem truncar 99,9% do corpus"
+    },
+    {
+      "modelo": "moBERTo_ModernBERT_PT_LoRA_1024",
+      "familia_legivel": "ModernBERT PT-BR LoRA (1024 tokens)",
+      "macro_f1_global": 0.5037,
+      "macro_f1_texto": 0.3632,
+      "sensibilidade_risco_pct": 75.71,
+      "mcc_global": 0.4507,
+      "destaque": "Maior Fidelidade XAI por Deleção (96,88%)"
+    },
+    {
+      "modelo": "Hierarquico_C1_LightGBM",
+      "familia_legivel": "Baseline Tabular Hierárquico (C1)",
+      "macro_f1_global": 0.4462,
+      "macro_f1_texto": 0.595,
+      "sensibilidade_risco_pct": 93.22,
+      "mcc_global": 0.3965,
+      "destaque": "Referência sem documentos (Macro-F1 0,4462)"
+    },
+    {
+      "modelo": "BERTimbau_LinearProbe_512",
+      "familia_legivel": "Encoder Congelado + Linear Probe",
+      "macro_f1_global": 0.5103,
+      "macro_f1_texto": 0.5428,
+      "sensibilidade_risco_pct": 63.28,
+      "mcc_global": 0.4613,
+      "destaque": "Backbone congelado confirma ganho do fine-tuning"
+    },
+    {
+      "modelo": "Tucano_2_4B_PTBR_ZeroShot",
+      "familia_legivel": "LLM Decoder PT-BR Zero-Shot",
+      "macro_f1_global": 0.4203,
+      "macro_f1_texto": 0.2181,
+      "sensibilidade_risco_pct": 2.26,
+      "mcc_global": 0.255,
+      "destaque": "Referência generativa sem fine-tuning"
+    }
+  ]
+}
