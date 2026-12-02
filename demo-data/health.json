@@ -5,5 +5,5 @@
   "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
   "total_obras_famosas": 6,
   "versao_resultados": "2.2_auditado_xai_completo",
-  "latencia_cache_ms": 13383.21
+  "latencia_cache_ms": 13409.67
 }
