@@ -90,7 +90,7 @@
     },
     "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
     "gpu_ativa": true,
-    "tempo_inferencia_ms": 114.34
+    "tempo_inferencia_ms": 105.54
   },
   "gabarito_real": {
     "disponivel": true,
@@ -121,19 +121,19 @@
         "indice": 0,
         "texto": "vinicius.sodre.marques@gmail.com; Claudia Alves Pocone; GIGOVAJ - GE",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 27.8,
-        "delta_classe_pp": 27.8,
-        "importancia_normalizada": 0.8098,
-        "direcao": "sustenta_decisao",
+        "delta_risco_pp": -0.32,
+        "delta_classe_pp": -0.32,
+        "importancia_normalizada": 0.0164,
+        "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 1,
         "texto": "Governo Aracaju/SE; GIGOVAJ04 - Repasse, Financiamento e CPP",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 21.57,
-        "delta_classe_pp": 21.57,
-        "importancia_normalizada": 0.6283,
+        "delta_risco_pp": 0.69,
+        "delta_classe_pp": 0.69,
+        "importancia_normalizada": 0.0354,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -141,9 +141,9 @@
         "indice": 2,
         "texto": "CE GIGOV/AJ 4412/2025 - PM Japaratuba - CAIXA - CR OGU MIDR",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 7.58,
-        "delta_classe_pp": 7.58,
-        "importancia_normalizada": 0.2208,
+        "delta_risco_pp": 1.75,
+        "delta_classe_pp": 1.75,
+        "importancia_normalizada": 0.0897,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -151,9 +151,9 @@
         "indice": 3,
         "texto": "948128/2023 - Operação 1089392-18 - Ofício de Crédito de Recursos - OBTV",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 32.58,
-        "delta_classe_pp": 32.58,
-        "importancia_normalizada": 0.949,
+        "delta_risco_pp": 5.9,
+        "delta_classe_pp": 5.9,
+        "importancia_normalizada": 0.3026,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -161,9 +161,9 @@
         "indice": 4,
         "texto": "OF 815_2025 - PM Japaratuba - 1089392-18 - Oficio de Credito de",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 34.33,
-        "delta_classe_pp": 34.33,
-        "importancia_normalizada": 1.0,
+        "delta_risco_pp": 2.23,
+        "delta_classe_pp": 2.23,
+        "importancia_normalizada": 0.1144,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -171,19 +171,19 @@
         "indice": 5,
         "texto": "Assunto: Crédito de Recursos Financeiros – Orçamento Geral da União",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 17.92,
-        "delta_classe_pp": 17.92,
-        "importancia_normalizada": 0.522,
-        "direcao": "sustenta_decisao",
+        "delta_risco_pp": -0.41,
+        "delta_classe_pp": -0.41,
+        "importancia_normalizada": 0.021,
+        "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 6,
         "texto": "Ref.: Contrato de Repasse OGU MIDR 948128/2023 - Operação 1089392-18",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 22.39,
-        "delta_classe_pp": 22.39,
-        "importancia_normalizada": 0.6522,
+        "delta_risco_pp": 19.5,
+        "delta_classe_pp": 19.5,
+        "importancia_normalizada": 1.0,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -191,9 +191,9 @@
         "indice": 7,
         "texto": "Conforme ofício 0815/2025 anexo, notificamos a V.Exa.",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 3.49,
-        "delta_classe_pp": 3.49,
-        "importancia_normalizada": 0.1017,
+        "delta_risco_pp": 4.3,
+        "delta_classe_pp": 4.3,
+        "importancia_normalizada": 0.2205,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -201,9 +201,9 @@
         "indice": 8,
         "texto": "o crédito de recursos financeiros, sob bloqueio, em 07/10/2025, no valor de R$ 2.297.509,20 (dois milhões duzentos e noventa e sete mil quinhentos e nove reais e vinte centavos), na conta vinculada ao Contrato de Repasse nº 948128/2023, firmado com o",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 8.25,
-        "delta_classe_pp": 8.25,
-        "importancia_normalizada": 0.2403,
+        "delta_risco_pp": 9.33,
+        "delta_classe_pp": 9.33,
+        "importancia_normalizada": 0.4785,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -213,7 +213,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 1.87,
         "delta_classe_pp": 1.87,
-        "importancia_normalizada": 0.0545,
+        "importancia_normalizada": 0.0959,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -223,7 +223,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 11.75,
         "delta_classe_pp": 11.75,
-        "importancia_normalizada": 0.3423,
+        "importancia_normalizada": 0.6026,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -233,21 +233,21 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": -0.16,
         "delta_classe_pp": -0.16,
-        "importancia_normalizada": 0.0047,
+        "importancia_normalizada": 0.0082,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       }
     ],
     "teste_fidelidade": {
       "indices_top_evidencias": [
-        4,
-        3
+        6,
+        10
       ],
       "prob_risco_base": 0.43082,
-      "prob_risco_apos_oclusao": 0.746227,
-      "queda_topk_pp": 31.54,
-      "queda_aleatoria_pp": 22.58,
-      "faithfulness_gap_pp": 8.96,
+      "prob_risco_apos_oclusao": 0.561742,
+      "queda_topk_pp": 13.09,
+      "queda_aleatoria_pp": 4.24,
+      "faithfulness_gap_pp": 8.85,
       "fiel": true
     }
   },

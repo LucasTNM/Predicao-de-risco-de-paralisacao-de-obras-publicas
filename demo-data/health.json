@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "gpu_ativa": false,
-  "dispositivo": "CPU",
-  "motor_embedding": "TF-IDF -> Ridge 768d (Fallback CPU)",
+  "gpu_ativa": true,
+  "dispositivo": "NVIDIA GeForce RTX 5060",
+  "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
   "total_obras_famosas": 6,
   "versao_resultados": "2.2_auditado_xai_completo",
-  "latencia_cache_ms": 85193.77
+  "latencia_cache_ms": 13383.21
 }

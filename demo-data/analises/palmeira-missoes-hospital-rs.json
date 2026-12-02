@@ -90,7 +90,7 @@
     },
     "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
     "gpu_ativa": true,
-    "tempo_inferencia_ms": 115.39
+    "tempo_inferencia_ms": 103.46
   },
   "gabarito_real": {
     "disponivel": true,
@@ -121,9 +121,9 @@
         "indice": 0,
         "texto": "E-mail classificado como #EXTERNO.CONFIDENCIAL",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -9.0,
-        "delta_classe_pp": 8.92,
-        "importancia_normalizada": 0.3014,
+        "delta_risco_pp": -1.83,
+        "delta_classe_pp": 1.85,
+        "importancia_normalizada": 0.0838,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -131,9 +131,9 @@
         "indice": 1,
         "texto": "Presidente da Câmara Municipal do MUNICIPIO DE PALMEIRA DAS MISSOES - RS",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -29.73,
-        "delta_classe_pp": 29.6,
-        "importancia_normalizada": 1.0,
+        "delta_risco_pp": -4.92,
+        "delta_classe_pp": 4.91,
+        "importancia_normalizada": 0.2225,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -141,29 +141,29 @@
         "indice": 2,
         "texto": "Prefeito(a) do MUNICIPIO DE PALMEIRA DAS MISSOES - RS",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -26.24,
-        "delta_classe_pp": 26.13,
-        "importancia_normalizada": 0.8828,
-        "direcao": "sustenta_decisao",
+        "delta_risco_pp": 2.02,
+        "delta_classe_pp": -2.0,
+        "importancia_normalizada": 0.0906,
+        "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 3,
         "texto": "Assunto: Crédito de Recursos Financeiros – Orçamento Geral da União.",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -10.84,
-        "delta_classe_pp": 10.79,
-        "importancia_normalizada": 0.3645,
-        "direcao": "sustenta_decisao",
+        "delta_risco_pp": 0.35,
+        "delta_classe_pp": -0.34,
+        "importancia_normalizada": 0.0154,
+        "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 4,
         "texto": "Notificamos a V. Exa. o crédito de recursos financeiros, sob bloqueio, 29 de setembro de 2022 no valor de R$571.031,56 , na conta vinculada ao Contrato de Repasse nº 326471-93, firmado com",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -19.39,
-        "delta_classe_pp": 19.25,
-        "importancia_normalizada": 0.6503,
+        "delta_risco_pp": -16.68,
+        "delta_classe_pp": 16.62,
+        "importancia_normalizada": 0.7531,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -171,19 +171,19 @@
         "indice": 5,
         "texto": "MUNICIPIO DE PALMEIRA DAS MISSOES - RS, assinado em 30/06/2010, no âmbito do Programa",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -26.68,
-        "delta_classe_pp": 26.57,
-        "importancia_normalizada": 0.8976,
-        "direcao": "sustenta_decisao",
+        "delta_risco_pp": 1.52,
+        "delta_classe_pp": -1.49,
+        "importancia_normalizada": 0.0675,
+        "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 6,
         "texto": "ASSISTENCIA AMBUL. HOSPITAL ESPECIALIZADA, sob gestão do Ministério da Saúde, que tem por objeto ASSIST ESPECIAL/ESTRUTUR UNIDADES.",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -24.92,
-        "delta_classe_pp": 24.8,
-        "importancia_normalizada": 0.8378,
+        "delta_risco_pp": -10.63,
+        "delta_classe_pp": 10.53,
+        "importancia_normalizada": 0.4771,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -191,9 +191,9 @@
         "indice": 7,
         "texto": "Informamos que o valor da Contrapartida deverá ser depositado na Conta Vinculada de acordo com o Cronograma Desembolso.",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -26.85,
-        "delta_classe_pp": 26.69,
-        "importancia_normalizada": 0.9017,
+        "delta_risco_pp": -22.21,
+        "delta_classe_pp": 22.07,
+        "importancia_normalizada": 1.0,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -203,7 +203,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": -2.3,
         "delta_classe_pp": 2.3,
-        "importancia_normalizada": 0.0777,
+        "importancia_normalizada": 0.1042,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -213,7 +213,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": -4.51,
         "delta_classe_pp": 4.49,
-        "importancia_normalizada": 0.1517,
+        "importancia_normalizada": 0.2034,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -223,21 +223,21 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": -1.83,
         "delta_classe_pp": 1.83,
-        "importancia_normalizada": 0.0618,
+        "importancia_normalizada": 0.0829,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       }
     ],
     "teste_fidelidade": {
       "indices_top_evidencias": [
-        1,
-        7
+        7,
+        4
       ],
       "prob_risco_base": 0.69659,
-      "prob_risco_apos_oclusao": 0.440718,
-      "queda_topk_pp": 25.45,
-      "queda_aleatoria_pp": 22.11,
-      "faithfulness_gap_pp": 3.34,
+      "prob_risco_apos_oclusao": 0.501566,
+      "queda_topk_pp": 19.33,
+      "queda_aleatoria_pp": 15.63,
+      "faithfulness_gap_pp": 3.7,
       "fiel": true
     }
   },
