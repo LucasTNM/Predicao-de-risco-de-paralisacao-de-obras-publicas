@@ -23,7 +23,7 @@
   },
   "diagnostico": {
     "modelo_principal": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
-    "probabilidade_paralisacao": 0.180754,
+    "probabilidade_paralisacao": 0.198959,
     "nivel_risco": "baixo",
     "classe_predita_id": 0,
     "classe_predita_nome": "Regular (Execução / Concluída)",
@@ -34,37 +34,37 @@
         "id": 0,
         "chave": "0_Regular",
         "nome": "Regular (Execução / Concluída)",
-        "probabilidade": 0.819246
+        "probabilidade": 0.801041
       },
       {
         "id": 1,
         "chave": "1_Tecnica",
         "nome": "Deficiência Técnica / Projeto",
-        "probabilidade": 0.178448
+        "probabilidade": 0.195572
       },
       {
         "id": 2,
         "chave": "2_Orcamentaria",
         "nome": "Deficiência Orçamentário-Financeira",
-        "probabilidade": 0.00207
+        "probabilidade": 0.003211
       },
       {
         "id": 3,
         "chave": "3_Abandono",
         "nome": "Abandono / Falhas da Contratada",
-        "probabilidade": 0.000236
+        "probabilidade": 0.000176
       }
     ],
     "comparacao_modal": {
       "prob_risco_sem_documento_c1": 0.677608,
       "classe_c1_id": 1,
       "classe_c1_nome": "Deficiência Técnica / Projeto",
-      "prob_risco_com_documento_c2": 0.180754,
+      "prob_risco_com_documento_c2": 0.198959,
       "classe_c2_id": 0,
       "classe_c2_nome": "Regular (Execução / Concluída)",
-      "ganho_documento_pp": -49.69,
+      "ganho_documento_pp": -47.86,
       "documento_corrigiu_c1": true,
-      "resumo_comparacao": "Sem documento (C1) indicou Deficiência Técnica / Projeto (67,8% de risco); após leitura documental (C2), reclassificou para Regular (Execução / Concluída) (18,1% de risco, -49,7 pp)."
+      "resumo_comparacao": "Sem documento (C1) indicou Deficiência Técnica / Projeto (67,8% de risco); após leitura documental (C2), reclassificou para Regular (Execução / Concluída) (19,9% de risco, -47,9 pp)."
     },
     "modelos_auxiliares": {
       "catboost_c2": {
@@ -83,14 +83,14 @@
         "classe_nome": "Regular (Execução / Concluída)"
       },
       "bertimbau_fullft_512": {
-        "prob_risco": 0.714132,
+        "prob_risco": 0.80995,
         "classe_id": 1,
         "classe_nome": "Deficiência Técnica / Projeto"
       }
     },
-    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
-    "gpu_ativa": true,
-    "tempo_inferencia_ms": 238.39
+    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CPU)",
+    "gpu_ativa": false,
+    "tempo_inferencia_ms": 3355.09
   },
   "gabarito_real": {
     "disponivel": true,
@@ -167,9 +167,9 @@
         "indice": 0,
         "texto": "A UNIÃO FEDERAL, por intermédio do MINISTÉRIO DA SAÚDE, representada pela CAIXA ECONÔMICA FEDERAL, instituição sob a forma de Empresa Pública, dotada de personalidade jurídica de direito privado, criada pelo Decreto-Lei nº 759, de 12 de agosto de 1969, e constituída pelo Decreto nº",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 2.61,
-        "delta_classe_pp": 2.61,
-        "importancia_normalizada": 0.3661,
+        "delta_risco_pp": 2.39,
+        "delta_classe_pp": 2.39,
+        "importancia_normalizada": 0.3352,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -177,9 +177,9 @@
         "indice": 1,
         "texto": "da referida portaria, considerando os benefícios para a execução do objeto e para a análise da sua prestação e contas, listados abaixo, trazidos com a publicação da referida portaria e suas atualizações, a saber:",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -0.55,
-        "delta_classe_pp": -0.55,
-        "importancia_normalizada": 0.0771,
+        "delta_risco_pp": -0.81,
+        "delta_classe_pp": -0.81,
+        "importancia_normalizada": 0.1136,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
@@ -330,11 +330,11 @@
         14,
         11
       ],
-      "prob_risco_base": 0.180754,
-      "prob_risco_apos_oclusao": 0.192104,
+      "prob_risco_base": 0.198959,
+      "prob_risco_apos_oclusao": 0.21031,
       "queda_topk_pp": 1.14,
-      "queda_aleatoria_pp": 1.7,
-      "faithfulness_gap_pp": -0.56,
+      "queda_aleatoria_pp": 1.53,
+      "faithfulness_gap_pp": -0.39,
       "fiel": false
     }
   },

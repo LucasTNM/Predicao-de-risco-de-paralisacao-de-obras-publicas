@@ -23,7 +23,7 @@
   },
   "diagnostico": {
     "modelo_principal": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
-    "probabilidade_paralisacao": 0.43082,
+    "probabilidade_paralisacao": 0.426738,
     "nivel_risco": "moderado",
     "classe_predita_id": 0,
     "classe_predita_nome": "Regular (Execução / Concluída)",
@@ -34,37 +34,37 @@
         "id": 0,
         "chave": "0_Regular",
         "nome": "Regular (Execução / Concluída)",
-        "probabilidade": 0.56918
+        "probabilidade": 0.573262
       },
       {
         "id": 1,
         "chave": "1_Tecnica",
         "nome": "Deficiência Técnica / Projeto",
-        "probabilidade": 0.42711
+        "probabilidade": 0.422671
       },
       {
         "id": 2,
         "chave": "2_Orcamentaria",
         "nome": "Deficiência Orçamentário-Financeira",
-        "probabilidade": 0.002868
+        "probabilidade": 0.003536
       },
       {
         "id": 3,
         "chave": "3_Abandono",
         "nome": "Abandono / Falhas da Contratada",
-        "probabilidade": 0.000842
+        "probabilidade": 0.000531
       }
     ],
     "comparacao_modal": {
       "prob_risco_sem_documento_c1": 0.479604,
       "classe_c1_id": 0,
       "classe_c1_nome": "Regular (Execução / Concluída)",
-      "prob_risco_com_documento_c2": 0.43082,
+      "prob_risco_com_documento_c2": 0.426738,
       "classe_c2_id": 0,
       "classe_c2_nome": "Regular (Execução / Concluída)",
-      "ganho_documento_pp": -4.88,
+      "ganho_documento_pp": -5.29,
       "documento_corrigiu_c1": false,
-      "resumo_comparacao": "Planilha e documento convergiram em Regular (Execução / Concluída) (48,0% → 43,1%, -4,9 pp)."
+      "resumo_comparacao": "Planilha e documento convergiram em Regular (Execução / Concluída) (48,0% → 42,7%, -5,3 pp)."
     },
     "modelos_auxiliares": {
       "catboost_c2": {
@@ -83,14 +83,14 @@
         "classe_nome": "Regular (Execução / Concluída)"
       },
       "bertimbau_fullft_512": {
-        "prob_risco": 0.825595,
+        "prob_risco": 0.804109,
         "classe_id": 1,
         "classe_nome": "Deficiência Técnica / Projeto"
       }
     },
-    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
-    "gpu_ativa": true,
-    "tempo_inferencia_ms": 105.54
+    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CPU)",
+    "gpu_ativa": false,
+    "tempo_inferencia_ms": 887.2
   },
   "gabarito_real": {
     "disponivel": true,
@@ -121,9 +121,9 @@
         "indice": 0,
         "texto": "vinicius.sodre.marques@gmail.com; Claudia Alves Pocone; GIGOVAJ - GE",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -0.32,
-        "delta_classe_pp": -0.32,
-        "importancia_normalizada": 0.0164,
+        "delta_risco_pp": -0.17,
+        "delta_classe_pp": -0.17,
+        "importancia_normalizada": 0.0087,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
@@ -131,9 +131,9 @@
         "indice": 1,
         "texto": "Governo Aracaju/SE; GIGOVAJ04 - Repasse, Financiamento e CPP",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 0.69,
-        "delta_classe_pp": 0.69,
-        "importancia_normalizada": 0.0354,
+        "delta_risco_pp": 0.95,
+        "delta_classe_pp": 0.95,
+        "importancia_normalizada": 0.0484,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -141,9 +141,9 @@
         "indice": 2,
         "texto": "CE GIGOV/AJ 4412/2025 - PM Japaratuba - CAIXA - CR OGU MIDR",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 1.75,
-        "delta_classe_pp": 1.75,
-        "importancia_normalizada": 0.0897,
+        "delta_risco_pp": 2.08,
+        "delta_classe_pp": 2.08,
+        "importancia_normalizada": 0.106,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -151,9 +151,9 @@
         "indice": 3,
         "texto": "948128/2023 - Operação 1089392-18 - Ofício de Crédito de Recursos - OBTV",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 5.9,
-        "delta_classe_pp": 5.9,
-        "importancia_normalizada": 0.3026,
+        "delta_risco_pp": 6.23,
+        "delta_classe_pp": 6.23,
+        "importancia_normalizada": 0.3175,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -161,9 +161,9 @@
         "indice": 4,
         "texto": "OF 815_2025 - PM Japaratuba - 1089392-18 - Oficio de Credito de",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 2.23,
-        "delta_classe_pp": 2.23,
-        "importancia_normalizada": 0.1144,
+        "delta_risco_pp": 2.41,
+        "delta_classe_pp": 2.41,
+        "importancia_normalizada": 0.1228,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -171,9 +171,9 @@
         "indice": 5,
         "texto": "Assunto: Crédito de Recursos Financeiros – Orçamento Geral da União",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -0.41,
-        "delta_classe_pp": -0.41,
-        "importancia_normalizada": 0.021,
+        "delta_risco_pp": -0.27,
+        "delta_classe_pp": -0.27,
+        "importancia_normalizada": 0.0138,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
@@ -181,8 +181,8 @@
         "indice": 6,
         "texto": "Ref.: Contrato de Repasse OGU MIDR 948128/2023 - Operação 1089392-18",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 19.5,
-        "delta_classe_pp": 19.5,
+        "delta_risco_pp": 19.62,
+        "delta_classe_pp": 19.62,
         "importancia_normalizada": 1.0,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
@@ -193,7 +193,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 4.3,
         "delta_classe_pp": 4.3,
-        "importancia_normalizada": 0.2205,
+        "importancia_normalizada": 0.2192,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -203,7 +203,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 9.33,
         "delta_classe_pp": 9.33,
-        "importancia_normalizada": 0.4785,
+        "importancia_normalizada": 0.4755,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -213,7 +213,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 1.87,
         "delta_classe_pp": 1.87,
-        "importancia_normalizada": 0.0959,
+        "importancia_normalizada": 0.0953,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -223,7 +223,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 11.75,
         "delta_classe_pp": 11.75,
-        "importancia_normalizada": 0.6026,
+        "importancia_normalizada": 0.5989,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -243,11 +243,11 @@
         6,
         10
       ],
-      "prob_risco_base": 0.43082,
-      "prob_risco_apos_oclusao": 0.561742,
-      "queda_topk_pp": 13.09,
-      "queda_aleatoria_pp": 4.24,
-      "faithfulness_gap_pp": 8.85,
+      "prob_risco_base": 0.426738,
+      "prob_risco_apos_oclusao": 0.558845,
+      "queda_topk_pp": 13.21,
+      "queda_aleatoria_pp": 4.37,
+      "faithfulness_gap_pp": 8.84,
       "fiel": true
     }
   },

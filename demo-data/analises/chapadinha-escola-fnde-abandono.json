@@ -23,7 +23,7 @@
   },
   "diagnostico": {
     "modelo_principal": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
-    "probabilidade_paralisacao": 0.705556,
+    "probabilidade_paralisacao": 0.70306,
     "nivel_risco": "alto",
     "classe_predita_id": 3,
     "classe_predita_nome": "Abandono / Falhas da Contratada",
@@ -34,37 +34,37 @@
         "id": 0,
         "chave": "0_Regular",
         "nome": "Regular (Execução / Concluída)",
-        "probabilidade": 0.294444
+        "probabilidade": 0.29694
       },
       {
         "id": 1,
         "chave": "1_Tecnica",
         "nome": "Deficiência Técnica / Projeto",
-        "probabilidade": 0.035868
+        "probabilidade": 0.035345
       },
       {
         "id": 2,
         "chave": "2_Orcamentaria",
         "nome": "Deficiência Orçamentário-Financeira",
-        "probabilidade": 0.123332
+        "probabilidade": 0.128017
       },
       {
         "id": 3,
         "chave": "3_Abandono",
         "nome": "Abandono / Falhas da Contratada",
-        "probabilidade": 0.546356
+        "probabilidade": 0.539698
       }
     ],
     "comparacao_modal": {
       "prob_risco_sem_documento_c1": 0.529291,
       "classe_c1_id": 0,
       "classe_c1_nome": "Regular (Execução / Concluída)",
-      "prob_risco_com_documento_c2": 0.705556,
+      "prob_risco_com_documento_c2": 0.70306,
       "classe_c2_id": 3,
       "classe_c2_nome": "Abandono / Falhas da Contratada",
-      "ganho_documento_pp": 17.63,
+      "ganho_documento_pp": 17.38,
       "documento_corrigiu_c1": true,
-      "resumo_comparacao": "Sem documento (C1) indicou Regular (Execução / Concluída) (52,9% de risco); após leitura documental (C2), reclassificou para Abandono / Falhas da Contratada (70,6% de risco, +17,6 pp)."
+      "resumo_comparacao": "Sem documento (C1) indicou Regular (Execução / Concluída) (52,9% de risco); após leitura documental (C2), reclassificou para Abandono / Falhas da Contratada (70,3% de risco, +17,4 pp)."
     },
     "modelos_auxiliares": {
       "catboost_c2": {
@@ -83,14 +83,14 @@
         "classe_nome": "Abandono / Falhas da Contratada"
       },
       "bertimbau_fullft_512": {
-        "prob_risco": 0.888811,
+        "prob_risco": 0.875674,
         "classe_id": 3,
         "classe_nome": "Abandono / Falhas da Contratada"
       }
     },
-    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
-    "gpu_ativa": true,
-    "tempo_inferencia_ms": 300.19
+    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CPU)",
+    "gpu_ativa": false,
+    "tempo_inferencia_ms": 2979.73
   },
   "gabarito_real": {
     "disponivel": true,
@@ -135,11 +135,11 @@
     "trechos": [
       {
         "indice": 0,
-        "texto": "Todas as edições são geradas diariamente, com exceção aos sábados, domingos e feriados.",
+        "texto": "Concorrência nº 029/2025. Processo Administrativo nº 4500/2025. Objeto: Contratação de empresa especializada para serviços de pavimentação asfáltica de vias urbanas no município de Chapadinha/MA (convênio nº 971919/2024). Abertura: 16/10/2025, às 08h00min. Endereço Eletrônico:",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 4.08,
-        "delta_classe_pp": -3.15,
-        "importancia_normalizada": 1.0,
+        "delta_risco_pp": 7.05,
+        "delta_classe_pp": -6.08,
+        "importancia_normalizada": 0.85,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
@@ -149,47 +149,47 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": -0.35,
         "delta_classe_pp": 0.27,
-        "importancia_normalizada": 0.0857,
+        "importancia_normalizada": 0.2389,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 2,
-        "texto": "CONTRATANTE: SECRETARIA MUNICIPAL DE EDUCAÇÃO, através do FUNDO MUNICIPAL DE EDUCAÇÃO DE CHAPADINHA, CNPJ Nº",
-        "mascarado_por_vazamento": false,
-        "delta_risco_pp": -0.85,
-        "delta_classe_pp": 0.68,
-        "importancia_normalizada": 0.2159,
-        "direcao": "sustenta_decisao",
-        "termos_ocultados": []
-      },
-      {
-        "indice": 3,
         "texto": "Resolve celebrar o presente TERMO DE RESCISÃO UNILATERAL, segundo as cláusulas e condições seguintes:",
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 2.22,
         "delta_classe_pp": -1.68,
-        "importancia_normalizada": 0.5333,
+        "importancia_normalizada": 0.2763,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 3,
+        "texto": "A contratante resolve, em conformidade com o artigo 78, inciso I, da Lei 8.666/93, RESCINDIR o Contrato nº 019/2022, referente ao Processo Nº",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.82,
+        "delta_classe_pp": -0.63,
+        "importancia_normalizada": 0.1036,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 4,
-        "texto": "0101.0718.2021, cujo objeto é a construção de escola de 6 salas, com quadra poliesportiva coberta, padrão FNDE, no município de",
+        "texto": "PARÁGRAFO PRIMEIRO – DA FORMA DA RESCISÃO: a rescisão é UNILATERAL, nos termos da Cláusula décima segunda, item 12.1.2 do instrumento contratual, com fundamento artigo 79 inciso I e artigo 78 incisos I, II, VII e VIII da Lei nº 8.666/93, satisfeita ainda a condição exigida pelo",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 2.75,
-        "delta_classe_pp": -2.27,
-        "importancia_normalizada": 0.7206,
+        "delta_risco_pp": 0.26,
+        "delta_classe_pp": -0.62,
+        "importancia_normalizada": 0.102,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 5,
-        "texto": "PARÁGRAFO PRIMEIRO – DA FORMA DA RESCISÃO: a rescisão é UNILATERAL, nos termos da Cláusula décima segunda, item 12.1.2 do instrumento contratual, com fundamento artigo 79 inciso I e artigo 78 incisos I, II, VII e VIII da Lei nº 8.666/93, satisfeita ainda a condição exigida pelo",
+        "texto": "PARÁGRAFO SEGUNDO – DAS GARANTIAS DO CONTRADITÓRIO E DA AMPLA DEFESA: Em obediência ao Parágrafo Único, do Artigo 78, da",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 0.26,
-        "delta_classe_pp": -0.62,
-        "importancia_normalizada": 0.1968,
+        "delta_risco_pp": 1.73,
+        "delta_classe_pp": -1.34,
+        "importancia_normalizada": 0.2204,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
@@ -199,7 +199,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": -0.95,
         "delta_classe_pp": 0.76,
-        "importancia_normalizada": 0.2413,
+        "importancia_normalizada": 0.6726,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -209,7 +209,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": -1.42,
         "delta_classe_pp": 1.13,
-        "importancia_normalizada": 0.3587,
+        "importancia_normalizada": 1.0,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
@@ -219,7 +219,7 @@
         "mascarado_por_vazamento": true,
         "delta_risco_pp": 2.61,
         "delta_classe_pp": -2.01,
-        "importancia_normalizada": 0.6381,
+        "importancia_normalizada": 0.3306,
         "direcao": "atenua_decisao",
         "termos_ocultados": [
           {
@@ -230,77 +230,77 @@
       },
       {
         "indice": 9,
-        "texto": "É competente o Foro da Comarca de Chapadinha, para dirimir quaisquer questões referentes a este Termo de Rescisão Contratual.",
+        "texto": "A presente rescisão é motivada pela grande dificuldade mercadológica para manter a prestação do serviço dos serviços contratados, principalmente em razão do momento de crescentes aumentos nos custos de matéria prima que compõem o objeto.",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -2.76,
-        "delta_classe_pp": 2.88,
-        "importancia_normalizada": 0.9143,
+        "delta_risco_pp": -0.95,
+        "delta_classe_pp": 0.73,
+        "importancia_normalizada": 0.646,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 10,
-        "texto": "Comércio de Containers Ltda – CNPJ nº 03.770.521/0001-16. Objeto:",
-        "mascarado_por_vazamento": false,
-        "delta_risco_pp": -2.88,
-        "delta_classe_pp": 2.21,
-        "importancia_normalizada": 0.7016,
-        "direcao": "sustenta_decisao",
-        "termos_ocultados": []
-      },
-      {
-        "indice": 11,
-        "texto": "Permanentes. Fundamento Legal: Lei nº 14.133/2021. Chapadinha(MA),",
-        "mascarado_por_vazamento": false,
-        "delta_risco_pp": -0.95,
-        "delta_classe_pp": 0.74,
-        "importancia_normalizada": 0.2349,
-        "direcao": "sustenta_decisao",
-        "termos_ocultados": []
-      },
-      {
-        "indice": 12,
-        "texto": "Municipal de Educação – 12.122.0002.2034.0000 – Manutenção e",
+        "texto": "Municipal de Meio Ambiente. Contratada: Contemar Ambiental",
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 0.0,
-        "delta_classe_pp": 0.0,
-        "importancia_normalizada": 0.0,
+        "delta_classe_pp": 0.03,
+        "importancia_normalizada": 0.0265,
         "direcao": "neutro",
         "termos_ocultados": []
       },
       {
-        "indice": 13,
-        "texto": "30%; Natureza da Despesa: 44.90.52.00 – Equipamentos e Materiais",
+        "indice": 11,
+        "texto": "Permanente; 02.16.01 – Fundo Municipal de Meio Ambiente (FMMA) –",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 0.28,
-        "delta_classe_pp": -0.22,
-        "importancia_normalizada": 0.0698,
+        "delta_risco_pp": 0.91,
+        "delta_classe_pp": -0.7,
+        "importancia_normalizada": 0.1151,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
       {
-        "indice": 14,
-        "texto": "– Manutenção da Rede Municipal de Saúde; 02.14.02 – Fundo Municipal de Saúde – 10.301.0010.2155.0000 – Manutenção e Funcionamento da",
+        "indice": 12,
+        "texto": "Municipal de Educação – Fundo Municipal de Educação. Contratada:",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 2.41,
-        "delta_classe_pp": -1.86,
-        "importancia_normalizada": 0.5905,
+        "delta_risco_pp": 2.61,
+        "delta_classe_pp": -2.01,
+        "importancia_normalizada": 0.3306,
+        "direcao": "atenua_decisao",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 13,
+        "texto": "Vigência: Até 24/09/2026. Dotação Orçamentária: 02.12.00 – Secretaria",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.17,
+        "delta_classe_pp": -0.13,
+        "importancia_normalizada": 0.0214,
+        "direcao": "neutro",
+        "termos_ocultados": []
+      },
+      {
+        "indice": 14,
+        "texto": "Manutenção e Encargos – Ensino Fundamental 30%; 02.12.04 – Fundo",
+        "mascarado_por_vazamento": false,
+        "delta_risco_pp": 0.27,
+        "delta_classe_pp": -0.2,
+        "importancia_normalizada": 0.0329,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       }
     ],
     "teste_fidelidade": {
       "indices_top_evidencias": [
-        9,
-        10,
-        7
+        7,
+        6,
+        9
       ],
-      "prob_risco_base": 0.705556,
-      "prob_risco_apos_oclusao": 0.652189,
-      "queda_topk_pp": 4.81,
-      "queda_aleatoria_pp": 4.33,
-      "faithfulness_gap_pp": 0.48,
-      "fiel": true
+      "prob_risco_base": 0.70306,
+      "prob_risco_apos_oclusao": 0.701911,
+      "queda_topk_pp": -0.44,
+      "queda_aleatoria_pp": 0.78,
+      "faithfulness_gap_pp": -1.22,
+      "fiel": false
     }
   },
   "xai_tabular": {

@@ -23,7 +23,7 @@
   },
   "diagnostico": {
     "modelo_principal": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
-    "probabilidade_paralisacao": 0.69659,
+    "probabilidade_paralisacao": 0.699035,
     "nivel_risco": "alto",
     "classe_predita_id": 1,
     "classe_predita_nome": "Deficiência Técnica / Projeto",
@@ -34,37 +34,37 @@
         "id": 0,
         "chave": "0_Regular",
         "nome": "Regular (Execução / Concluída)",
-        "probabilidade": 0.30341
+        "probabilidade": 0.300965
       },
       {
         "id": 1,
         "chave": "1_Tecnica",
         "nome": "Deficiência Técnica / Projeto",
-        "probabilidade": 0.691942
+        "probabilidade": 0.693875
       },
       {
         "id": 2,
         "chave": "2_Orcamentaria",
         "nome": "Deficiência Orçamentário-Financeira",
-        "probabilidade": 0.004007
+        "probabilidade": 0.004746
       },
       {
         "id": 3,
         "chave": "3_Abandono",
         "nome": "Abandono / Falhas da Contratada",
-        "probabilidade": 0.000641
+        "probabilidade": 0.000414
       }
     ],
     "comparacao_modal": {
       "prob_risco_sem_documento_c1": 0.688532,
       "classe_c1_id": 1,
       "classe_c1_nome": "Deficiência Técnica / Projeto",
-      "prob_risco_com_documento_c2": 0.69659,
+      "prob_risco_com_documento_c2": 0.699035,
       "classe_c2_id": 1,
       "classe_c2_nome": "Deficiência Técnica / Projeto",
-      "ganho_documento_pp": 0.81,
+      "ganho_documento_pp": 1.05,
       "documento_corrigiu_c1": false,
-      "resumo_comparacao": "Planilha e documento convergiram em Deficiência Técnica / Projeto (68,9% → 69,7%, +0,8 pp)."
+      "resumo_comparacao": "Planilha e documento convergiram em Deficiência Técnica / Projeto (68,9% → 69,9%, +1,1 pp)."
     },
     "modelos_auxiliares": {
       "catboost_c2": {
@@ -83,14 +83,14 @@
         "classe_nome": "Deficiência Técnica / Projeto"
       },
       "bertimbau_fullft_512": {
-        "prob_risco": 0.812679,
+        "prob_risco": 0.825549,
         "classe_id": 1,
         "classe_nome": "Deficiência Técnica / Projeto"
       }
     },
-    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
-    "gpu_ativa": true,
-    "tempo_inferencia_ms": 103.46
+    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CPU)",
+    "gpu_ativa": false,
+    "tempo_inferencia_ms": 878.46
   },
   "gabarito_real": {
     "disponivel": true,
@@ -119,76 +119,66 @@
     "trechos": [
       {
         "indice": 0,
-        "texto": "E-mail classificado como #EXTERNO.CONFIDENCIAL",
+        "texto": "Presidente da Câmara Municipal do MUNICIPIO DE PALMEIRA DAS MISSOES - RS",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -1.83,
-        "delta_classe_pp": 1.85,
-        "importancia_normalizada": 0.0838,
+        "delta_risco_pp": -4.82,
+        "delta_classe_pp": 4.81,
+        "importancia_normalizada": 0.2179,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 1,
-        "texto": "Presidente da Câmara Municipal do MUNICIPIO DE PALMEIRA DAS MISSOES - RS",
+        "texto": "Prefeito(a) do MUNICIPIO DE PALMEIRA DAS MISSOES - RS",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -4.92,
-        "delta_classe_pp": 4.91,
-        "importancia_normalizada": 0.2225,
-        "direcao": "sustenta_decisao",
+        "delta_risco_pp": 2.11,
+        "delta_classe_pp": -2.09,
+        "importancia_normalizada": 0.0947,
+        "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 2,
-        "texto": "Prefeito(a) do MUNICIPIO DE PALMEIRA DAS MISSOES - RS",
+        "texto": "Assunto: Crédito de Recursos Financeiros – Orçamento Geral da União.",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 2.02,
-        "delta_classe_pp": -2.0,
-        "importancia_normalizada": 0.0906,
+        "delta_risco_pp": 0.4,
+        "delta_classe_pp": -0.39,
+        "importancia_normalizada": 0.0177,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 3,
-        "texto": "Assunto: Crédito de Recursos Financeiros – Orçamento Geral da União.",
+        "texto": "Notificamos a V. Exa. o crédito de recursos financeiros, sob bloqueio, 29 de setembro de 2022 no valor de R$571.031,56 , na conta vinculada ao Contrato de Repasse nº 326471-93, firmado com",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 0.35,
-        "delta_classe_pp": -0.34,
-        "importancia_normalizada": 0.0154,
-        "direcao": "atenua_decisao",
+        "delta_risco_pp": -15.51,
+        "delta_classe_pp": 15.49,
+        "importancia_normalizada": 0.7019,
+        "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 4,
-        "texto": "Notificamos a V. Exa. o crédito de recursos financeiros, sob bloqueio, 29 de setembro de 2022 no valor de R$571.031,56 , na conta vinculada ao Contrato de Repasse nº 326471-93, firmado com",
-        "mascarado_por_vazamento": false,
-        "delta_risco_pp": -16.68,
-        "delta_classe_pp": 16.62,
-        "importancia_normalizada": 0.7531,
-        "direcao": "sustenta_decisao",
-        "termos_ocultados": []
-      },
-      {
-        "indice": 5,
         "texto": "MUNICIPIO DE PALMEIRA DAS MISSOES - RS, assinado em 30/06/2010, no âmbito do Programa",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 1.52,
-        "delta_classe_pp": -1.49,
-        "importancia_normalizada": 0.0675,
+        "delta_risco_pp": 1.28,
+        "delta_classe_pp": -1.26,
+        "importancia_normalizada": 0.0571,
         "direcao": "atenua_decisao",
         "termos_ocultados": []
       },
       {
-        "indice": 6,
+        "indice": 5,
         "texto": "ASSISTENCIA AMBUL. HOSPITAL ESPECIALIZADA, sob gestão do Ministério da Saúde, que tem por objeto ASSIST ESPECIAL/ESTRUTUR UNIDADES.",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -10.63,
-        "delta_classe_pp": 10.53,
-        "importancia_normalizada": 0.4771,
+        "delta_risco_pp": -10.46,
+        "delta_classe_pp": 10.37,
+        "importancia_normalizada": 0.4699,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
       {
-        "indice": 7,
+        "indice": 6,
         "texto": "Informamos que o valor da Contrapartida deverá ser depositado na Conta Vinculada de acordo com o Cronograma Desembolso.",
         "mascarado_por_vazamento": false,
         "delta_risco_pp": -22.21,
@@ -196,48 +186,18 @@
         "importancia_normalizada": 1.0,
         "direcao": "sustenta_decisao",
         "termos_ocultados": []
-      },
-      {
-        "indice": 8,
-        "texto": "## INFORMAÇÃO CONFIDENCIAL: Esta mensagem, incluindo anexos, contém informações confidenciais.",
-        "mascarado_por_vazamento": false,
-        "delta_risco_pp": -2.3,
-        "delta_classe_pp": 2.3,
-        "importancia_normalizada": 0.1042,
-        "direcao": "sustenta_decisao",
-        "termos_ocultados": []
-      },
-      {
-        "indice": 9,
-        "texto": "O uso, divulgação, distribuição e/ou cópia não autorizados são estritamente proibidos e sujeitos às penalidades legais cabíveis.",
-        "mascarado_por_vazamento": false,
-        "delta_risco_pp": -4.51,
-        "delta_classe_pp": 4.49,
-        "importancia_normalizada": 0.2034,
-        "direcao": "sustenta_decisao",
-        "termos_ocultados": []
-      },
-      {
-        "indice": 10,
-        "texto": "Caso esta mensagem tenha sido encaminhada indevidamente para você ou se houver necessidade de esclarecimento adicional, favor contatar o remetente.",
-        "mascarado_por_vazamento": false,
-        "delta_risco_pp": -1.83,
-        "delta_classe_pp": 1.83,
-        "importancia_normalizada": 0.0829,
-        "direcao": "sustenta_decisao",
-        "termos_ocultados": []
       }
     ],
     "teste_fidelidade": {
       "indices_top_evidencias": [
-        7,
-        4
+        6,
+        3
       ],
-      "prob_risco_base": 0.69659,
-      "prob_risco_apos_oclusao": 0.501566,
-      "queda_topk_pp": 19.33,
-      "queda_aleatoria_pp": 15.63,
-      "faithfulness_gap_pp": 3.7,
+      "prob_risco_base": 0.699035,
+      "prob_risco_apos_oclusao": 0.517521,
+      "queda_topk_pp": 18.0,
+      "queda_aleatoria_pp": 13.48,
+      "faithfulness_gap_pp": 4.52,
       "fiel": true
     }
   },

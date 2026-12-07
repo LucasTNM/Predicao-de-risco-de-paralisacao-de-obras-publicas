@@ -23,7 +23,7 @@
   },
   "diagnostico": {
     "modelo_principal": "Hibrido_Direto_C2_LGB_Mais_BERTimbau_FullFT_512",
-    "probabilidade_paralisacao": 0.006893,
+    "probabilidade_paralisacao": 0.010169,
     "nivel_risco": "baixo",
     "classe_predita_id": 0,
     "classe_predita_nome": "Regular (Execução / Concluída)",
@@ -34,37 +34,37 @@
         "id": 0,
         "chave": "0_Regular",
         "nome": "Regular (Execução / Concluída)",
-        "probabilidade": 0.993107
+        "probabilidade": 0.989831
       },
       {
         "id": 1,
         "chave": "1_Tecnica",
         "nome": "Deficiência Técnica / Projeto",
-        "probabilidade": 0.006173
+        "probabilidade": 0.009061
       },
       {
         "id": 2,
         "chave": "2_Orcamentaria",
         "nome": "Deficiência Orçamentário-Financeira",
-        "probabilidade": 0.00054
+        "probabilidade": 0.000853
       },
       {
         "id": 3,
         "chave": "3_Abandono",
         "nome": "Abandono / Falhas da Contratada",
-        "probabilidade": 0.00018
+        "probabilidade": 0.000255
       }
     ],
     "comparacao_modal": {
       "prob_risco_sem_documento_c1": 0.001249,
       "classe_c1_id": 0,
       "classe_c1_nome": "Regular (Execução / Concluída)",
-      "prob_risco_com_documento_c2": 0.006893,
+      "prob_risco_com_documento_c2": 0.010169,
       "classe_c2_id": 0,
       "classe_c2_nome": "Regular (Execução / Concluída)",
-      "ganho_documento_pp": 0.56,
+      "ganho_documento_pp": 0.89,
       "documento_corrigiu_c1": false,
-      "resumo_comparacao": "Planilha e documento convergiram em Regular (Execução / Concluída) (0,1% → 0,7%, +0,6 pp)."
+      "resumo_comparacao": "Planilha e documento convergiram em Regular (Execução / Concluída) (0,1% → 1,0%, +0,9 pp)."
     },
     "modelos_auxiliares": {
       "catboost_c2": {
@@ -83,14 +83,14 @@
         "classe_nome": "Regular (Execução / Concluída)"
       },
       "bertimbau_fullft_512": {
-        "prob_risco": 0.031594,
+        "prob_risco": 0.048838,
         "classe_id": 0,
         "classe_nome": "Regular (Execução / Concluída)"
       }
     },
-    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CUDA)",
-    "gpu_ativa": true,
-    "tempo_inferencia_ms": 1822.34
+    "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CPU)",
+    "gpu_ativa": false,
+    "tempo_inferencia_ms": 1966.73
   },
   "gabarito_real": {
     "disponivel": true,
@@ -121,19 +121,19 @@
         "indice": 0,
         "texto": "Enviada em: quarta-feira, 29 de setembro de 2021 12:39",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 0.08,
-        "delta_classe_pp": 0.08,
-        "importancia_normalizada": 0.5333,
-        "direcao": "neutro",
+        "delta_risco_pp": 0.16,
+        "delta_classe_pp": 0.16,
+        "importancia_normalizada": 0.7273,
+        "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 1,
         "texto": "Assunto: RES: SIARG 177455 - SOLICITA MANIFESTAÇÃO DO GESTOR - CR 903089",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 0.09,
-        "delta_classe_pp": 0.09,
-        "importancia_normalizada": 0.6,
+        "delta_risco_pp": 0.07,
+        "delta_classe_pp": 0.07,
+        "importancia_normalizada": 0.3182,
         "direcao": "neutro",
         "termos_ocultados": []
       },
@@ -141,19 +141,19 @@
         "indice": 2,
         "texto": "903089, sobre a possibilidade de utilização de recursos da União para fresagem.",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 0.08,
-        "delta_classe_pp": 0.08,
-        "importancia_normalizada": 0.5333,
-        "direcao": "neutro",
+        "delta_risco_pp": 0.17,
+        "delta_classe_pp": 0.17,
+        "importancia_normalizada": 0.7727,
+        "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
       {
         "indice": 3,
         "texto": "repasse de R$ 100.571.360,00 e tem como objeto “Fresagem, recapeamento asfáltico e melhorias físico operacionais na Av. brasil, trecho Deodoro/Santa Cruz, na cidade do Rio de Janeiro/RJ”.",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 0.04,
-        "delta_classe_pp": 0.04,
-        "importancia_normalizada": 0.2667,
+        "delta_risco_pp": 0.02,
+        "delta_classe_pp": 0.02,
+        "importancia_normalizada": 0.0909,
         "direcao": "neutro",
         "termos_ocultados": []
       },
@@ -161,10 +161,10 @@
         "indice": 4,
         "texto": "3. Pelo parecer da GIGOVRJ, tal pleito não seria passível de atendimento devido à",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 0.15,
-        "delta_classe_pp": 0.15,
+        "delta_risco_pp": 0.22,
+        "delta_classe_pp": 0.22,
         "importancia_normalizada": 1.0,
-        "direcao": "neutro",
+        "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
       {
@@ -173,7 +173,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 0.12,
         "delta_classe_pp": 0.12,
-        "importancia_normalizada": 0.8,
+        "importancia_normalizada": 0.5455,
         "direcao": "neutro",
         "termos_ocultados": []
       },
@@ -183,7 +183,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 0.01,
         "delta_classe_pp": 0.01,
-        "importancia_normalizada": 0.0667,
+        "importancia_normalizada": 0.0455,
         "direcao": "neutro",
         "termos_ocultados": []
       },
@@ -193,7 +193,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 0.03,
         "delta_classe_pp": 0.03,
-        "importancia_normalizada": 0.2,
+        "importancia_normalizada": 0.1364,
         "direcao": "neutro",
         "termos_ocultados": []
       },
@@ -203,7 +203,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 0.08,
         "delta_classe_pp": 0.08,
-        "importancia_normalizada": 0.5333,
+        "importancia_normalizada": 0.3636,
         "direcao": "neutro",
         "termos_ocultados": []
       },
@@ -213,7 +213,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 0.07,
         "delta_classe_pp": 0.07,
-        "importancia_normalizada": 0.4667,
+        "importancia_normalizada": 0.3182,
         "direcao": "neutro",
         "termos_ocultados": []
       },
@@ -223,7 +223,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 0.02,
         "delta_classe_pp": 0.02,
-        "importancia_normalizada": 0.1333,
+        "importancia_normalizada": 0.0909,
         "direcao": "neutro",
         "termos_ocultados": []
       },
@@ -233,7 +233,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 0.02,
         "delta_classe_pp": 0.02,
-        "importancia_normalizada": 0.1333,
+        "importancia_normalizada": 0.0909,
         "direcao": "neutro",
         "termos_ocultados": []
       },
@@ -243,7 +243,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 0.04,
         "delta_classe_pp": 0.04,
-        "importancia_normalizada": 0.2667,
+        "importancia_normalizada": 0.1818,
         "direcao": "neutro",
         "termos_ocultados": []
       },
@@ -263,7 +263,7 @@
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 0.01,
         "delta_classe_pp": 0.01,
-        "importancia_normalizada": 0.0667,
+        "importancia_normalizada": 0.0455,
         "direcao": "neutro",
         "termos_ocultados": []
       }
@@ -271,14 +271,14 @@
     "teste_fidelidade": {
       "indices_top_evidencias": [
         4,
-        5,
-        1
+        2,
+        0
       ],
-      "prob_risco_base": 0.006893,
-      "prob_risco_apos_oclusao": 0.008864,
-      "queda_topk_pp": 0.2,
-      "queda_aleatoria_pp": 0.12,
-      "faithfulness_gap_pp": 0.08,
+      "prob_risco_base": 0.010169,
+      "prob_risco_apos_oclusao": 0.011787,
+      "queda_topk_pp": 0.16,
+      "queda_aleatoria_pp": 0.1,
+      "faithfulness_gap_pp": 0.06,
       "fiel": true
     }
   },
