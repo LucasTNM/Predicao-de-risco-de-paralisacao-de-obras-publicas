@@ -90,7 +90,7 @@
     },
     "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CPU)",
     "gpu_ativa": false,
-    "tempo_inferencia_ms": 8550.4
+    "tempo_inferencia_ms": 8617.26
   },
   "gabarito_real": {
     "disponivel": true,
@@ -318,7 +318,7 @@
       },
       {
         "indice": 10,
-        "texto": "Transferência de recursos para clubes, associações de servidores ou quaisquer entidades congêneres, excetuadas creches e escolas quando destinados ao atendimento pré-escolar regularmente instituído; e",
+        "texto": "Realização de despesas com publicidade, salvo as de caráter educativo, informativo ou de orientação social, das quais não constem nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.",
         "mascarado_por_vazamento": false,
         "delta_risco_pp": -3.69,
         "delta_classe_pp": 3.65,
@@ -328,12 +328,12 @@
       },
       {
         "indice": 11,
-        "texto": "das Emas, Hospital de São Sebastião e Hospital Ortopédico do",
+        "texto": "Guará, da Secretaria de Estado de Saúde do Distrito Federal.",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": 0.0,
-        "delta_classe_pp": -0.0,
-        "importancia_normalizada": 0.0,
-        "direcao": "neutro",
+        "delta_risco_pp": -5.59,
+        "delta_classe_pp": 5.54,
+        "importancia_normalizada": 0.6502,
+        "direcao": "sustenta_decisao",
         "termos_ocultados": []
       },
       {
@@ -348,7 +348,7 @@
       },
       {
         "indice": 13,
-        "texto": "A partir de então, a empresa foi autorizada de forma definitiva a atuar na função de Agência de Desenvolvimento do Distrito",
+        "texto": "Federal, por meio da proposição, operacionalização e implementação de programas e projetos de desenvolvimento econômico e social de interesse do Distrito Federal, podendo para tanto executar as seguintes ações:",
         "mascarado_por_vazamento": false,
         "delta_risco_pp": 0.0,
         "delta_classe_pp": 0.0,
@@ -358,26 +358,26 @@
       },
       {
         "indice": 14,
-        "texto": "Cumprimentando-o cordialmente, versa o presente expediente sobre a construção do Hospital do Guará, Hospital do Recanto das Emas e Hospital de São Sebastião.",
+        "texto": "Considerando reunião ocorrida no Palácio do Buriti às 10:00 a.m do dia 07/10/2022 para tratar de questões mais específicas do assunto em tela e que contou com a participação da Secretária de Estado de Saúde do Distrito Federal, do",
         "mascarado_por_vazamento": false,
-        "delta_risco_pp": -3.69,
-        "delta_classe_pp": 3.65,
-        "importancia_normalizada": 0.4284,
-        "direcao": "sustenta_decisao",
+        "delta_risco_pp": 1.86,
+        "delta_classe_pp": -1.85,
+        "importancia_normalizada": 0.2171,
+        "direcao": "atenua_decisao",
         "termos_ocultados": []
       }
     ],
     "teste_fidelidade": {
       "indices_top_evidencias": [
         5,
-        4,
-        10
+        11,
+        4
       ],
       "prob_risco_base": 0.636378,
-      "prob_risco_apos_oclusao": 0.597493,
-      "queda_topk_pp": 3.85,
-      "queda_aleatoria_pp": -0.27,
-      "faithfulness_gap_pp": 4.12,
+      "prob_risco_apos_oclusao": 0.581495,
+      "queda_topk_pp": 5.44,
+      "queda_aleatoria_pp": 3.84,
+      "faithfulness_gap_pp": 1.6,
       "fiel": true
     }
   },

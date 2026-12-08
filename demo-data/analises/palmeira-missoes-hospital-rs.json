@@ -90,7 +90,7 @@
     },
     "motor_embedding": "Alibaba-NLP/gte-multilingual-base (CPU)",
     "gpu_ativa": false,
-    "tempo_inferencia_ms": 878.46
+    "tempo_inferencia_ms": 868.4
   },
   "gabarito_real": {
     "disponivel": true,
